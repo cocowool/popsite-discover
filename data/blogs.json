@@ -1911,5 +1911,45 @@
         "rss": "https://hencte.top/rss.xml",
         "status": "active",
         "added_date": "2026-12-07"
+    },
+    {
+        "name": "Mengke's blog",
+        "url": "https://mengke.me",
+        "description": "A personal space on the cloud where I document my programming journey, sharing lessons, insights, and resources for fellow developers.",
+        "rss": "https://mengke.me/feed.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "Benson's blog",
+        "url": "https://blog.bensontech.dev/",
+        "description": "Wander around",
+        "rss": "https://blog.bensontech.dev/feed.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "阿東的AI手记",
+        "url": "https://antonailog.com/",
+        "description": "阿東Anton（阿東的AI手记）：在时代列车上，享受自己的好奇心。AI 产品经理，工作之外用 AI 做产品、写公众号、造 Skill。",
+        "rss": "https://antonailog.com/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "FuTseYi",
+        "url": "https://www.futseyi.com/",
+        "description": "傅谢懿 FuTseYi (Shine), MPhil student at HKUST. Personal website with research, projects, and writing.",
+        "rss": "https://www.futseyi.com/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "帽之岛",
+        "url": "https://www.hats-land.com/",
+        "description": "",
+        "rss": "https://www.hats-land.com/feed",
+        "status": "active",
+        "added_date": "2026-12-07"
     }
 ]
