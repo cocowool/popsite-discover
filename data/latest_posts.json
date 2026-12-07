@@ -24,6 +24,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "est の 输入 输出和出入",
+        "blog_url": "https://blog.est.im/",
+        "title": "父权解构之后，生物爹该何去何从",
+        "link": "https://blog.est.im/2026/stderr-35",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
         "blog_name": "潮流周刊",
         "blog_url": "https://weekly.tw93.fun/",
         "title": "第293期 - 西溪水杉",
@@ -52,14 +60,6 @@
         "blog_url": "https://www.seis-jun.xyz/",
         "title": "傻人傻福",
         "link": "https://www.seis-jun.xyz/blog/2026-12-07-God-Blesses-Fools.html",
-        "pub_date": "2026-12-06",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "est の 输入 输出和出入",
-        "blog_url": "https://blog.est.im/",
-        "title": "黄仁勋：我从不搞末位淘汰",
-        "link": "https://blog.est.im/2026/stdin-24",
         "pub_date": "2026-12-06",
         "lang": "zh"
     },
@@ -696,10 +696,42 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Benson's blog",
+        "blog_url": "https://blog.bensontech.dev/",
+        "title": "AI in the content ecosystem",
+        "link": "https://blog.bensontech.dev/posts/AI-in-content-ecosystem/",
+        "pub_date": "2026-11-02",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "阿東的AI手记",
+        "blog_url": "https://antonailog.com/",
+        "title": "国内的 AI 活动，现在有工具每天替你收集了！",
+        "link": "https://antonailog.com/posts/2026-11-03/",
+        "pub_date": "2026-11-02",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "FuTseYi",
+        "blog_url": "https://www.futseyi.com/",
+        "title": "GitHub README 透明图片出现灰底的解决方法",
+        "link": "https://www.futseyi.com/blog/github-readme-transparent-image-background/",
+        "pub_date": "2026-11-02",
+        "lang": "zh"
+    },
+    {
         "blog_name": "MacTalk-池建强的 Blog",
         "blog_url": "https://macshuo.com/",
         "title": "今天去把我的牙装上了",
         "link": "https://macshuo.com/?p=2087",
+        "pub_date": "2026-11-01",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "印记",
+        "blog_url": "https://yinji.org/",
+        "title": "周报 #14 – 重新连接",
+        "link": "https://yinji.org/weekly-14-reconnect.html",
         "pub_date": "2026-11-01",
         "lang": "zh"
     },
@@ -773,6 +805,14 @@
         "title": "英国 15 天自驾路线：牛津、曼彻斯特、湖区、苏格兰高地、NC500 与伦敦",
         "link": "https://kneep.top/posts/uk-2026/summary/",
         "pub_date": "2026-09-29",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "孟坤博客",
+        "blog_url": "https://mkblog.cn/",
+        "title": "AI 时代的焦虑程序员",
+        "link": "https://mkblog.cn/2601/",
+        "pub_date": "2026-09-28",
         "lang": "zh"
     },
     {
