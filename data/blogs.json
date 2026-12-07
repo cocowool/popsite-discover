@@ -310,7 +310,7 @@
         "url": "https://blog.cnbang.net/",
         "description": "",
         "rss": "https://blog.cnbang.net/feed/",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-06-12",
         "lang": "zh"
     },
@@ -661,7 +661,7 @@
         "url": "https://blog.vadxq.com/",
         "description": "清竹志,清竹茶馆-博客,vadxq,技术分享,前端开发,生活杂谈",
         "rss": "https://blog.vadxq.com/atom.xml",
-        "status": "no_rss",
+        "status": "archived",
         "added_date": "2026-08-21",
         "lang": "zh"
     },
@@ -715,7 +715,7 @@
         "url": "https://paugram.com/",
         "description": "Still single, still lonely.",
         "rss": "https://paugram.com/feed/",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-08-21",
         "lang": "zh"
     },
@@ -823,7 +823,7 @@
         "url": "https://www.cyhone.com/",
         "description": "我们采集的只是石头，却必须始终仰望着未来的大教堂。",
         "rss": "https://www.cyhone.com/feeds/all.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-08-28",
         "lang": "zh"
     },
@@ -1309,7 +1309,7 @@
         "url": "https://www.iconpik.com/",
         "description": "记录稍纵即逝的观点、灵感与想法。",
         "rss": "https://www.iconpik.com/rss/",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-10-13",
         "lang": "zh"
     },
@@ -1399,7 +1399,7 @@
         "url": "https://ygz.ink/",
         "description": "用文字和图片记录工作和学习生活，主要用来写点零零碎碎的东西，记录我学习和工作生活当中的一些琐事。",
         "rss": "https://ygz.ink/feed",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-10-21",
         "lang": "zh"
     },
@@ -1849,8 +1849,9 @@
         "url": "https://blog.jaspirit.cc/",
         "description": "It's DEFICIENCY OF KNOWLEDGE that limits your freedom!",
         "rss": "https://blog.jaspirit.cc/atom.xml",
-        "status": "active",
-        "added_date": "2026-11-17"
+        "status": "no_rss",
+        "added_date": "2026-11-17",
+        "lang": "zh"
     },
     {
         "name": "SIMON BLOG",
@@ -1858,7 +1859,8 @@
         "description": "同是天涯沦落人，相逢何必曾相识",
         "rss": "",
         "status": "no_rss",
-        "added_date": "2026-11-18"
+        "added_date": "2026-11-18",
+        "lang": "zh"
     },
     {
         "name": "Amiya的书桌",
@@ -1866,7 +1868,8 @@
         "description": "Amiya的书桌，记录游戏开发、网站、工具与学习途中的小事。",
         "rss": "https://blog.sayori.org/rss.xml",
         "status": "active",
-        "added_date": "2026-11-19"
+        "added_date": "2026-11-19",
+        "lang": "zh"
     },
     {
         "name": "Bluemangoo's Blog",
@@ -1874,6 +1877,7 @@
         "description": "Bluemangoo的博客",
         "rss": "https://blog.bluemangoo.net/rss.xml",
         "status": "active",
+<<<<<<< HEAD
         "added_date": "2026-11-20"
     },
     {
@@ -1947,5 +1951,9 @@
         "rss": "https://zoe.im/rss.xml",
         "status": "active",
         "added_date": "2026-12-07"
+=======
+        "added_date": "2026-11-20",
+        "lang": "zh"
+>>>>>>> ebdb34285a2f2457e32a788e4f5e0c1f2efd472b
     }
 ]
