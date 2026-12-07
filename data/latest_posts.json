@@ -8,6 +8,286 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Time Friend",
+        "blog_url": "https://time-friend.com/zh/",
+        "title": "团队推进衰减，交接链先变慢",
+        "link": "https://time-friend.com/zh/archive/how-agent-teams-keep-moving/",
+        "pub_date": "2026-12-18",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Seven's blog",
+        "blog_url": "https://blog.diqigan.cn/",
+        "title": "Matt Pocock 的 Agent Skills 源码通读：40 个 skill 各自解决什么问题",
+        "link": "https://blog.diqigan.cn/posts/coding/ai/mattpocock-skills-source-reading.html",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "潮流周刊",
+        "blog_url": "https://weekly.tw93.fun/",
+        "title": "第293期 - 西溪水杉",
+        "link": "https://weekly.tw93.fun/posts/293/",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "GeekPlux",
+        "blog_url": "https://geekplux.com/",
+        "title": "Not Today, So Today",
+        "link": "https://geekplux.com/posts/not-today-so-today/",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "范叶亮",
+        "blog_url": "https://leovan.me/",
+        "title": "指标异动归因分析",
+        "link": "https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-2-basic-method/",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "傻人傻福",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-07-God-Blesses-Fools.html",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "est の 输入 输出和出入",
+        "blog_url": "https://blog.est.im/",
+        "title": "黄仁勋：我从不搞末位淘汰",
+        "link": "https://blog.est.im/2026/stdin-24",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Sagasu",
+        "blog_url": "https://www.sagasu.art/",
+        "title": "#07 个人 Agent 的身份证问题：协议、身份和授权",
+        "link": "https://www.sagasu.art/posts/personal-agent-identity-authorization-protocols",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "宗宗酱",
+        "blog_url": "https://ygz.ink/",
+        "title": "收到了blogsclub博客俱乐部的兑换礼品啦！",
+        "link": "https://ygz.ink/archives/5981.html",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "拾月的博客",
+        "blog_url": "https://www.skyue.com/",
+        "title": "秋天",
+        "link": "https://www.skyue.com/26120623.html",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "OneV's Den",
+        "blog_url": "https://onevcat.com/",
+        "title": "一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）",
+        "link": "https://onevcat.com/2026/12/surviving-large-codebases-1/",
+        "pub_date": "2026-12-05",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "土木坛子",
+        "blog_url": "https://tumutanzi.com/",
+        "title": "相信人类的智慧和韧性",
+        "link": "https://tumutanzi.com/archives/17664/",
+        "pub_date": "2026-12-05",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Lex Blog",
+        "blog_url": "https://dreams.plus/",
+        "title": "信息保持、压缩与表示冗余",
+        "link": "https://dreams.plus/blog/2026/0020-information-preservation-compression-and-representational-redundancy",
+        "pub_date": "2026-12-05",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "愆伏 - 互联网杂谈",
+        "blog_url": "https://tortorse.com/",
+        "title": "2013，原来她们也在用",
+        "link": "https://www.tortorse.com/archives/they-were-using-pregnancy-reminder-too-2013/",
+        "pub_date": "2026-12-05",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "太隐",
+        "blog_url": "https://wangyurui.com/",
+        "title": "为爱结婚，是一场革命",
+        "link": "https://wangyurui.com/posts/dang-hun-yin-kai-shi-tan-ai-qing-0bf43716",
+        "pub_date": "2026-12-05",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "阮一峰的网络日志",
+        "blog_url": "https://www.ruanyifeng.com/blog/",
+        "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+        "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+        "pub_date": "2026-12-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "唐巧的博客",
+        "blog_url": "https://blog.devtang.com/",
+        "title": "深度思考的框架",
+        "link": "https://blog.devtang.com/2026/12/04/deep-thinking-steps/",
+        "pub_date": "2026-12-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "YeungYeah's Context",
+        "blog_url": "https://scottyeung.top/",
+        "title": "修复 Hugo 博客文章修改日期全被 CI 刷新的问题",
+        "link": "https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/",
+        "pub_date": "2026-12-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "保罗的小宇宙",
+        "blog_url": "https://paugram.com/",
+        "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
+        "link": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
+        "pub_date": "2026-12-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "不吐不快",
+        "blog_url": "https://mianao.info/",
+        "title": "我用Gemini开发了FoliaMD后卸载了Obsidian和VSCode",
+        "link": "https://mianao.info/gemini-foliamd-uninstall-vscode-obsidian/",
+        "pub_date": "2026-12-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "forecho's Blog",
+        "blog_url": "https://blog.forecho.com/",
+        "title": "为什么看对了方向还是亏钱：从 MAE 止损数据、两次出局原则到挂单即忘",
+        "link": "https://blog.forecho.com/why-you-still-cant-make-money-even-if-you-read-the-market-right.html",
+        "pub_date": "2026-12-03",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Tinyfool的个人网站",
+        "blog_url": "https://codechina.org/",
+        "title": "比芯片更隐蔽的降维打击：未来 20 年定义中美博弈的核心战局，是“算力出口”",
+        "link": "https://codechina.org/2026/12/ai-compute-exports",
+        "pub_date": "2026-12-03",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "土豆不好吃",
+        "blog_url": "https://dmesg.app/",
+        "title": "当所有人都在搞云原生，芬兰人选择了 useradd —— Pulsed Media Seedbox 另类测评",
+        "link": "https://dmesg.app/pulsedmedia-seedbox.html",
+        "pub_date": "2026-12-03",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "俟河清",
+        "blog_url": "https://naive514.top/",
+        "title": "【牛GN】使命召唤：现代战争老三部曲（4、6、8）",
+        "link": "https://www.naive514.top/posts/d1d64a11b71a/",
+        "pub_date": "2026-12-03",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Phodal-狼和凤凰",
+        "blog_url": "https://www.phodal.com/blog/",
+        "title": "超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂",
+        "link": "http://www.phodal.com/blog/software-factory-beyond-coding-agent/",
+        "pub_date": "2026-12-02",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "I‘m Hang",
+        "blog_url": "https://huhuhang.com/",
+        "title": "32 开的小书才是最适合阅读的书",
+        "link": "https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books",
+        "pub_date": "2026-12-02",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "秋安",
+        "blog_url": "https://z.arlmy.me/",
+        "title": "Toots 446 2026 Nov.15 - Nov.21",
+        "link": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/",
+        "pub_date": "2026-12-01",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "WuSiYu Blog - IT相关各种折腾",
+        "blog_url": "https://wusiyu.me/",
+        "title": "UCG Fiber等所有A73路由器和网络设备平台可能多数存在极低概率的短暂cpu freeze卡死缺陷",
+        "link": "https://wusiyu.me/ucg-fiber-and-other-a73-router-lack-erratum-858921-may-system-freeze/",
+        "pub_date": "2026-12-01",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "安志合的学习博客",
+        "blog_url": "https://chegva.com/",
+        "title": "周易雅说卦序歌",
+        "link": "https://chegva.com/6778.html",
+        "pub_date": "2026-12-01",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "61’s life",
+        "blog_url": "https://61.life/",
+        "title": "20261127",
+        "link": "https://61.life/2026/1127",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "码农明明桑",
+        "blog_url": "https://isming.me/",
+        "title": "#24徒步看秋的十一月月报",
+        "link": "https://isming.me/2026-11-november-summary/?utm_source=rss",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "SuperGrey 的筆記本",
+        "blog_url": "https://supergrey.bearblog.dev/",
+        "title": "寫作的動機",
+        "link": "https://blog.supergrey.uk/motivation-of-writing/",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jake Tao",
+        "blog_url": "https://jaketao.com/",
+        "title": "拆解注意力机制：Q、K、V 到底在做什么",
+        "link": "https://jaketao.com/transformer-attention-qkv",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "ChangYo's Blog",
+        "blog_url": "https://changyo.me/",
+        "title": "中文 AI 社区圈之迷思──记杭州 Grok Bot 线下活动",
+        "link": "https://changyo.me/posts/2026/11/reflection-on-chinese-ai-community/",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "猫涅的秘密结社",
+        "blog_url": "https://www.maonie.top/",
+        "title": "利用vibecoding进行软件开发",
+        "link": "http://www.maonie.top/2026/11/30/%E8%BF%9B%E8%A1%8C%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
         "blog_name": "KAIX.IN",
         "blog_url": "https://kaix.in/",
         "title": "顺时针、逆时针",
@@ -24,18 +304,18 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "若智",
-        "link": "https://www.seis-jun.xyz/blog/2026-11-29-retard.html",
-        "pub_date": "2026-11-29",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Haku",
         "blog_url": "https://re.karlbaey.top/",
         "title": "Rust 会越来越重要的",
         "link": "https://re.karlbaey.top/articles/rocky-road/rust-should-be-a-great-hit/",
+        "pub_date": "2026-11-29",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "x7aNote",
+        "blog_url": "https://xeonzilla.top/",
+        "title": "倍速看动画",
+        "link": "https://xeonzilla.top/double-speed-watching-anime/",
         "pub_date": "2026-11-29",
         "lang": "zh"
     },
@@ -48,10 +328,26 @@
         "lang": "zh"
     },
     {
+        "blog_name": "龙爪槐守望者",
+        "blog_url": "https://www.ftium4.com/",
+        "title": "体验碎周报第299期(2026.11.30)",
+        "link": "https://www.ftium4.com/ux-weekly-299.html",
+        "pub_date": "2026-11-29",
+        "lang": "zh"
+    },
+    {
         "blog_name": "东东's Blog",
         "blog_url": "https://blog.yasking.org/",
         "title": "Memos: 再思「脱不下的长衫」",
         "link": "https://blog.yasking.org/a/1795933523",
+        "pub_date": "2026-11-29",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Indie Dev Weekly",
+        "blog_url": "https://www.shudao.wang/",
+        "title": "独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding",
+        "link": "https://shudao.wang/blog/weekly/weekly-198",
         "pub_date": "2026-11-29",
         "lang": "zh"
     },
@@ -64,34 +360,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Seven's blog",
-        "blog_url": "https://blog.diqigan.cn/",
-        "title": "普通人也能用透 Bitwarden：自动填充、密码共享与安全设置清单",
-        "link": "https://blog.diqigan.cn/posts/coding/maintenance/vaultwarden-bitwarden-usage.html",
-        "pub_date": "2026-11-28",
-        "lang": "zh"
-    },
-    {
         "blog_name": "LiesAuer's Blog",
         "blog_url": "https://www.liesauer.net/",
         "title": "某 AI 生图网站无限薅羊毛 + 无水印生图",
         "link": "https://www.liesauer.net/blog/post/1052.html",
-        "pub_date": "2026-11-28",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Tinyfool的个人网站",
-        "blog_url": "https://codechina.org/",
-        "title": "英语口语不流利，我是怎么做 YouTube 英文视频的",
-        "link": "https://codechina.org/2026/11/make-english-youtube-videos",
-        "pub_date": "2026-11-28",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "愆伏 - 互联网杂谈",
-        "blog_url": "https://tortorse.com/",
-        "title": "你是在使用 AI，还是在向 AI 许愿？",
-        "link": "https://www.tortorse.com/archives/using-ai-or-making-wishes/",
         "pub_date": "2026-11-28",
         "lang": "zh"
     },
@@ -112,30 +384,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "阮一峰的网络日志",
-        "blog_url": "https://www.ruanyifeng.com/blog/",
-        "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-        "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
-        "pub_date": "2026-11-27",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "不吐不快",
-        "blog_url": "https://mianao.info/",
-        "title": "如何做一个混蛋",
-        "link": "https://mianao.info/diy-mix-egg/",
-        "pub_date": "2026-11-27",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "est の 输入 输出和出入",
-        "blog_url": "https://blog.est.im/",
-        "title": "Ladybird Browser Launch Options",
-        "link": "https://blog.est.im/2026/stdout-43",
-        "pub_date": "2026-11-27",
-        "lang": "zh"
-    },
-    {
         "blog_name": "人工智障研究所",
         "blog_url": "https://aizhiz.com/",
         "title": "If My Company Sent FDEs to Change How I Work Tomorrow",
@@ -144,26 +392,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "土木坛子",
-        "blog_url": "https://tumutanzi.com/",
-        "title": "我为什么添加了giscus评论功能",
-        "link": "https://tumutanzi.com/archives/17661/",
-        "pub_date": "2026-11-26",
-        "lang": "zh"
-    },
-    {
         "blog_name": "双绞麻痹",
         "blog_url": "https://numb.tech/",
         "title": "就像十年前那样",
         "link": "https://numb.tech/2026/11/26/like10yearsago/",
-        "pub_date": "2026-11-26",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Sagasu",
-        "blog_url": "https://www.sagasu.art/",
-        "title": "Let your agent do the background check: how I designed PA Handshake",
-        "link": "https://www.sagasu.art/posts/pa-handshake-agent-due-diligence",
         "pub_date": "2026-11-26",
         "lang": "zh"
     },
@@ -200,14 +432,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "forecho's Blog",
-        "blog_url": "https://blog.forecho.com/",
-        "title": "连赢 12 天后一把亏光：Al Brooks 交易室社区的一场真实复盘",
-        "link": "https://blog.forecho.com/why-winning-streaks-lead-to-blowups.html",
-        "pub_date": "2026-11-24",
-        "lang": "zh"
-    },
-    {
         "blog_name": "BMPI",
         "blog_url": "https://www.bmpi.dev/",
         "title": "策引 2026 年度盘点：当市场冲高回落，规则守住了什么？",
@@ -224,59 +448,11 @@
         "lang": "zh"
     },
     {
-        "blog_name": "土豆不好吃",
-        "blog_url": "https://dmesg.app/",
-        "title": "离开了陪伴我11年的她",
-        "link": "https://dmesg.app/wp-emdash.html",
-        "pub_date": "2026-11-24",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Ray's Blog",
         "blog_url": "https://blog.mk1.io",
         "title": "Latchshot：一个会自动吸附窗口的 Wayland 截图工具",
         "link": "https://blog.mk1.io/posts/Linux/latchshot.html",
         "pub_date": "2026-11-23",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Jake Tao",
-        "blog_url": "https://jaketao.com/",
-        "title": "为什么要学会“回头看” ? – AI 注意力机制的由来",
-        "link": "https://jaketao.com/why-ai-look-back",
-        "pub_date": "2026-11-23",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "龙爪槐守望者",
-        "blog_url": "https://www.ftium4.com/",
-        "title": "体验碎周报第298期(2026.11.23)",
-        "link": "https://www.ftium4.com/ux-weekly-298.html",
-        "pub_date": "2026-11-23",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "潮流周刊",
-        "blog_url": "https://weekly.tw93.fun/",
-        "title": "第291期 - 晚秋良渚",
-        "link": "https://weekly.tw93.fun/posts/291/",
-        "pub_date": "2026-11-23",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "拾月的博客",
-        "blog_url": "https://www.skyue.com/",
-        "title": "两次售后，几番折腾",
-        "link": "https://www.skyue.com/26112323.html",
-        "pub_date": "2026-11-23",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "秋安",
-        "blog_url": "https://z.arlmy.me/",
-        "title": "我的文竹已入冬",
-        "link": "https://z.arlmy.me/posts/Poems/2026/20261117_WoDeWenZhuYiRuDong/",
-        "pub_date": "2026-11-22",
         "lang": "zh"
     },
     {
@@ -312,11 +488,11 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Indie Dev Weekly",
-        "blog_url": "https://www.shudao.wang/",
-        "title": "独立开发周记 197：利器在手，先把规矩立住",
-        "link": "https://shudao.wang/blog/weekly/weekly-197",
-        "pub_date": "2026-11-22",
+        "blog_name": "王圆圆",
+        "blog_url": "https://www.iconpik.com/",
+        "title": "NAS Docker 升级 Ghost 6：MariaDB 迁移到 MySQL 的排错实录",
+        "link": "https://blog.iconpik.com/ghost-6-upgrade-mariadb-to-mysql-blog/",
+        "pub_date": "2026-11-20",
         "lang": "zh"
     },
     {
@@ -336,35 +512,11 @@
         "lang": "zh"
     },
     {
-        "blog_name": "x7aNote",
-        "blog_url": "https://xeonzilla.top/",
-        "title": "WorkBuddy入门体验",
-        "link": "https://xeonzilla.top/exploring-workbuddy/",
-        "pub_date": "2026-11-19",
-        "lang": "zh"
-    },
-    {
         "blog_name": "KEKKJ BLOG",
         "blog_url": "https://kekkj123.github.io/",
         "title": "送别",
         "link": "https://kekkj123.github.io/posts/LifeEpisode/20261119/",
         "pub_date": "2026-11-19",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Lex Blog",
-        "blog_url": "https://dreams.plus/",
-        "title": "图上的 Ricci 曲率：Ollivier 与 Forman",
-        "link": "https://dreams.plus/blog/2026/0017-the-ricci-curvature",
-        "pub_date": "2026-11-18",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "安志合的学习博客",
-        "blog_url": "https://chegva.com/",
-        "title": "Mac登录密码输入无反应",
-        "link": "https://chegva.com/6832.html",
-        "pub_date": "2026-11-17",
         "lang": "zh"
     },
     {
@@ -392,34 +544,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "俟河清",
-        "blog_url": "https://naive514.top/",
-        "title": "有请重量级嘉宾：司辰",
-        "link": "https://www.naive514.top/posts/8f0c0dc4a53d/",
-        "pub_date": "2026-11-15",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "唐巧的博客",
-        "blog_url": "https://blog.devtang.com/",
-        "title": "斑马玩教具荣获 4 大顶级设计大奖",
-        "link": "https://blog.devtang.com/2026/11/14/get-4-top-design-reward-through-6-years-efforts/",
-        "pub_date": "2026-11-14",
-        "lang": "zh"
-    },
-    {
         "blog_name": "白宦成",
         "blog_url": "https://www.ixiqin.com/",
         "title": "生活的策略",
         "link": "https://www.ixiqin.com/2026/11/14/life-strategies/",
-        "pub_date": "2026-11-14",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "太隐",
-        "blog_url": "https://wangyurui.com/",
-        "title": "审判你的只有你自己",
-        "link": "https://wangyurui.com/posts/shen-pan-ni-de-zhi-you-ni-zi-ji-9a3b066a",
         "pub_date": "2026-11-14",
         "lang": "zh"
     },
@@ -512,14 +640,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "闲人LIFE",
-        "blog_url": "https://www.xianrenlife.com/",
-        "title": "芬兰与爱沙尼亚之旅（四）坦佩雷与湖滨木屋",
-        "link": "https://www.xianrenlife.com/2026/11/blog-post.html",
-        "pub_date": "2026-11-07",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Jiajun的技术笔记",
         "blog_url": "https://jiajunhuang.com/",
         "title": "OpenWrt 扩容实战：NVMe 分区已经扩大，但 df 显示空间不变",
@@ -544,6 +664,38 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Zoe — AI Infra",
+        "blog_url": "https://zoe.im",
+        "title": "我做了一年副业，一分钱没赚到",
+        "link": "https://zoe.im/blog/我做了一年副业-一分钱没赚到",
+        "pub_date": "2026-11-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "亦幸小阁",
+        "blog_url": "https://hencte.top",
+        "title": "当 AI 接入现实，人还剩下什么？",
+        "link": "https://hencte.top/xingzhi/when-ai-enters-reality/",
+        "pub_date": "2026-11-04",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "WUSANLE.FUN",
+        "blog_url": "https://wusanle.fun/",
+        "title": "影像手记",
+        "link": "https://wusanle.fun/posts/article4.html",
+        "pub_date": "2026-11-03",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "BudNote",
+        "blog_url": "https://bducds.de",
+        "title": "每天随手一拍",
+        "link": "https://bducds.de/archives/ri-chang/every-day-photo.html",
+        "pub_date": "2026-11-03",
+        "lang": "zh"
+    },
+    {
         "blog_name": "MacTalk-池建强的 Blog",
         "blog_url": "https://macshuo.com/",
         "title": "今天去把我的牙装上了",
@@ -552,67 +704,11 @@
         "lang": "zh"
     },
     {
-        "blog_name": "码农明明桑",
-        "blog_url": "https://isming.me/",
-        "title": "#23 丹桂飘香的十月月报",
-        "link": "https://isming.me/2026-10-october-summary/?utm_source=rss",
-        "pub_date": "2026-11-01",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "61’s life",
-        "blog_url": "https://61.life/",
-        "title": "20261030",
-        "link": "https://61.life/2026/1030",
-        "pub_date": "2026-10-31",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "WuSiYu Blog - IT相关各种折腾",
-        "blog_url": "https://wusiyu.me/",
-        "title": "避免qemu-guest-agent的exec在商家被黑时让你的VPS“飞起来”",
-        "link": "https://wusiyu.me/prevent-vps-intrusion-from-compromised-host-via-qemu-guest-agent/",
-        "pub_date": "2026-10-31",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Phodal-狼和凤凰",
-        "blog_url": "https://www.phodal.com/blog/",
-        "title": "开坑！从 AI Coding 到 AI4S：新开源项目 Pero 的一次探索",
-        "link": "http://www.phodal.com/blog/pero-ai4s/",
-        "pub_date": "2026-10-30",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "SuperGrey 的筆記本",
-        "blog_url": "https://supergrey.bearblog.dev/",
-        "title": "重修中文？",
-        "link": "https://blog.supergrey.uk/relearn-chinese/",
-        "pub_date": "2026-10-29",
-        "lang": "zh"
-    },
-    {
         "blog_name": "ZedeX",
         "blog_url": "https://zedex.cn/",
         "title": "失业房贷现金流压力计算器：手里的现金，还能撑几个月？",
         "link": "https://zedex.cn/posts/2026/10/%E5%A4%B1%E4%B8%9A%E6%88%BF%E8%B4%B7%E7%8E%B0%E9%87%91%E6%B5%81%E5%8E%8B%E5%8A%9B%E8%AE%A1%E7%AE%97%E5%99%A8/",
         "pub_date": "2026-10-28",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "GeekPlux",
-        "blog_url": "https://geekplux.com/",
-        "title": "Wish-Driven Development: Excitement Over Anxiety",
-        "link": "https://geekplux.com/posts/wish-driven-development/",
-        "pub_date": "2026-10-27",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "OneV's Den",
-        "blog_url": "https://onevcat.com/",
-        "title": "被拆掉的 NSHostingView 还会再建一次 View",
-        "link": "https://onevcat.com/2026/10/nested-hosting-view/",
-        "pub_date": "2026-10-24",
         "lang": "zh"
     },
     {
@@ -629,14 +725,6 @@
         "title": "记一次PHP安全漏洞的马拉松式修复",
         "link": "https://blog.star7th.com/2026/10/2643.html",
         "pub_date": "2026-10-22",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "YeungYeah's Context",
-        "blog_url": "https://scottyeung.top/",
-        "title": "共享记忆，最后还是落回了文档",
-        "link": "https://scottyeung.top/2026/doc-based-ai-memory/",
-        "pub_date": "2026-10-14",
         "lang": "zh"
     },
     {
@@ -688,14 +776,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "孟坤博客",
-        "blog_url": "https://mkblog.cn/",
-        "title": "AI 时代的焦虑程序员",
-        "link": "https://mkblog.cn/2601/",
-        "pub_date": "2026-09-28",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Steve Sun",
         "blog_url": "https://sund.site/",
         "title": "【译文】当 AI 什么都能生成，如何建立品味",
@@ -708,14 +788,6 @@
         "blog_url": "https://blog.joway.io/",
         "title": "聊天或许并不是个人 Agent 的正确打开方式",
         "link": "https://blog.joway.io/posts/ai-personal-agent/",
-        "pub_date": "2026-09-24",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Time Friend",
-        "blog_url": "https://time-friend.com/zh/",
-        "title": "骁龙 8 Gen 2 掌机跑 Switch 模拟器: 内存布局越大越不稳, 以及显存优化实测",
-        "link": "https://time-friend.com/zh/archive/switch-emulation-snapdragon-tuning/",
         "pub_date": "2026-09-24",
         "lang": "zh"
     },
@@ -816,14 +888,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "ChangYo's Blog",
-        "blog_url": "https://changyo.me/",
-        "title": "“抄”，前端界面 Vibe Coding 最重要的技巧",
-        "link": "https://changyo.me/posts/2026/09/steal-ideas-when-vibe-coding-frontend/",
-        "pub_date": "2026-09-13",
-        "lang": "zh"
-    },
-    {
         "blog_name": "月夜Moonlight",
         "blog_url": "https://moonlites.org/",
         "title": "",
@@ -837,14 +901,6 @@
         "title": "终不似，少年游",
         "link": "https://imcbc.cn/202609/rememeber-my-classmates/",
         "pub_date": "2026-09-13",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "猫涅的秘密结社",
-        "blog_url": "https://www.maonie.top/",
-        "title": "soc运营入职后的见与解",
-        "link": "http://www.maonie.top/2026/09/12/%E6%9C%89%E5%85%B3%E5%AE%89%E5%85%A8%E8%BF%90%E8%90%A5%E7%9A%84%E8%A7%81%E4%B8%8E%E8%A7%A3/",
-        "pub_date": "2026-09-12",
         "lang": "zh"
     },
     {
@@ -1016,6 +1072,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Fei's Tours & Tales",
+        "blog_url": "https://www.feifun.cn/",
+        "title": "Universities, Labs and Science Museums",
+        "link": "https://www.feifun.cn/lists/universities-labs-and-science-museums/",
+        "pub_date": "2026-07-04",
+        "lang": "zh"
+    },
+    {
         "blog_name": "王登科-DK博客",
         "blog_url": "https://greatdk.com/",
         "title": "庄子不会喜欢 AI：效率，机心，伯乐之罪",
@@ -1077,14 +1141,6 @@
         "title": "第6章：工具篇——使用 RunningHub（ComfyUI）生成短剧",
         "link": "https://wangxin.io/makeshortdrama/06_make_drama_by_runninghub_comfyui/",
         "pub_date": "2026-04-29",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "I‘m Hang",
-        "blog_url": "https://huhuhang.com/",
-        "title": "Agents 当道，我们都可以被蒸馏成 Skills",
-        "link": "https://huhuhang.com/post/thinking/20260421",
-        "pub_date": "2026-04-21",
         "lang": "zh"
     },
     {
