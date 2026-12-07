@@ -1879,5 +1879,37 @@
         "status": "active",
         "added_date": "2026-11-20",
         "lang": "zh"
+    },
+    {
+        "name": "WUSANLE.FUN",
+        "url": "https://wusanle.fun/",
+        "description": "雾散了 Wusanle，一个关于 AI、音乐与创造的个人数字空间。When the haze clears, creativity begins.",
+        "rss": "https://wusanle.fun/rss.php",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "BudNote",
+        "url": "https://bducds.de",
+        "description": "「 BudNote」 一个个人网站，叙述及记录生活周边。",
+        "rss": "https://bducds.de/index.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "Zoe — AI Infra",
+        "url": "https://zoe.im",
+        "description": "AI Infra Engineer · LLM Serving / GPU 集群 / 推理优化 · 造 AI Ops 工具搭被动收入",
+        "rss": "https://zoe.im/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "亦幸小阁",
+        "url": "https://hencte.top",
+        "description": "亦幸（Hencter Lew）的公开项目与博客：产品实践、知识管理与技术写作。",
+        "rss": "https://hencte.top/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
     }
 ]
