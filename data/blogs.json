@@ -1875,5 +1875,77 @@
         "rss": "https://blog.bluemangoo.net/rss.xml",
         "status": "active",
         "added_date": "2026-11-20"
+    },
+    {
+        "name": "飞云算博客",
+        "url": "https://blog.fyun.org/",
+        "description": "可能什么都是浮云吧。",
+        "rss": "https://blog.fyun.org/feed/",
+        "status": "active",
+        "added_date": "2026-11-30"
+    },
+    {
+        "name": "镇东的数字自留地",
+        "url": "https://www.kxit.net/",
+        "description": "镇东的数字自留地。以文字记录思考，以影像收藏世界。",
+        "rss": "https://www.kxit.net/feed",
+        "status": "active",
+        "added_date": "2026-12-01"
+    },
+    {
+        "name": "涵哲子居",
+        "url": "https://iluc.cn/",
+        "description": "涵哲子居 - Cxulis's Blog",
+        "rss": "https://iluc.cn/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-03"
+    },
+    {
+        "name": "Conge",
+        "url": "https://conge.livingwithfcs.org/",
+        "description": "",
+        "rss": "https://conge.livingwithfcs.org/feed.xml ",
+        "status": "active",
+        "added_date": "2026-12-03"
+    },
+    {
+        "name": "Peng's Blog",
+        "url": "https://pengs.top/",
+        "description": "一位喜欢折腾的，胡思乱想的中学生的博客，对于多种技术稍有了解，热爱开源项目。这里记录了他记不住的知识，快要忘了的感想，没能说出口的话，做不完的项目，以及按捺不住的好奇的心！ - Micraow - Peng's Blog",
+        "rss": "https://pengs.top/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-03"
+    },
+    {
+        "name": "二歪同学",
+        "url": "https://blog.waistu.com/",
+        "description": "二歪同学，喜欢折腾的各种数码产品！分享各种数码产品使用教程和经验！",
+        "rss": "https://blog.waistu.com/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "LearnData 开源笔",
+        "url": "https://newzone.top/",
+        "description": "开源工具、效率方法与心理学的中文知识库。基于 VuePress 2 与 vuepress-theme-hope 搭建，把笔记和博客文章聚合到同一个静态站点，可 fork 后自行部署。",
+        "rss": "https://newzone.top/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "亦幸小阁",
+        "url": "https://hencte.top/",
+        "description": "亦幸（Hencter Lew）的公开项目与博客：产品实践、知识管理与技术写作。",
+        "rss": "https://hencte.top/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
+    },
+    {
+        "name": "Zoe — AI Infra",
+        "url": "https://zoe.im/",
+        "description": "AI Infra Engineer · LLM Serving / GPU 集群 / 推理优化 · 造 AI Ops 工具搭被动收入",
+        "rss": "https://zoe.im/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-07"
     }
 ]
