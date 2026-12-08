@@ -24,10 +24,34 @@
         "lang": "zh"
     },
     {
+        "blog_name": "秋安",
+        "blog_url": "https://z.arlmy.me/",
+        "title": "Toots 447 2026 Nov.22 - Nov.28",
+        "link": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261128/",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "古法秘传",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-08-Secret-Ancient-Fomula.html",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
         "blog_name": "est の 输入 输出和出入",
         "blog_url": "https://blog.est.im/",
         "title": "父权解构之后，生物爹该何去何从",
         "link": "https://blog.est.im/2026/stderr-35",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Sagasu",
+        "blog_url": "https://www.sagasu.art/",
+        "title": "我的 AI 和纽约张三的 AI，该怎么说话",
+        "link": "https://www.sagasu.art/posts/ai-to-ai-not-human-relay-2",
         "pub_date": "2026-12-07",
         "lang": "zh"
     },
@@ -52,22 +76,6 @@
         "blog_url": "https://leovan.me/",
         "title": "指标异动归因分析",
         "link": "https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-2-basic-method/",
-        "pub_date": "2026-12-06",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "傻人傻福",
-        "link": "https://www.seis-jun.xyz/blog/2026-12-07-God-Blesses-Fools.html",
-        "pub_date": "2026-12-06",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Sagasu",
-        "blog_url": "https://www.sagasu.art/",
-        "title": "#07 个人 Agent 的身份证问题：协议、身份和授权",
-        "link": "https://www.sagasu.art/posts/personal-agent-identity-authorization-protocols",
         "pub_date": "2026-12-06",
         "lang": "zh"
     },
@@ -200,27 +208,11 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Phodal-狼和凤凰",
-        "blog_url": "https://www.phodal.com/blog/",
-        "title": "超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂",
-        "link": "http://www.phodal.com/blog/software-factory-beyond-coding-agent/",
-        "pub_date": "2026-12-02",
-        "lang": "zh"
-    },
-    {
         "blog_name": "I‘m Hang",
         "blog_url": "https://huhuhang.com/",
         "title": "32 开的小书才是最适合阅读的书",
         "link": "https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books",
         "pub_date": "2026-12-02",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "秋安",
-        "blog_url": "https://z.arlmy.me/",
-        "title": "Toots 446 2026 Nov.15 - Nov.21",
-        "link": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/",
-        "pub_date": "2026-12-01",
         "lang": "zh"
     },
     {
@@ -733,6 +725,14 @@
         "title": "周报 #14 – 重新连接",
         "link": "https://yinji.org/weekly-14-reconnect.html",
         "pub_date": "2026-11-01",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Lyunvy",
+        "blog_url": "https://blog.lyunvy.top/",
+        "title": "海风、智齿与咸鸭蛋",
+        "link": "https://blog.lyunvy.top/autumn-musings-october/",
+        "pub_date": "2026-10-31",
         "lang": "zh"
     },
     {
