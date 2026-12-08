@@ -67,7 +67,7 @@
         "url": "https://www.xiabingbao.com/",
         "description": "分享前端技术、生活和思考。",
         "rss": "",
-        "status": "archived",
+        "status": "no_rss",
         "added_date": "2026-06-05",
         "lang": "zh"
     },
@@ -85,7 +85,7 @@
         "url": "https://www.phodal.com/blog/",
         "description": "Phodal Huang is a geek, creator and author, like to create and share in the real world & virtual world.He like to share software development experiences to help people build better software systems. He has written three books on software development, there are Frontend Architecture: from Basic to Micro-Frontend, Design IoT System and Growth: Thinking in Full Stack. He also was a reviewer of seven books on IoT and frontend development.",
         "rss": "https://www.phodal.com/blog/feeds/atom/",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-06-05",
         "lang": "zh"
     },
@@ -1985,6 +1985,7 @@
         "description": "错把良辰作素日，不识美景怨天时。",
         "rss": "https://blog.lyunvy.top/atom.xml",
         "status": "active",
-        "added_date": "2026-12-08"
+        "added_date": "2026-12-08",
+        "lang": "zh"
     }
 ]
