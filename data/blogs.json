@@ -67,7 +67,7 @@
         "url": "https://www.xiabingbao.com/",
         "description": "分享前端技术、生活和思考。",
         "rss": "",
-        "status": "no_rss",
+        "status": "archived",
         "added_date": "2026-06-05",
         "lang": "zh"
     },
@@ -490,7 +490,7 @@
         "url": "https://leovan.me/",
         "description": "范叶亮的个人网站 | Leo Van's Personal Website",
         "rss": "https://leovan.me/feed",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-07-07",
         "lang": "zh"
     },
@@ -715,7 +715,7 @@
         "url": "https://paugram.com/",
         "description": "Still single, still lonely.",
         "rss": "https://paugram.com/feed/",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-08-21",
         "lang": "zh"
     },
@@ -1129,7 +1129,7 @@
         "url": "https://www.feifun.cn/",
         "description": "一个关于亲子环球旅行、汽车文化、科技DIY的个人博客。记录在各大洲房车自驾、F1赛事朝圣、复古计算设备等独特经历。",
         "rss": "https://www.feifun.cn/feed.xml",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-10-08",
         "lang": "zh"
     },
@@ -1309,7 +1309,7 @@
         "url": "https://www.iconpik.com/",
         "description": "记录稍纵即逝的观点、灵感与想法。",
         "rss": "https://www.iconpik.com/rss/",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-13",
         "lang": "zh"
     },
@@ -1399,7 +1399,7 @@
         "url": "https://ygz.ink/",
         "description": "用文字和图片记录工作和学习生活，主要用来写点零零碎碎的东西，记录我学习和工作生活当中的一些琐事。",
         "rss": "https://ygz.ink/feed",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-10-21",
         "lang": "zh"
     },
@@ -1831,7 +1831,7 @@
         "url": "https://www.xianrenlife.com/",
         "description": "我是孙李，一名「野生网络作家」。「闲人LIFE」是我的个人文学博客，主要内容为小说、随笔和文艺评论。",
         "rss": "https://www.xianrenlife.com/feeds/posts/default",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-11-17",
         "lang": "zh"
     },
@@ -1886,7 +1886,8 @@
         "description": "雾散了 Wusanle，一个关于 AI、音乐与创造的个人数字空间。When the haze clears, creativity begins.",
         "rss": "https://wusanle.fun/rss.php",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "BudNote",
@@ -1894,7 +1895,8 @@
         "description": "「 BudNote」 一个个人网站，叙述及记录生活周边。",
         "rss": "https://bducds.de/index.xml",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "Zoe — AI Infra",
@@ -1902,7 +1904,8 @@
         "description": "AI Infra Engineer · LLM Serving / GPU 集群 / 推理优化 · 造 AI Ops 工具搭被动收入",
         "rss": "https://zoe.im/rss.xml",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "亦幸小阁",
@@ -1910,15 +1913,17 @@
         "description": "亦幸（Hencter Lew）的公开项目与博客：产品实践、知识管理与技术写作。",
         "rss": "https://hencte.top/rss.xml",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "Mengke's blog",
         "url": "https://mengke.me",
         "description": "A personal space on the cloud where I document my programming journey, sharing lessons, insights, and resources for fellow developers.",
         "rss": "https://mengke.me/feed.xml",
-        "status": "active",
-        "added_date": "2026-12-07"
+        "status": "no_rss",
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "Benson's blog",
@@ -1926,7 +1931,8 @@
         "description": "Wander around",
         "rss": "https://blog.bensontech.dev/feed.xml",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "阿東的AI手记",
@@ -1934,7 +1940,8 @@
         "description": "阿東Anton（阿東的AI手记）：在时代列车上，享受自己的好奇心。AI 产品经理，工作之外用 AI 做产品、写公众号、造 Skill。",
         "rss": "https://antonailog.com/rss.xml",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "FuTseYi",
@@ -1942,23 +1949,26 @@
         "description": "傅谢懿 FuTseYi (Shine), MPhil student at HKUST. Personal website with research, projects, and writing.",
         "rss": "https://www.futseyi.com/rss.xml",
         "status": "active",
-        "added_date": "2026-12-07"
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "帽之岛",
         "url": "https://www.hats-land.com/",
         "description": "",
         "rss": "https://www.hats-land.com/feed",
-        "status": "active",
-        "added_date": "2026-12-07"
+        "status": "no_rss",
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "关镇东的个人摄影作品集",
         "url": "https://lookpx.com/",
         "description": "",
         "rss": "https://lookpx.com/feed",
-        "status": "active",
-        "added_date": "2026-12-07"
+        "status": "no_rss",
+        "added_date": "2026-12-07",
+        "lang": "zh"
     },
     {
         "name": "印记",
@@ -1967,6 +1977,7 @@
         "rss": "https://yinji.org/feed.xml",
         "status": "active",
         "added_date": "2026-12-07"
+        "lang": "zh"
     },
     {
         "name": "Lyunvy",

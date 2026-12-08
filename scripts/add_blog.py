@@ -126,7 +126,8 @@ def get_blog_info(target_url, method="requests"):
             "description": blog_description,
             "rss": blog_rss_url,
             "status": "active" if blog_rss_url else "no_rss",
-            "added_date": time.strftime('%Y-%m-%d', time.localtime())
+            "added_date": time.strftime('%Y-%m-%d', time.localtime()),
+            "lang": "zh"  # 默认语言为中文
         }
     except Exception as e:
         print(f"[-] 抓取失败: {e}")
