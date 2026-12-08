@@ -1967,5 +1967,13 @@
         "rss": "https://yinji.org/feed.xml",
         "status": "active",
         "added_date": "2026-12-07"
+    },
+    {
+        "name": "Lyunvy",
+        "url": "https://blog.lyunvy.top/",
+        "description": "错把良辰作素日，不识美景怨天时。",
+        "rss": "https://blog.lyunvy.top/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-08"
     }
 ]
