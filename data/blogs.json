@@ -1986,5 +1986,23 @@
         "rss": "https://blog.lyunvy.top/atom.xml",
         "status": "active",
         "added_date": "2026-12-08"
+    },
+    {
+        "name": "王志满律师",
+        "url": "https://2019527.xyz/",
+        "description": "民事诉讼与行政诉讼实务笔记",
+        "rss": "https://2019527.xyz/index.xml",
+        "status": "active",
+        "added_date": "2026-12-08",
+        "lang": "zh"
+    },
+    {
+        "name": "Henry Z's blog",
+        "url": "https://changchen.me/",
+        "description": "SRE 工程师的技术博客",
+        "rss": "https://changchen.me/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-08",
+        "lang": "zh"
     }
 ]
