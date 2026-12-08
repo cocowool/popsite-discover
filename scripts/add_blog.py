@@ -144,6 +144,7 @@ def load_json_data(filename="tech-blog-lists-cn.json"):
                 return data if isinstance(data, list) else []
         except json.JSONDecodeError:
             print(f"[-] 警告: {filename} 格式错误，将初始化为空列表。")
+            # print(json.JSONDecodeError)
     return []
 
 def save_json_data(data_list, filename="tech-blog-lists-cn.json"):
