@@ -1,5 +1,13 @@
 [
     {
+        "blog_name": "Jiayin Zhu",
+        "blog_url": "https://jyzhu.top/",
+        "title": "Future Blog Post",
+        "link": "https://jyzhu.top/posts/2012/08/blog-post-4/",
+        "pub_date": "2199-01-01",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Time Friend",
         "blog_url": "https://time-friend.com/zh/",
         "title": "团队推进衰减，交接链先变慢",
@@ -8,10 +16,26 @@
         "lang": "zh"
     },
     {
+        "blog_name": "晚晴幽草轩",
+        "blog_url": "https://www.jeffjade.com",
+        "title": "熵增定律：一切都会变乱？你漏掉了“孤立”二字",
+        "link": "https://www.jeffjade.com/2026/12/09/264-entropy-increase-law/",
+        "pub_date": "2026-12-09",
+        "lang": "zh"
+    },
+    {
         "blog_name": "KAIX.IN",
         "blog_url": "https://kaix.in/",
         "title": "BLOG. RSS. AI.",
         "link": "https://kaix.in/2026/1208/",
+        "pub_date": "2026-12-08",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "地震仪",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-09-seismometer.html",
         "pub_date": "2026-12-08",
         "lang": "zh"
     },
@@ -68,6 +92,14 @@
         "blog_url": "https://tumutanzi.com/",
         "title": "信息噪音",
         "link": "https://tumutanzi.com/archives/17665/",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "est の 输入 输出和出入",
+        "blog_url": "https://blog.est.im/",
+        "title": "父权解构之后，生物爹该何去何从",
+        "link": "https://blog.est.im/2026/stderr-35",
         "pub_date": "2026-12-07",
         "lang": "zh"
     },
@@ -200,6 +232,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "xulihang's blog",
+        "blog_url": "https://blog.xulihang.me/",
+        "title": "x86的Windows上用QEMU仿真运行银河麒麟V10 SP1 龙芯版",
+        "link": "https://blog.xulihang.me/try-kylin-os-loongarch-version-with-qemu/",
+        "pub_date": "2026-12-04",
+        "lang": "zh"
+    },
+    {
         "blog_name": "@Lenciel",
         "blog_url": "https://lenciel.com/",
         "title": "断崖(3)",
@@ -292,6 +332,14 @@
         "blog_url": "https://isming.me/",
         "title": "#24徒步看秋的十一月月报",
         "link": "https://isming.me/2026-11-november-summary/?utm_source=rss",
+        "pub_date": "2026-11-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "SuperGrey 的筆記本",
+        "blog_url": "https://supergrey.bearblog.dev/",
+        "title": "寫作的動機",
+        "link": "https://blog.supergrey.uk/motivation-of-writing/",
         "pub_date": "2026-11-30",
         "lang": "zh"
     },
@@ -544,19 +592,19 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Victor42",
+        "blog_url": "https://victor42.eth.limo/",
+        "title": "Nanjing in Three Days and Three Nights — the Republican Era and Hongshan Forest Zoo",
+        "link": "https://victor42.eth.limo/post-en/trip-to-nanjing/",
+        "pub_date": "2026-11-16",
+        "lang": "zh"
+    },
+    {
         "blog_name": "云海札记",
         "blog_url": "https://www.auvetu.com/",
         "title": "STN 屎蛋审稿直播学习笔记",
         "link": "https://auvetu.com/posts/stn-writing-methods-note/",
         "pub_date": "2026-11-16",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "luozhiyun`s Blog",
-        "blog_url": "https://www.luozhiyun.com",
-        "title": "2026年我是如何开发一个app",
-        "link": "https://www.luozhiyun.com/archives/927",
-        "pub_date": "2026-11-15",
         "lang": "zh"
     },
     {
@@ -648,6 +696,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "犀利豆的博客",
+        "blog_url": "https://xilidou.com/",
+        "title": "共享上下文之后，AI 会怎样改变软件架构？",
+        "link": "https://xilidou.com/2026/11/08/ai-shared-context-architecture/",
+        "pub_date": "2026-11-08",
+        "lang": "zh"
+    },
+    {
         "blog_name": "阿尔的代码屋",
         "blog_url": "https://blog.algieba12.cn/",
         "title": "全屋设备纳管与语音交互闭环 - Home Assistant 智能家居实战 02 | 阿尔的代码屋",
@@ -660,6 +716,14 @@
         "blog_url": "https://blog.sunmkt.uk/",
         "title": "水杉输入法 web-engine Demo",
         "link": "https://blog.sunmkt.uk/post/msime-web-engine-demo/",
+        "pub_date": "2026-11-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "皓子的小站",
+        "blog_url": "https://howiehz.top/",
+        "title": "frp 隧道超时卡死排障",
+        "link": "https://howiehz.top/archives/frp-connection-pileup-tuning",
         "pub_date": "2026-11-07",
         "lang": "zh"
     },
@@ -853,6 +917,14 @@
         "title": "拆开一张 LUT：三万多行小数，怎样装下一整套色彩管线",
         "link": "https://blog.ichr.me/post/lut-anatomy/",
         "pub_date": "2026-10-05",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "崎径 其镜",
+        "blog_url": "https://www.z16388.top/",
+        "title": "AI Agent 小蓝书读书笔记（施工中）",
+        "link": "http://www.z16388.top/ai/agent-bluenote/",
+        "pub_date": "2026-09-30",
         "lang": "zh"
     },
     {
@@ -1104,6 +1176,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Tripper Press",
+        "blog_url": "https://tripper.press/",
+        "title": "跑迹",
+        "link": "https://tripper.press/heatmap",
+        "pub_date": "2026-08-29",
+        "lang": "zh"
+    },
+    {
         "blog_name": "师兄的林间小屋",
         "blog_url": "https://refined-x.com/",
         "title": "了解 Openclaw 的模型上下文",
@@ -1213,6 +1293,14 @@
         "title": "如何让 AI 成为 24 小时牛马：我的个人项目实践",
         "link": "https://www.codesky.me/archives/ai-newmor.wind",
         "pub_date": "2026-06-27",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "zhangguanzhang",
+        "blog_url": "https://zhangguanzhang.github.io/",
+        "title": "proxmox CSI 使用",
+        "link": "http://zhangguanzhang.github.io/2026/06/16/proxmox-csi/",
+        "pub_date": "2026-06-16",
         "lang": "zh"
     },
     {
@@ -1328,6 +1416,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "四公子的剑",
+        "blog_url": "https://www.965.one/",
+        "title": "WebKit 内核架构深度分析",
+        "link": "https://www.965.one/2026/01/12/WebKit%E6%9E%B6%E6%9E%84%E6%B7%B1%E5%BA%A6%E5%88%86%E6%9E%90/",
+        "pub_date": "2026-01-12",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Dorad",
         "blog_url": "https://blog.cuger.cn/",
         "title": "First Sunrise and Sunset of 2026 in Huangshan",
@@ -1392,6 +1488,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "I'm TualatriX",
+        "blog_url": "https://imtx.me",
+        "title": "记「乾坤大挪移」式使用双系统",
+        "link": "https://imtx.me/blog/macos-dual-boot/",
+        "pub_date": "2025-07-23",
+        "lang": "zh"
+    },
+    {
         "blog_name": "祝融说",
         "blog_url": "https://zhurongshuo.com/",
         "title": "无既成确定性的过程实在论：观察收敛与可能性基底",
@@ -1408,11 +1512,27 @@
         "lang": "zh"
     },
     {
+        "blog_name": "江边的旱鸭子",
+        "blog_url": "https://joouis.com/",
+        "title": "Unpacking the Data Structure of Manus Session",
+        "link": "https://joouis.com/2025/unpacking-the-data-structure-of-manus-session/",
+        "pub_date": "2025-03-21",
+        "lang": "zh"
+    },
+    {
         "blog_name": "思有云",
         "blog_url": "https://www.ioiox.com/",
         "title": "分享个人的二手 iPhone 验机流程 2025",
         "link": "https://www.ioiox.com/archives/173.html",
         "pub_date": "2025-02-21",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "wuxinhua",
+        "blog_url": "https://wuxinhua.com/",
+        "title": "写作者与不写作者：AI 时代的思考分水岭",
+        "link": "https://wuxinhua.com/posts/Paul-Graham-writes-and-write-nots",
+        "pub_date": "2024-11-22",
         "lang": "zh"
     },
     {
