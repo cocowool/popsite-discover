@@ -4,9 +4,10 @@
         "url": "https://www.sqlsec.com/",
         "description": "",
         "rss": "https://www.sqlsec.com/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "winliang",
@@ -15,7 +16,8 @@
         "rss": "https://windliang.wang/atom.xml",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "lucifer",
@@ -24,16 +26,18 @@
         "rss": "https://lucifer.ren/blog/atom.xml",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "zhangguanzhang",
         "url": "https://zhangguanzhang.github.io/",
         "description": "",
         "rss": "https://zhangguanzhang.github.io/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Dorad",
@@ -42,7 +46,8 @@
         "rss": "https://blog.cuger.cn/atom.xml",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Hope",
@@ -60,7 +65,8 @@
         "rss": "https://www.ruanyifeng.com/blog/atom.xml",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "蚊子的前端博客",
@@ -78,7 +84,8 @@
         "rss": "https://macshuo.com/?feed=rss2",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Phodal-狼和凤凰",
@@ -87,7 +94,8 @@
         "rss": "https://www.phodal.com/blog/feeds/atom/",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "追梦人物",
@@ -96,7 +104,8 @@
         "rss": "https://www.zmrenwu.com/rss.xml",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Piglei",
@@ -105,7 +114,8 @@
         "rss": "https://www.piglei.com/feeds/latest/",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "罗磊的独立博客",
@@ -114,16 +124,18 @@
         "rss": "https://luolei.org/rss.xml",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "开源实验室",
         "url": "https://kymjs.com/",
         "description": "张涛的开源实验室博客,为你讲述 android,kotlin,协程,闭包,lambda,sdk,studio,等优质开发技术",
         "rss": "https://kymjs.com/feed.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "依云's Blog",
@@ -141,7 +153,8 @@
         "rss": "https://greatdk.com/rss",
         "status": "active",
         "added_date": "2026-06-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "卡片创作实验室",
@@ -150,7 +163,8 @@
         "rss": "",
         "status": "no_rss",
         "added_date": "2026-06-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Skywind Inside",
@@ -177,7 +191,8 @@
         "rss": "https://lutaonan.com/rss.xml",
         "status": "active",
         "added_date": "2026-06-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "iTimothy",
@@ -193,9 +208,10 @@
         "url": "https://blog.miniasp.com/",
         "description": "記載著 Will 在網路世界的學習心得與技術分享 - 記載著 Will 在網路世界的學習心得與技術分享 - The Will Will Web",
         "rss": "https://feeds.feedburner.com/TheWillWillWeb",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-06-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "木木木木木",
@@ -213,7 +229,8 @@
         "rss": "https://blog.debuginn.com/index.xml",
         "status": "active",
         "added_date": "2026-06-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "forecho's Blog",
@@ -222,7 +239,8 @@
         "rss": "https://blog.forecho.com/atom.xml",
         "status": "active",
         "added_date": "2026-06-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "GeekPlux",
@@ -231,7 +249,8 @@
         "rss": "https://geekplux.com/feed.xml",
         "status": "active",
         "added_date": "2026-06-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "方运的博客",
@@ -240,7 +259,8 @@
         "rss": "",
         "status": "no_rss",
         "added_date": "2026-06-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "囧克斯",
@@ -267,7 +287,8 @@
         "rss": "https://blog.ichr.me/atom.xml",
         "status": "active",
         "added_date": "2026-06-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "唐巧的博客",
@@ -276,7 +297,8 @@
         "rss": "https://blog.devtang.com/atom.xml",
         "status": "active",
         "added_date": "2026-06-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "OneV's Den",
@@ -285,7 +307,8 @@
         "rss": "https://onevcat.com/feed",
         "status": "active",
         "added_date": "2026-06-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "鸟窝",
@@ -294,7 +317,8 @@
         "rss": "https://colobu.com/atom.xml",
         "status": "active",
         "added_date": "2026-06-11",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Limboy's HQ",
@@ -312,16 +336,18 @@
         "rss": "https://blog.cnbang.net/feed/",
         "status": "active",
         "added_date": "2026-06-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "I'm TualatriX",
         "url": "https://imtx.me",
         "description": "图拉鼎（TualatriX）的个人主页，分享围绕着独立产品开发、iOS 开发、Web 开发等心路历程。",
         "rss": "http://feeds.feedburner.com/tualatrix",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-06-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "kok的笔记本",
@@ -330,7 +356,8 @@
         "rss": "https://wocai.de/index.xml",
         "status": "active",
         "added_date": "2026-06-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "WUJINGQUAN",
@@ -339,7 +366,8 @@
         "rss": "https://www.wujingquan.com/feed",
         "status": "active",
         "added_date": "2026-06-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "ISLAND",
@@ -348,7 +376,8 @@
         "rss": "https://youngxhui.top/index.xml",
         "status": "active",
         "added_date": "2026-06-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "林中阴影",
@@ -357,7 +386,8 @@
         "rss": "https://blog.heysh.xyz/feed.xml",
         "status": "active",
         "added_date": "2026-06-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Jiajun的技术笔记",
@@ -366,7 +396,8 @@
         "rss": "https://jiajunhuang.com/rss",
         "status": "active",
         "added_date": "2026-06-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "白宦成",
@@ -375,7 +406,8 @@
         "rss": "https://www.ixiqin.com/feed/",
         "status": "active",
         "added_date": "2026-06-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Yihui Xie",
@@ -384,7 +416,8 @@
         "rss": "https://yihui.org/index.xml",
         "status": "active",
         "added_date": "2026-06-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Usubeni Fantasy",
@@ -393,7 +426,8 @@
         "rss": "https://ssshooter.com/rss.xml",
         "status": "active",
         "added_date": "2026-06-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "KAIX.IN",
@@ -402,7 +436,8 @@
         "rss": "https://kaix.in/feed/",
         "status": "active",
         "added_date": "2026-06-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "高金的博客",
@@ -411,7 +446,8 @@
         "rss": "https://igaojin.me/atom.xml",
         "status": "active",
         "added_date": "2026-06-22",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "谢乾坤",
@@ -429,7 +465,8 @@
         "rss": "https://igaojin.me/atom.xml",
         "status": "active",
         "added_date": "2026-07-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "臨池不輟",
@@ -438,7 +475,8 @@
         "rss": "https://keelii.com/atom.xml",
         "status": "active",
         "added_date": "2026-07-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "见字如面",
@@ -447,7 +485,8 @@
         "rss": "https://hiwannz.com/feed",
         "status": "active",
         "added_date": "2026-07-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "把酒诗代码",
@@ -456,16 +495,18 @@
         "rss": "https://102no.com/atom.xml",
         "status": "active",
         "added_date": "2026-07-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "江边的旱鸭子",
         "url": "https://joouis.com/",
         "description": "Stand high, think different.",
         "rss": "https://joouis.com/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-07-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "思有云",
@@ -474,16 +515,18 @@
         "rss": "https://www.ioiox.com/feed/",
         "status": "active",
         "added_date": "2026-07-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Jiayin Zhu",
         "url": "https://jyzhu.top/",
         "description": "",
         "rss": "https://jyzhu.top/feed.xml",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-07-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "范叶亮",
@@ -492,7 +535,8 @@
         "rss": "https://leovan.me/feed",
         "status": "active",
         "added_date": "2026-07-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "CodeSky 代码天空",
@@ -501,7 +545,8 @@
         "rss": "https://www.codesky.me/feed",
         "status": "active",
         "added_date": "2026-07-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Just lepture",
@@ -510,7 +555,8 @@
         "rss": "https://lepture.com/feed.xml",
         "status": "active",
         "added_date": "2026-07-13",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "idealclover",
@@ -519,25 +565,28 @@
         "rss": "https://idealclover.top/feed",
         "status": "active",
         "added_date": "2026-07-14",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "陈看川",
         "url": "https://kanchuan.com/",
         "description": "分享原创开发技术和服务运营笔记，探索个人开发者成长之道。",
         "rss": "https://kanchuan.com/feed.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-07-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "崎径 其镜",
         "url": "https://www.z16388.top/",
         "description": "求学道路上的行车记录仪",
         "rss": "https://www.z16388.top/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-07-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "加菲猫的创客工坊",
@@ -546,25 +595,28 @@
         "rss": "https://www.gaficat.com/atom.xml",
         "status": "active",
         "added_date": "2026-07-20",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "胡涂说",
         "url": "https://hutusi.com/",
         "description": "胡涂说博客/好奇心周刊",
         "rss": "https://hutusi.com/feed.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-07-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "四公子的剑",
         "url": "https://www.965.one/",
         "description": "始于俗世，心存善念",
         "rss": "https://www.965.one/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-07-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "I‘m Hang",
@@ -573,16 +625,18 @@
         "rss": "https://huhuhang.com/feed",
         "status": "active",
         "added_date": "2026-07-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "晚花行乐",
         "url": "https://www.lfhacks.com/",
         "description": "LFhacks.com is a personal blog.",
         "rss": "https://www.lfhacks.com/index.xml",
-        "status": "no_rss",
+        "status": "archived",
         "added_date": "2026-08-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "oldj",
@@ -591,7 +645,8 @@
         "rss": "https://oldj.net/rss.xml",
         "status": "active",
         "added_date": "2026-08-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "以梦喂马",
@@ -600,7 +655,8 @@
         "rss": "https://www.hwdef.org/index.xml",
         "status": "active",
         "added_date": "2026-08-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "龚成博客",
@@ -609,7 +665,8 @@
         "rss": "https://laogongshuo.com/feed",
         "status": "active",
         "added_date": "2026-08-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Seven's blog",
@@ -618,7 +675,8 @@
         "rss": "https://blog.diqigan.cn/atom.xml",
         "status": "active",
         "added_date": "2026-08-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "治部少辅",
@@ -634,9 +692,10 @@
         "url": "https://dosk.win/",
         "description": "SpringHack 的无名技术小站",
         "rss": "https://dosk.win/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Xieisabug",
@@ -654,7 +713,8 @@
         "rss": "https://www.wyr.me/rss.xml",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "清竹志-(原清竹茶馆)",
@@ -672,7 +732,8 @@
         "rss": "https://scottyeung.top/atom.xml",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Origin - Singee's Blog",
@@ -681,7 +742,8 @@
         "rss": "https://blog.singee.me/atom.xml",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "码志",
@@ -690,7 +752,8 @@
         "rss": "https://mazhuang.org/feed.xml",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "北门清燕",
@@ -699,7 +762,8 @@
         "rss": "https://bmqy.net/feed.xml",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "秋安",
@@ -708,7 +772,8 @@
         "rss": "https://z.arlmy.me/atom.xml",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "保罗的小宇宙",
@@ -717,16 +782,18 @@
         "rss": "https://paugram.com/feed/",
         "status": "active",
         "added_date": "2026-08-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "失眠海峡 - 我要与你坦诚相见",
         "url": "https://blog.imalan.cn/",
         "description": "我要与你坦诚相见",
         "rss": "https://blog.imalan.cn/feed/index.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-08-24",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "wuxinhua",
@@ -744,16 +811,18 @@
         "rss": "https://tumutanzi.com/feed",
         "status": "active",
         "added_date": "2026-08-24",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Jun Xie",
         "url": "https://www.seis-jun.xyz/",
         "description": "Jun Xie — Seismologist at Academy of Precision Measurement Science and Technology",
         "rss": "https://www.seis-jun.xyz/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-08-25",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "暗无天日",
@@ -762,7 +831,8 @@
         "rss": "https://www.lujun9972.win/rss.xml",
         "status": "active",
         "added_date": "2026-08-25",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "师兄的林间小屋",
@@ -771,7 +841,8 @@
         "rss": "https://refined-x.com/rss.xml",
         "status": "active",
         "added_date": "2026-08-25",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Jacky Wong",
@@ -780,7 +851,8 @@
         "rss": "https://jw1.dev/atom.xml",
         "status": "active",
         "added_date": "2026-08-26",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "王欣说AI",
@@ -789,16 +861,18 @@
         "rss": "https://wangxin.io/atom.xml",
         "status": "active",
         "added_date": "2026-08-26",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Jartto's blog",
         "url": "http://jartto.wang/",
         "description": "最遗憾的不是把梦想丢在路上，而是梦想从未上路",
         "rss": "http://jartto.wang/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-08-26",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "披萨盒的赛博日志",
@@ -807,7 +881,8 @@
         "rss": "https://blog.pushihao.com/atom.xml",
         "status": "active",
         "added_date": "2026-08-26",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "阳志平",
@@ -834,7 +909,8 @@
         "rss": "https://www.liesauer.net/blog/feed/",
         "status": "active",
         "added_date": "2026-08-28",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Beyond the void",
@@ -852,7 +928,8 @@
         "rss": "https://1byte.io/articles/index.xml",
         "status": "active",
         "added_date": "2026-08-31",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "BMPI",
@@ -861,7 +938,8 @@
         "rss": "https://www.bmpi.dev/index.xml",
         "status": "active",
         "added_date": "2026-08-31",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "61’s life",
@@ -870,7 +948,8 @@
         "rss": "https://61.life/feed.xml",
         "status": "active",
         "added_date": "2026-08-31",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Power's Wiki",
@@ -879,34 +958,38 @@
         "rss": "https://wiki-power.com/feed_rss_created.xml",
         "status": "active",
         "added_date": "2026-08-31",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Tripper Press",
         "url": "https://tripper.press/",
         "description": "Take Photo, Think Seriously",
         "rss": "https://tripper.press/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-08-31",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "@Lenciel",
         "url": "https://lenciel.com/",
         "description": "lenciel's blog",
         "rss": "https://lenciel.com/feed.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-09-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "M-x Chris-An-Emacser",
         "url": "https://chriszheng.science/",
         "description": "一个Emacs爱好者的个人网站.",
         "rss": "https://chriszheng.science/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-09-04",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "第七星尘的独立博客",
@@ -915,7 +998,8 @@
         "rss": "https://blog.star7th.com/feed",
         "status": "active",
         "added_date": "2026-09-04",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Random Thoughts",
@@ -924,7 +1008,8 @@
         "rss": "https://blog.joway.io/index.xml",
         "status": "active",
         "added_date": "2026-09-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Ground Oddity",
@@ -942,7 +1027,8 @@
         "rss": "https://ipotato.me/feed",
         "status": "active",
         "added_date": "2026-09-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "嵌入式工程猫的博客",
@@ -951,7 +1037,8 @@
         "rss": "https://blog.vvzero.com/atom.xml",
         "status": "active",
         "added_date": "2026-09-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "HCLonely Blog",
@@ -960,7 +1047,8 @@
         "rss": "https://blog.hclonely.com/rss2.xml",
         "status": "active",
         "added_date": "2026-09-15",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Steve Sun",
@@ -969,7 +1057,8 @@
         "rss": "https://sund.site/index.xml",
         "status": "active",
         "added_date": "2026-09-20",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "SimonAKing",
@@ -978,7 +1067,8 @@
         "rss": "https://simonaking.com/blog/atom.xml",
         "status": "active",
         "added_date": "2026-09-20",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "掘墓人的小铲子",
@@ -987,7 +1077,8 @@
         "rss": "https://juemuren4449.com/feed",
         "status": "active",
         "added_date": "2026-09-22",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Tinyfool的个人网站",
@@ -996,7 +1087,8 @@
         "rss": "https://codechina.org/feed/",
         "status": "active",
         "added_date": "2026-09-22",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Muyun99 的杂谈",
@@ -1005,7 +1097,8 @@
         "rss": "https://muyun.work/feed/",
         "status": "active",
         "added_date": "2026-09-22",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "李宇Blog",
@@ -1023,7 +1116,8 @@
         "rss": "https://mianao.info/atom.xml",
         "status": "active",
         "added_date": "2026-09-24",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "西灵号 - 西灵沉船",
@@ -1041,7 +1135,8 @@
         "rss": "https://blog.mk1.io/rss.xml",
         "status": "active",
         "added_date": "2026-09-28",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "news view",
@@ -1050,7 +1145,8 @@
         "rss": "https://zsqk.github.io/news/feed",
         "status": "active",
         "added_date": "2026-09-28",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "伪斜杠青年",
@@ -1059,7 +1155,8 @@
         "rss": "https://i.lckiss.com/?feed=rss2",
         "status": "active",
         "added_date": "2026-09-28",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "双绞麻痹",
@@ -1068,7 +1165,8 @@
         "rss": "https://numb.tech/atom.xml",
         "status": "active",
         "added_date": "2026-09-29",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "ZedeX",
@@ -1077,7 +1175,8 @@
         "rss": "https://zedex.cn/index.xml",
         "status": "active",
         "added_date": "2026-09-29",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Louis C Deng's Blog",
@@ -1086,7 +1185,8 @@
         "rss": "https://blog.aeilot.top/index.xml",
         "status": "active",
         "added_date": "2026-09-29",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "云游君的小站",
@@ -1095,7 +1195,8 @@
         "rss": "https://www.yunyoujun.cn/atom.xml",
         "status": "active",
         "added_date": "2026-09-29",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "WuSiYu Blog - IT相关各种折腾",
@@ -1104,7 +1205,8 @@
         "rss": "https://wusiyu.me/feed/",
         "status": "active",
         "added_date": "2026-09-29",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "祝融说",
@@ -1113,7 +1215,8 @@
         "rss": "https://zhurongshuo.com/index.xml",
         "status": "active",
         "added_date": "2026-10-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "ABB00717's Blog",
@@ -1122,7 +1225,8 @@
         "rss": "https://blog.abb00717.com/index.xml",
         "status": "active",
         "added_date": "2026-10-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Fei's Tours & Tales",
@@ -1131,7 +1235,8 @@
         "rss": "https://www.feifun.cn/feed.xml",
         "status": "active",
         "added_date": "2026-10-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "xulihang's blog",
@@ -1147,9 +1252,10 @@
         "url": "https://blog.est.im/",
         "description": "This blog is rated 🔞, viewer discretion is advised",
         "rss": "https://feeds.feedburner.com/initiative",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-10-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Lex Blog",
@@ -1158,7 +1264,8 @@
         "rss": "https://dreams.plus/rss.xml",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "菲兹克斯喵",
@@ -1167,7 +1274,8 @@
         "rss": "https://physnya.top/atom.xml",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "給安",
@@ -1185,7 +1293,8 @@
         "rss": "https://tortorse.com/atom.xml",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "EdNovas的小站",
@@ -1194,7 +1303,8 @@
         "rss": "https://ednovas.xyz/atom.xml",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "LiesAuer's Blog",
@@ -1203,7 +1313,8 @@
         "rss": "https://www.liesauer.net/blog/feed/",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "捻墨运营笔记",
@@ -1221,7 +1332,8 @@
         "rss": "https://re.karlbaey.top/rss.xml",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "码农明明桑",
@@ -1230,7 +1342,8 @@
         "rss": "https://isming.me/index.xml",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "安志合的学习博客",
@@ -1239,16 +1352,18 @@
         "rss": "https://chegva.com/feed",
         "status": "active",
         "added_date": "2026-10-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "SuperGrey 的筆記本",
         "url": "https://supergrey.bearblog.dev/",
         "description": "有感而發，忍不住想自己寫點東西——動漫感想、讀書心得，以及各種隨筆。",
         "rss": "https://supergrey.bearblog.dev/feed/",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-10-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Sagasu",
@@ -1257,7 +1372,8 @@
         "rss": "https://www.sagasu.art/rss.xml",
         "status": "active",
         "added_date": "2026-10-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Sunset 的重构博客",
@@ -1266,16 +1382,18 @@
         "rss": "https://blog.sunmkt.uk/feed.xml",
         "status": "active",
         "added_date": "2026-10-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Victor42",
         "url": "https://victor42.eth.limo/",
         "description": "科学、纪录片、博物馆爱好者；Excel狂魔；蹩脚开发者；UI/UX设计师；生活观察者",
         "rss": "https://victor42.eth.limo/index.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-10-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "hsfzxjy (Jingyi Xie)",
@@ -1284,7 +1402,8 @@
         "rss": "https://i.hsfzxjy.site/rss.xml",
         "status": "active",
         "added_date": "2026-10-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "尼普学种花",
@@ -1293,7 +1412,8 @@
         "rss": "https://kneep.top/index.xml",
         "status": "active",
         "added_date": "2026-10-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "x7aNote",
@@ -1302,7 +1422,8 @@
         "rss": "https://xeonzilla.top/feed.xml",
         "status": "active",
         "added_date": "2026-10-13",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "王圆圆",
@@ -1311,7 +1432,8 @@
         "rss": "https://www.iconpik.com/rss/",
         "status": "active",
         "added_date": "2026-10-13",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "酥米的小站",
@@ -1320,16 +1442,18 @@
         "rss": "https://www.sumi233.top/rss.xml",
         "status": "active",
         "added_date": "2026-10-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "孟坤博客",
         "url": "https://mkblog.cn/",
         "description": "互联网+分享+科技+吐槽=孟坤博客",
         "rss": "https://mkblog.cn/feed/",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "KEKKJ BLOG",
@@ -1338,7 +1462,8 @@
         "rss": "https://kekkj123.github.io/RSS_atom.xml",
         "status": "active",
         "added_date": "2026-10-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "阁子",
@@ -1347,7 +1472,8 @@
         "rss": "https://dfine.tech/atom.xml",
         "status": "active",
         "added_date": "2026-10-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "太隐",
@@ -1356,7 +1482,8 @@
         "rss": "https://wangyurui.com/feed.xml",
         "status": "active",
         "added_date": "2026-10-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "GISerLab",
@@ -1365,16 +1492,18 @@
         "rss": "https://blog.giserlab.cn/rss.xml",
         "status": "active",
         "added_date": "2026-10-19",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "云海札记",
         "url": "https://www.auvetu.com/",
         "description": "云海札记是一个基于 Astro 与 Firefly 搭建的个人博客，用来记录故事随笔、阅读札记与日常思考。",
         "rss": "https://auvetu.com/rss.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-19",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "TimochanのBlog",
@@ -1383,7 +1512,8 @@
         "rss": "https://www.timochan.cn/feed",
         "status": "active",
         "added_date": "2026-10-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Time Friend",
@@ -1392,7 +1522,8 @@
         "rss": "https://time-friend.com/zh/index.xml",
         "status": "active",
         "added_date": "2026-10-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "宗宗酱",
@@ -1401,7 +1532,8 @@
         "rss": "https://ygz.ink/feed",
         "status": "active",
         "added_date": "2026-10-21",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Mingnify",
@@ -1419,7 +1551,8 @@
         "rss": "https://www.cheshirex.com/feed",
         "status": "active",
         "added_date": "2026-10-22",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "子舒的博客",
@@ -1428,7 +1561,8 @@
         "rss": "https://zishu.me/index.xml",
         "status": "active",
         "added_date": "2026-10-22",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "CatCoding",
@@ -1437,16 +1571,18 @@
         "rss": "https://catcoding.me/atom.xml",
         "status": "active",
         "added_date": "2026-10-26",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "晚晴幽草轩",
         "url": "https://www.jeffjade.com",
         "description": "晚晴幽草轩；名字取自：“天意怜幽草，人间重晚晴”。专注互联网开发（Web 大前端、快应用、小程序），以及分享优质网站、AI 应用、效率工具、心得感悟等内容。",
         "rss": "https://www.jeffjade.com/atom.xml",
-        "status": "active",
+        "status": "no_rss",
         "added_date": "2026-10-28",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "橙树志 ｜ citydatum - 过已过，来未来，唯当下",
@@ -1455,7 +1591,8 @@
         "rss": "https://citydatum.cn/feed",
         "status": "active",
         "added_date": "2026-10-28",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Jake Tao",
@@ -1464,7 +1601,8 @@
         "rss": "https://jaketao.com/feed",
         "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "任霏博",
@@ -1473,7 +1611,8 @@
         "rss": "https://blog.renfei.net/rss.xml",
         "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "知行",
@@ -1482,7 +1621,8 @@
         "rss": "https://blog.gis2all.top/rss.xml",
         "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "雪的数字花园 ❄️",
@@ -1491,16 +1631,18 @@
         "rss": "https://blog.rnm.gv.uy/atom.xml",
         "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "逸思杂陈",
         "url": "https://blog.ponder.work/",
         "description": "学习 思考 行动 Python",
         "rss": "https://blog.ponder.work/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Wayne的博客",
@@ -1509,7 +1651,8 @@
         "rss": "https://blog.michealwayne.cn/atom.xml",
         "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "黑羽的个人博客",
@@ -1518,7 +1661,8 @@
         "rss": "https://blog.thetbw.xyz/feed",
         "status": "active",
         "added_date": "2026-10-30",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "luozhiyun`s Blog",
@@ -1527,7 +1671,8 @@
         "rss": "https://www.luozhiyun.com/feed",
         "status": "active",
         "added_date": "2026-11-02",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "LoRexxar's Blog",
@@ -1536,7 +1681,8 @@
         "rss": "https://lorexxar.cn/atom.xml",
         "status": "active",
         "added_date": "2026-11-02",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "泠泫凝的异次元空间",
@@ -1545,7 +1691,8 @@
         "rss": "https://lxnchan.cn/atom.xml",
         "status": "active",
         "added_date": "2026-11-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "土豆不好吃",
@@ -1554,7 +1701,8 @@
         "rss": "https://dmesg.app/feed",
         "status": "active",
         "added_date": "2026-11-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Mox的笔记库",
@@ -1563,7 +1711,8 @@
         "rss": "https://mocusez.site/zh-CN/atom.xml",
         "status": "active",
         "added_date": "2026-11-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "刘果",
@@ -1572,7 +1721,8 @@
         "rss": "https://www.liu-guo.com/rss.xml",
         "status": "active",
         "added_date": "2026-11-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "kn007的个人博客",
@@ -1581,7 +1731,8 @@
         "rss": "https://kn007.net/feed/",
         "status": "active",
         "added_date": "2026-11-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "离别歌",
@@ -1590,7 +1741,8 @@
         "rss": "https://www.leavesongs.com/feed/",
         "status": "active",
         "added_date": "2026-11-03",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "ChangYo's Blog",
@@ -1599,7 +1751,8 @@
         "rss": "https://changyo.me/index.xml",
         "status": "active",
         "added_date": "2026-11-04",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "月夜Moonlight",
@@ -1608,7 +1761,8 @@
         "rss": "https://moonlites.org/index.xml",
         "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "ImCBC",
@@ -1617,7 +1771,8 @@
         "rss": "https://imcbc.cn/index.xml",
         "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "猫涅的秘密结社",
@@ -1626,7 +1781,8 @@
         "rss": "https://www.maonie.top/atom.xml",
         "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "撕心砸念",
@@ -1635,7 +1791,8 @@
         "rss": "https://www.zanian.vip/feed.xml",
         "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "瓜瓜的博客",
@@ -1644,16 +1801,18 @@
         "rss": "https://blog.twomelon.com/feed.xml",
         "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "宝硕博客",
         "url": "https://blog.baoshuo.ren/",
         "description": "宝硕博客 —— Baoshuo (@renbaoshuo) 随便写东西的地方，以技术向博文为主，生活向博文为辅。",
         "rss": "https://blog.baoshuo.ren/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "夜法之书",
@@ -1662,7 +1821,8 @@
         "rss": "https://blog.17lai.site/atom.xml",
         "status": "active",
         "added_date": "2026-11-05",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Samadhi",
@@ -1671,7 +1831,8 @@
         "rss": "https://samadhi.blog/feed.xml",
         "status": "active",
         "added_date": "2026-11-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Moe Blog",
@@ -1680,7 +1841,8 @@
         "rss": "https://1loli.link/feed/",
         "status": "active",
         "added_date": "2026-11-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "WKLKEN THINKING",
@@ -1689,7 +1851,8 @@
         "rss": "https://wklken.me/index.xml",
         "status": "active",
         "added_date": "2026-11-06",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "扯氮集",
@@ -1705,9 +1868,10 @@
         "url": "https://glumes.com/",
         "description": "关注图形、图像、音视频、FFmpeg、Android、Python、C++等技术。",
         "rss": "https://glumes.com/index.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-09",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "LiuShen's Blog",
@@ -1716,7 +1880,8 @@
         "rss": "https://blog.liushen.fun/atom.xml",
         "status": "active",
         "added_date": "2026-11-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "龙爪槐守望者",
@@ -1725,16 +1890,18 @@
         "rss": "https://www.ftium4.com/rss.xml",
         "status": "active",
         "added_date": "2026-11-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "杜老师说",
         "url": "https://dusays.com/",
         "description": "云计算运维讲师杜老师私人技术博客，主要分享一些运维技术、经验；本博客每六天更新，欢迎订阅。",
         "rss": "https://dusays.com/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-10",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "潮流周刊",
@@ -1743,7 +1910,8 @@
         "rss": "https://weekly.tw93.fun/rss.xml",
         "status": "active",
         "added_date": "2026-11-11",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "犀利豆的博客",
@@ -1761,7 +1929,8 @@
         "rss": "https://www.skyue.com/feed/",
         "status": "active",
         "added_date": "2026-11-11",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "东东's Blog",
@@ -1770,7 +1939,8 @@
         "rss": "https://blog.yasking.org/atom.xml",
         "status": "active",
         "added_date": "2026-11-12",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "阿尔的代码屋",
@@ -1779,7 +1949,8 @@
         "rss": "https://blog.algieba12.cn/atom.xml",
         "status": "active",
         "added_date": "2026-11-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "俟河清",
@@ -1788,16 +1959,18 @@
         "rss": "https://naive514.top/atom.xml",
         "status": "active",
         "added_date": "2026-11-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Yiran's Blog",
         "url": "https://blog.zhouyiran.link/",
         "description": "Yiran Zhou's personal website",
         "rss": "https://blog.zhouyiran.link/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Indie Dev Weekly",
@@ -1806,7 +1979,8 @@
         "rss": "https://www.shudao.wang/feed.xml",
         "status": "active",
         "added_date": "2026-11-16",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "皓子的小站",
@@ -1824,7 +1998,8 @@
         "rss": "https://shuiba.co/feed",
         "status": "active",
         "added_date": "2026-11-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "闲人LIFE",
@@ -1833,7 +2008,8 @@
         "rss": "https://www.xianrenlife.com/feeds/posts/default",
         "status": "active",
         "added_date": "2026-11-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "人工智障研究所",
@@ -1842,16 +2018,18 @@
         "rss": "https://aizhiz.com/rss.xml",
         "status": "active",
         "added_date": "2026-11-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "JaSpirit的万事",
         "url": "https://blog.jaspirit.cc/",
         "description": "It's DEFICIENCY OF KNOWLEDGE that limits your freedom!",
         "rss": "https://blog.jaspirit.cc/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "SIMON BLOG",
@@ -1869,7 +2047,8 @@
         "rss": "https://blog.sayori.org/rss.xml",
         "status": "active",
         "added_date": "2026-11-19",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Bluemangoo's Blog",
@@ -1878,7 +2057,8 @@
         "rss": "https://blog.bluemangoo.net/rss.xml",
         "status": "active",
         "added_date": "2026-11-20",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "WUSANLE.FUN",
@@ -1887,7 +2067,8 @@
         "rss": "https://wusanle.fun/rss.php",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "BudNote",
@@ -1896,7 +2077,8 @@
         "rss": "https://bducds.de/index.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Zoe — AI Infra",
@@ -1905,7 +2087,8 @@
         "rss": "https://zoe.im/rss.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "亦幸小阁",
@@ -1914,16 +2097,18 @@
         "rss": "https://hencte.top/rss.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Mengke's blog",
         "url": "https://mengke.me",
         "description": "A personal space on the cloud where I document my programming journey, sharing lessons, insights, and resources for fellow developers.",
         "rss": "https://mengke.me/feed.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Benson's blog",
@@ -1932,7 +2117,8 @@
         "rss": "https://blog.bensontech.dev/feed.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "阿東的AI手记",
@@ -1941,7 +2127,8 @@
         "rss": "https://antonailog.com/rss.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "FuTseYi",
@@ -1950,7 +2137,8 @@
         "rss": "https://www.futseyi.com/rss.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "帽之岛",
@@ -1966,9 +2154,10 @@
         "url": "https://lookpx.com/",
         "description": "",
         "rss": "https://lookpx.com/feed",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "印记",
@@ -1977,7 +2166,8 @@
         "rss": "https://yinji.org/feed.xml",
         "status": "active",
         "added_date": "2026-12-07",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Lyunvy",
@@ -1986,7 +2176,8 @@
         "rss": "https://blog.lyunvy.top/atom.xml",
         "status": "active",
         "added_date": "2026-12-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "王志满律师",
@@ -1995,7 +2186,8 @@
         "rss": "https://2019527.xyz/index.xml",
         "status": "active",
         "added_date": "2026-12-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Henry Z's blog",
@@ -2004,6 +2196,7 @@
         "rss": "https://changchen.me/atom.xml",
         "status": "active",
         "added_date": "2026-12-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     }
 ]
