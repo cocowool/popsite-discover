@@ -34,7 +34,7 @@
         "url": "https://zhangguanzhang.github.io/",
         "description": "",
         "rss": "https://zhangguanzhang.github.io/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-06-05",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -344,7 +344,7 @@
         "url": "https://imtx.me",
         "description": "图拉鼎（TualatriX）的个人主页，分享围绕着独立产品开发、iOS 开发、Web 开发等心路历程。",
         "rss": "http://feeds.feedburner.com/tualatrix",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-06-12",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -503,7 +503,7 @@
         "url": "https://joouis.com/",
         "description": "Stand high, think different.",
         "rss": "https://joouis.com/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-07-06",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -523,7 +523,7 @@
         "url": "https://jyzhu.top/",
         "description": "",
         "rss": "https://jyzhu.top/feed.xml",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-07-07",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -583,7 +583,7 @@
         "url": "https://www.z16388.top/",
         "description": "求学道路上的行车记录仪",
         "rss": "https://www.z16388.top/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-07-15",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -613,7 +613,7 @@
         "url": "https://www.965.one/",
         "description": "始于俗世，心存善念",
         "rss": "https://www.965.one/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-07-30",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -800,9 +800,10 @@
         "url": "https://wuxinhua.com/",
         "description": "Blog about Engineering, Start-up Business, Tech trends | wuxinhua.com",
         "rss": "https://wuxinhua.com/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-08-24",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "土木坛子",
@@ -819,7 +820,7 @@
         "url": "https://www.seis-jun.xyz/",
         "description": "Jun Xie — Seismologist at Academy of Precision Measurement Science and Technology",
         "rss": "https://www.seis-jun.xyz/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-08-25",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -966,7 +967,7 @@
         "url": "https://tripper.press/",
         "description": "Take Photo, Think Seriously",
         "rss": "https://tripper.press/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-08-31",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -1243,16 +1244,17 @@
         "url": "https://blog.xulihang.me/",
         "description": "",
         "rss": "https://blog.xulihang.me/feed/",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-08",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "est の 输入 输出和出入",
         "url": "https://blog.est.im/",
         "description": "This blog is rated 🔞, viewer discretion is advised",
         "rss": "https://feeds.feedburner.com/initiative",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-08",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -1360,7 +1362,7 @@
         "url": "https://supergrey.bearblog.dev/",
         "description": "有感而發，忍不住想自己寫點東西——動漫感想、讀書心得，以及各種隨筆。",
         "rss": "https://supergrey.bearblog.dev/feed/",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-10-10",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -1390,7 +1392,7 @@
         "url": "https://victor42.eth.limo/",
         "description": "科学、纪录片、博物馆爱好者；Excel狂魔；蹩脚开发者；UI/UX设计师；生活观察者",
         "rss": "https://victor42.eth.limo/index.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-12",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -1579,7 +1581,7 @@
         "url": "https://www.jeffjade.com",
         "description": "晚晴幽草轩；名字取自：“天意怜幽草，人间重晚晴”。专注互联网开发（Web 大前端、快应用、小程序），以及分享优质网站、AI 应用、效率工具、心得感悟等内容。",
         "rss": "https://www.jeffjade.com/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-10-28",
         "lang": "zh",
         "updated_date": "2026-12-09"
@@ -1918,9 +1920,10 @@
         "url": "https://xilidou.com/",
         "description": "犀利豆的博客——专注 Java 后端、Redis、Spring、Dubbo、分布式系统源码分析、高可用架构实践，以及 AI Agent Harness、Claude Code、Loop Engineering、Obsidian 作为 LLM IDE 等 AI 编程工程化探索。",
         "rss": "https://xilidou.com/atom.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-11",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "拾月的博客",
@@ -1987,9 +1990,10 @@
         "url": "https://howiehz.top/",
         "description": "互联网是一片海洋，网站犹如一座座孤岛漂浮在其上，唯有超链接将它们联系起来。而此处恰好就是一座小岛，欢迎访问皓子的小站。\n皓子的小站 - HowieHz's Website ~ An Island on the Internet.",
         "rss": "https://howiehz.top/rss.xml",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-11-17",
-        "lang": "zh"
+        "lang": "zh",
+        "updated_date": "2026-12-09"
     },
     {
         "name": "Shuibaco",
