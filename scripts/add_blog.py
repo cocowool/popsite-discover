@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 from urllib.parse import urlparse, urljoin
 
 # ==========================================
-# 1. 编码探测与修正逻辑
+# 1. 编码探测与修正逻辑 (保持不变)
 # ==========================================
 def get_encoding(response):
     content_type = response.headers.get('Content-Type', '')
@@ -45,7 +45,7 @@ def get_encoding(response):
     return 'utf-8'
 
 # ==========================================
-# 2. 根域名提取逻辑 (用于去重与比对)
+# 2. 根域名提取逻辑 (保持不变)
 # ==========================================
 def get_root_domain(url):
     parsed = urlparse(url)
@@ -63,7 +63,78 @@ def get_root_domain(url):
     return netloc
 
 # ==========================================
-# 3. 核心抓取逻辑
+# 3. 核心新增：三层漏斗 RSS 探测算法
+# ==========================================
+def discover_rss(target_url, soup, my_headers):
+    """智能探测 RSS地址，支持子域名降级与DOM语义挖掘"""
+    
+    # 第一层：标准协议探测 (HTML <link>)
+    tag_rss = soup.find('link', type=re.compile(r'application/(rss|atom)\+?xml?'))
+    if tag_rss and tag_rss.get('href'):
+        return urljoin(target_url, tag_rss['href'])
+
+    parsed = urlparse(target_url)
+    base_url = f"{parsed.scheme}://{parsed.netloc}"
+    common_paths = ['/feed', '/atom.xml', '/rss.xml', '/feed.xml', '/index.xml', '/?feed=rss2']
+    
+    candidates = []
+    
+    # 第二层：当前 URL 常见路径 + 启发式子域名探测
+    for path in common_paths:
+        candidates.append(base_url.rstrip('/') + path)
+        
+    netloc = parsed.netloc.lower()
+    root_domain = get_root_domain(target_url)
+    
+    # 如果当前是主域名 (如 hikarilan.life)，尝试 blog. 子域名
+    if netloc == root_domain:
+        candidates.append(f"{parsed.scheme}://blog.{root_domain}/atom.xml")
+        candidates.append(f"{parsed.scheme}://blog.{root_domain}/feed")
+        candidates.append(f"{parsed.scheme}://blog.{root_domain}/rss.xml")
+    # 如果当前是 blog. 子域名，尝试主域名
+    elif netloc.startswith('blog.'):
+        candidates.append(f"{parsed.scheme}://{root_domain}/atom.xml")
+
+    # 第三层：DOM 链接语义挖掘 (寻找页面内指向博客的 <a> 标签)
+    if soup:
+        for a_tag in soup.find_all('a', href=True):
+            href = a_tag['href']
+            text = a_tag.get_text(strip=True).lower()
+            # 匹配 URL 包含 /blog 或 文本包含 blog/博客/文章
+            if '/blog' in href or 'blog' in text or '博客' in text or '文章' in text:
+                abs_url = urljoin(target_url, href)
+                parsed_blog = urlparse(abs_url)
+                # 安全限制：只对同域或子域进行深度探测，防止跳转到外站死循环
+                if parsed_blog.netloc and parsed_blog.netloc.endswith(root_domain):
+                    blog_base = f"{parsed_blog.scheme}://{parsed_blog.netloc}{parsed_blog.path}".rstrip('/')
+                    for path in common_paths:
+                        candidates.append(blog_base + path)
+                        
+    # 去重并保持顺序
+    seen = set()
+    unique_candidates = []
+    for c in candidates:
+        if c not in seen:
+            seen.add(c)
+            unique_candidates.append(c)
+            
+    # 批量请求验证 (限制最大探测数，符合礼貌爬取原则)
+    for test_url in unique_candidates[:15]: 
+        try:
+            time.sleep(random.uniform(0.3, 0.8))
+            test_res = requests.get(test_url, headers=my_headers, timeout=5, allow_redirects=True)
+            if test_res.status_code == 200:
+                content_type = test_res.headers.get('Content-Type', '')
+                text_head = test_res.text[:200].strip()
+                if 'xml' in content_type or text_head.startswith('<?xml') or '<rss' in text_head or '<feed' in text_head:
+                    return test_url
+        except Exception:
+            pass
+            
+    return ""
+
+# ==========================================
+# 4. 核心抓取逻辑 (调用新的探测函数)
 # ==========================================
 def get_blog_info(target_url, method="requests"):
     try:
@@ -100,25 +171,8 @@ def get_blog_info(target_url, method="requests"):
             if og_description and og_description.get('content'):
                 blog_description = og_description['content'].strip()
 
-        blog_rss_url = ''
-        tag_rss = soup.find('link', type=re.compile(r'application/(rss|atom)\+?xml?'))
-        if tag_rss and tag_rss.get('href'):
-            blog_rss_url = urljoin(target_url, tag_rss['href'])
-        else:
-            common_paths = ['/feed', '/atom.xml', '/rss.xml', '/feed.xml', '/index.xml', '/?feed=rss2']
-            for path in common_paths:
-                try:
-                    time.sleep(random.uniform(0.3, 0.8))
-                    test_url = target_url.rstrip('/') + path
-                    test_res = requests.get(test_url, headers=my_headers, timeout=5)
-                    if test_res.status_code == 200:
-                        content_type = test_res.headers.get('Content-Type', '')
-                        text_head = test_res.text[:200].strip()
-                        if 'xml' in content_type or text_head.startswith('<?xml') or '<rss' in text_head or '<feed' in text_head:
-                            blog_rss_url = test_url
-                            break
-                except Exception:
-                    pass
+        # 使用新的智能探测函数
+        blog_rss_url = discover_rss(target_url, soup, my_headers)
 
         return {
             "name": blog_title,
@@ -127,14 +181,14 @@ def get_blog_info(target_url, method="requests"):
             "rss": blog_rss_url,
             "status": "active" if blog_rss_url else "no_rss",
             "added_date": time.strftime('%Y-%m-%d', time.localtime()),
-            "lang": "zh"  # 默认语言为中文
+            "lang": "zh"
         }
     except Exception as e:
         print(f"[-] 抓取失败: {e}")
         return None
 
 # ==========================================
-# 4. 数据管理与持久化逻辑 (支持预检与更新)
+# 5. 数据管理与持久化逻辑 (保持不变)
 # ==========================================
 def load_json_data(filename="tech-blog-lists-cn.json"):
     if os.path.exists(filename):
@@ -144,7 +198,6 @@ def load_json_data(filename="tech-blog-lists-cn.json"):
                 return data if isinstance(data, list) else []
         except json.JSONDecodeError:
             print(f"[-] 警告: {filename} 格式错误，将初始化为空列表。")
-            # print(json.JSONDecodeError)
     return []
 
 def save_json_data(data_list, filename="tech-blog-lists-cn.json"):
@@ -189,10 +242,10 @@ def edit_blog_data(data):
     return new_data
 
 # ==========================================
-# 5. 主程序入口
+# 6. 主程序入口 (保持不变)
 # ==========================================
 if __name__ == "__main__":
-    print("🚀 个人自媒体博客信息收集工具 v3.0 (支持预检与智能更新)")
+    print("🚀 个人自媒体博客信息收集工具 v3.1 (支持子域名与DOM智能探测)")
     print("💡 提示: 自动基于一级域名去重，支持比对差异并更新现有记录。\n")
     
     filename = "./data/blogs.json"
@@ -207,7 +260,6 @@ if __name__ == "__main__":
         if not target_url.startswith('http'):
             target_url = 'https://' + target_url
 
-        # 1. 预检查：基于根域名判断是否已存在
         root_domain = get_root_domain(target_url)
         existing_item = None
         existing_index = -1
@@ -218,7 +270,6 @@ if __name__ == "__main__":
                 existing_index = idx
                 break
 
-        # 2. 根据预检查结果决定流程
         if existing_item:
             print(f"\n⚠️  预检提示: 该博客的一级域名 ({root_domain}) 已存在于库中。")
             print(f"   现有记录: {existing_item.get('name')} ({existing_item.get('url')})")
@@ -227,7 +278,6 @@ if __name__ == "__main__":
                 print("[-] 已取消抓取。\n" + "-"*50 + "\n")
                 continue
         
-        # 3. 执行抓取
         print(f"\n正在抓取: {target_url} ...")
         new_data = get_blog_info(target_url)
         
@@ -235,7 +285,6 @@ if __name__ == "__main__":
             print("[-] 抓取失败，请检查 URL 是否正确或网络连接。\n" + "-"*50 + "\n")
             continue
 
-        # 4. 抓取后处理：比对与确认
         if existing_item:
             has_diff = show_diff(existing_item, new_data)
             if not has_diff:
@@ -244,9 +293,8 @@ if __name__ == "__main__":
                 
             update_choice = input("\n是否使用新抓取的信息更新现有记录？(y/n, 默认 y): ").strip().lower()
             if update_choice != 'n':
-                # 允许用户在更新前做最后的手动微调
                 final_data = edit_blog_data(new_data)
-                final_data['added_date'] = existing_item.get('added_date', time.strftime('%Y-%m-%d', time.localtime())) # 保留原始添加日期
+                final_data['added_date'] = existing_item.get('added_date', time.strftime('%Y-%m-%d', time.localtime())) 
                 
                 data_list[existing_index] = final_data
                 if save_json_data(data_list, filename):
@@ -254,7 +302,6 @@ if __name__ == "__main__":
             else:
                 print("[-] 已取消更新。\n")
         else:
-            # 全新博客：交互式修改后追加
             print("\n✅ 抓取成功！这是一个全新的博客记录。")
             final_data = edit_blog_data(new_data)
             data_list.append(final_data)

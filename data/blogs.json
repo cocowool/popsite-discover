@@ -2265,5 +2265,68 @@
         "status": "active",
         "added_date": "2026-12-10",
         "lang": "zh"
+    },
+    {
+        "name": "猫窝博客",
+        "url": "https://blog.wordtk.com/",
+        "description": "为读者而生的个人独立博客系统",
+        "rss": "https://blog.wordtk.com/feed.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "mephisto.cc",
+        "url": "https://mephisto.cc/",
+        "description": "Linux Python Travel",
+        "rss": "https://mephisto.cc/index.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "Watermelonabc的Blog",
+        "url": "https://blog.watermelonabc.top/",
+        "description": "欢迎来到 Watermelonabc 的 Blog 🥳，一个蒟蒻 CTFer 的自留地~",
+        "rss": "https://blog.watermelonabc.top/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "blog@real186526",
+        "url": "https://blog.186526.xyz/",
+        "description": "空中散步与四拍子。",
+        "rss": "https://blog.186526.xyz/index.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "Sean Wei",
+        "url": "https://blog.sean.taipei/",
+        "description": "資安、網路治理，以及那些我追下去的事",
+        "rss": "https://blog.sean.taipei/feed.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "Dax's Blog",
+        "url": "https://daolanx.me/",
+        "description": "Love tech, love life. Notes on full-stack & indie dev.",
+        "rss": "https://daolanx.me/en/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "HikariLan 贺兰星辰的个人主页",
+        "url": "https://hikarilan.life/",
+        "description": "半栈工程师 | 非科班转码 | 开源爱好者 | 欢迎跟我聊天！",
+        "rss": "https://blog.hikarilan.life/feed",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
     }
 ]
