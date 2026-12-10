@@ -2211,5 +2211,59 @@
         "status": "active",
         "added_date": "2026-12-09",
         "lang": "zh"
+    },
+    {
+        "name": "彭宏豪的个人博客",
+        "url": "https://penghh.fun/",
+        "description": "软件爱好者，分享好玩有趣的效率工具或软件，致力成为国内优质的工具测评媒体",
+        "rss": "https://penghh.fun/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "李不言的博客",
+        "url": "https://libuyan.top/",
+        "description": "技术学习与思考沉淀 — 沅芷澧兰，落木萧萧",
+        "rss": "https://libuyan.top/rss.xml/",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "叉息的空中咖啡馆",
+        "url": "https://www.xchere.fun/",
+        "description": "自在青年",
+        "rss": "https://www.xchere.fun/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "sjdhome",
+        "url": "https://sjdhome.com/",
+        "description": "在做浏览器的 AI 工程师，记录折腾细节、内心所想和生活。",
+        "rss": "https://sjdhome.com/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "Qaiu blog",
+        "url": "https://blog.qaiu.top/",
+        "description": "qaiu博客提供c4droid下载，以及手机编程相关资料 分享直链解析",
+        "rss": "https://blog.qaiu.top/feed",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "臣卜木曹的博客",
+        "url": "https://wuwei.fun/",
+        "description": "臣卜木曹的博客。全栈开发者。",
+        "rss": "https://wuwei.fun/feed",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
     }
 ]
