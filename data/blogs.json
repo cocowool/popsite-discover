@@ -2198,5 +2198,14 @@
         "added_date": "2026-12-08",
         "lang": "zh",
         "updated_date": "2026-12-09"
+    },
+    {
+        "name": "静静的小窝",
+        "url": "https://wznmickey.com/",
+        "description": "记录自己的感受与收获",
+        "rss": "https://wznmickey.com/rss2.xml",
+        "status": "active",
+        "added_date": "2026-12-09",
+        "lang": "zh"
     }
 ]
