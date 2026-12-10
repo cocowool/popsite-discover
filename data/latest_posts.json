@@ -10,9 +10,33 @@
     {
         "blog_name": "Time Friend",
         "blog_url": "https://time-friend.com/zh/",
-        "title": "团队推进衰减，交接链先变慢",
-        "link": "https://time-friend.com/zh/archive/how-agent-teams-keep-moving/",
-        "pub_date": "2026-12-18",
+        "title": "PVE 重启后服务没恢复：无人值守开发机怎么排查",
+        "link": "https://time-friend.com/zh/archive/verify-dev-machine-after-reboot/",
+        "pub_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "Pmal Teerts",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-10-Pmal-Teerts.html",
+        "pub_date": "2026-12-09",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "BMPI",
+        "blog_url": "https://www.bmpi.dev/",
+        "title": "用 AI Agent 造一台 4 位红石计算机",
+        "link": "https://www.bmpi.dev/dev/redstone-computer-museum/",
+        "pub_date": "2026-12-09",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "王圆圆",
+        "blog_url": "https://www.iconpik.com/",
+        "title": "走难走的路",
+        "link": "https://blog.iconpik.com/harder-road/",
+        "pub_date": "2026-12-09",
         "lang": "zh"
     },
     {
@@ -24,18 +48,18 @@
         "lang": "zh"
     },
     {
-        "blog_name": "KAIX.IN",
-        "blog_url": "https://kaix.in/",
-        "title": "BLOG. RSS. AI.",
-        "link": "https://kaix.in/2026/1208/",
-        "pub_date": "2026-12-08",
+        "blog_name": "宝硕博客",
+        "blog_url": "https://blog.baoshuo.ren/",
+        "title": "一支学生团队是如何进行技术选型与产品设计的？ —— 福 uu 重构历程回顾",
+        "link": "https://blog.baoshuo.ren/post/fzuhelper-refactor/",
+        "pub_date": "2026-12-09",
         "lang": "zh"
     },
     {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "地震仪",
-        "link": "https://www.seis-jun.xyz/blog/2026-12-09-seismometer.html",
+        "blog_name": "KAIX.IN",
+        "blog_url": "https://kaix.in/",
+        "title": "AI 不只是工具",
+        "link": "https://kaix.in/2026/1209/",
         "pub_date": "2026-12-08",
         "lang": "zh"
     },
@@ -60,6 +84,14 @@
         "blog_url": "https://blog.giserlab.cn/",
         "title": "把一张高程图，变成可旋转查看的 3D 地形",
         "link": "http://127.0.0.1:5201/post/把一张高程图变成可以转着看的-3d-地形",
+        "pub_date": "2026-12-08",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "东东's Blog",
+        "blog_url": "https://blog.yasking.org/",
+        "title": "Memos: 猜测 Notion 不再支持 Firefox 浏览器",
+        "link": "https://blog.yasking.org/a/1796812592",
         "pub_date": "2026-12-08",
         "lang": "zh"
     },
@@ -116,6 +148,14 @@
         "blog_url": "https://xeonzilla.top/",
         "title": "再见，麻枝准",
         "link": "https://xeonzilla.top/goodbye-maeda-jun/",
+        "pub_date": "2026-12-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "龙爪槐守望者",
+        "blog_url": "https://www.ftium4.com/",
+        "title": "体验碎周报第300期(2026.12.7)",
+        "link": "https://www.ftium4.com/ux-weekly-300.html",
         "pub_date": "2026-12-07",
         "lang": "zh"
     },
@@ -384,22 +424,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "龙爪槐守望者",
-        "blog_url": "https://www.ftium4.com/",
-        "title": "体验碎周报第299期(2026.11.30)",
-        "link": "https://www.ftium4.com/ux-weekly-299.html",
-        "pub_date": "2026-11-29",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "东东's Blog",
-        "blog_url": "https://blog.yasking.org/",
-        "title": "Memos: 再思「脱不下的长衫」",
-        "link": "https://blog.yasking.org/a/1795933523",
-        "pub_date": "2026-11-29",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Indie Dev Weekly",
         "blog_url": "https://www.shudao.wang/",
         "title": "独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding",
@@ -496,14 +520,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "BMPI",
-        "blog_url": "https://www.bmpi.dev/",
-        "title": "策引 2026 年度盘点：当市场冲高回落，规则守住了什么？",
-        "link": "https://www.bmpi.dev/money/myinvestpilot/2026_review/",
-        "pub_date": "2026-11-24",
-        "lang": "zh"
-    },
-    {
         "blog_name": "菲兹克斯喵",
         "blog_url": "https://physnya.top/",
         "title": "致密天体",
@@ -568,14 +584,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "王圆圆",
-        "blog_url": "https://www.iconpik.com/",
-        "title": "NAS Docker 升级 Ghost 6：MariaDB 迁移到 MySQL 的排错实录",
-        "link": "https://blog.iconpik.com/ghost-6-upgrade-mariadb-to-mysql-blog/",
-        "pub_date": "2026-11-20",
-        "lang": "zh"
-    },
-    {
         "blog_name": "EdNovas的小站",
         "blog_url": "https://ednovas.xyz/",
         "title": "2026 黑色星期五 VPS 与独立服务器促销汇总（持续更新）",
@@ -605,6 +613,14 @@
         "title": "STN 屎蛋审稿直播学习笔记",
         "link": "https://auvetu.com/posts/stn-writing-methods-note/",
         "pub_date": "2026-11-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "luozhiyun`s Blog",
+        "blog_url": "https://www.luozhiyun.com",
+        "title": "2026年我是如何开发一个app",
+        "link": "https://www.luozhiyun.com/archives/927",
+        "pub_date": "2026-11-15",
         "lang": "zh"
     },
     {
@@ -880,10 +896,58 @@
         "lang": "zh"
     },
     {
+        "blog_name": "静静的小窝",
+        "blog_url": "https://wznmickey.com/",
+        "title": "安卓系统出问题，除了安全模式，还有维修模式|Android fixing: safe mode, also repair mode.",
+        "link": "https://wznmickey.com/2026/fixAndroid/",
+        "pub_date": "2026-10-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "彭宏豪的个人博客",
+        "blog_url": "https://penghh.fun/",
+        "title": "AI 生成的文档一键转为可分享网页！这个 AI 工具太夯了【效率工具指南】",
+        "link": "https://penghh.fun/2026/10/30/2026-10-30-livepage/",
+        "pub_date": "2026-10-30",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "叉息的空中咖啡馆",
+        "blog_url": "https://www.xchere.fun/",
+        "title": "C语言学习",
+        "link": "https://www.xchere.fun/p/e4b3.html",
+        "pub_date": "2026-10-29",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "sjdhome",
+        "blog_url": "https://sjdhome.com/",
+        "title": "UTM 直通 USB 系统盘时，冷启动一闪就关机",
+        "link": "https://sjdhome.com/posts/utm-usb-boot-disk-cold-start/",
+        "pub_date": "2026-10-29",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Qaiu blog",
+        "blog_url": "https://blog.qaiu.top/",
+        "title": "云盘直链解析专业版宝塔部署（新手向）：Java项目部署",
+        "link": "https://blog.qaiu.top/archives/nfd-vip-baota-deploy-055",
+        "pub_date": "2026-10-29",
+        "lang": "zh"
+    },
+    {
         "blog_name": "ZedeX",
         "blog_url": "https://zedex.cn/",
         "title": "失业房贷现金流压力计算器：手里的现金，还能撑几个月？",
         "link": "https://zedex.cn/posts/2026/10/%E5%A4%B1%E4%B8%9A%E6%88%BF%E8%B4%B7%E7%8E%B0%E9%87%91%E6%B5%81%E5%8E%8B%E5%8A%9B%E8%AE%A1%E7%AE%97%E5%99%A8/",
+        "pub_date": "2026-10-28",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "臣卜木曹的博客",
+        "blog_url": "https://wuwei.fun/",
+        "title": "读懂 MakerDAO 合约源码：一笔 DAI 从诞生到清算",
+        "link": "https://wuwei.fun/dao-solidity",
         "pub_date": "2026-10-28",
         "lang": "zh"
     },
@@ -1100,14 +1164,6 @@
         "blog_url": "https://blog.twomelon.com/",
         "title": "夏天以后",
         "link": "https://blog.twomelon.com/articles/after-summer/",
-        "pub_date": "2026-09-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "宝硕博客",
-        "blog_url": "https://blog.baoshuo.ren/",
-        "title": "介绍 Expo Harmony —— 让 Expo 在 HarmonyOS 上轻松运行",
-        "link": "https://blog.baoshuo.ren/post/expo-harmony/",
         "pub_date": "2026-09-11",
         "lang": "zh"
     },
