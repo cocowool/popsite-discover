@@ -16,6 +16,22 @@
         "lang": "zh"
     },
     {
+        "blog_name": "0x01 byte",
+        "blog_url": "https://1byte.io/",
+        "title": "如何学油画",
+        "link": "https://1byte.io/articles/painting/",
+        "pub_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "xulihang's blog",
+        "blog_url": "https://blog.xulihang.me/",
+        "title": "PDF文字乱码问题与修复方法",
+        "link": "https://blog.xulihang.me/fix-pdf-garbled-text/",
+        "pub_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
         "blog_name": "LiesAuer's Blog",
         "blog_url": "https://liesauer.net/blog/",
         "title": "写了一个节日头像小程序",
@@ -28,6 +44,22 @@
         "blog_url": "https://chegva.com/",
         "title": "Claude工程负责人：你把AI用的太小了",
         "link": "https://chegva.com/6847.html",
+        "pub_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "王圆圆",
+        "blog_url": "https://www.iconpik.com/",
+        "title": "UI SDK体验",
+        "link": "https://blog.iconpik.com/ui-sdk/",
+        "pub_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "柴郡猫",
+        "blog_url": "https://www.cheshirex.com/",
+        "title": "腾讯云2026年双12秒杀活动 2核2G5M58元年 2核4G5M88元年 4核8G12M298元年",
+        "link": "https://www.cheshirex.com/11831.html",
         "pub_date": "2026-12-11",
         "lang": "zh"
     },
@@ -140,14 +172,6 @@
         "blog_url": "https://www.bmpi.dev/",
         "title": "用 AI Agent 造一台 4 位红石计算机",
         "link": "https://www.bmpi.dev/dev/redstone-computer-museum/",
-        "pub_date": "2026-12-09",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "王圆圆",
-        "blog_url": "https://www.iconpik.com/",
-        "title": "走难走的路",
-        "link": "https://blog.iconpik.com/harder-road/",
         "pub_date": "2026-12-09",
         "lang": "zh"
     },
@@ -296,6 +320,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Indie Dev Weekly",
+        "blog_url": "https://www.shudao.wang/",
+        "title": "独立开发周记 199：石头落地",
+        "link": "https://shudao.wang/blog/weekly/weekly-199",
+        "pub_date": "2026-12-06",
+        "lang": "zh"
+    },
+    {
         "blog_name": "OneV's Den",
         "blog_url": "https://onevcat.com/",
         "title": "一些关于开发的杂谈话题 - 中大型 AI 项目工程治理（上）",
@@ -348,14 +380,6 @@
         "blog_url": "https://paugram.com/",
         "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
         "link": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
-        "pub_date": "2026-12-04",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "xulihang's blog",
-        "blog_url": "https://blog.xulihang.me/",
-        "title": "x86的Windows上用QEMU仿真运行银河麒麟V10 SP1 龙芯版",
-        "link": "https://blog.xulihang.me/try-kylin-os-loongarch-version-with-qemu/",
         "pub_date": "2026-12-04",
         "lang": "zh"
     },
@@ -480,14 +504,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Indie Dev Weekly",
-        "blog_url": "https://www.shudao.wang/",
-        "title": "独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding",
-        "link": "https://shudao.wang/blog/weekly/weekly-198",
-        "pub_date": "2026-11-29",
-        "lang": "zh"
-    },
-    {
         "blog_name": "winliang",
         "blog_url": "https://windliang.wang/",
         "title": "工作的第六年，AI、裁员、入职",
@@ -504,26 +520,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "胡涂说",
-        "blog_url": "https://hutusi.com/",
-        "title": "Agent 时代的编程语言",
-        "link": "https://hutusi.com/articles/agent-era-programming-languages/",
-        "pub_date": "2026-11-27",
-        "lang": "zh"
-    },
-    {
         "blog_name": "双绞麻痹",
         "blog_url": "https://numb.tech/",
         "title": "就像十年前那样",
         "link": "https://numb.tech/2026/11/26/like10yearsago/",
-        "pub_date": "2026-11-26",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "柴郡猫",
-        "blog_url": "https://www.cheshirex.com/",
-        "title": "2026黑色星期五-ColoCrossing物理服务器每月20美元起",
-        "link": "https://www.cheshirex.com/11771.html",
         "pub_date": "2026-11-26",
         "lang": "zh"
     },
@@ -629,14 +629,6 @@
         "title": "STN 屎蛋审稿直播学习笔记",
         "link": "https://auvetu.com/posts/stn-writing-methods-note/",
         "pub_date": "2026-11-16",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "luozhiyun`s Blog",
-        "blog_url": "https://www.luozhiyun.com",
-        "title": "2026年我是如何开发一个app",
-        "link": "https://www.luozhiyun.com/archives/927",
-        "pub_date": "2026-11-15",
         "lang": "zh"
     },
     {
@@ -748,14 +740,6 @@
         "blog_url": "https://blog.sunmkt.uk/",
         "title": "水杉输入法 web-engine Demo",
         "link": "https://blog.sunmkt.uk/post/msime-web-engine-demo/",
-        "pub_date": "2026-11-07",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "闲人LIFE",
-        "blog_url": "https://www.xianrenlife.com/",
-        "title": "芬兰与爱沙尼亚之旅（四）坦佩雷与湖滨木屋",
-        "link": "https://www.xianrenlife.com/2026/11/blog-post.html",
         "pub_date": "2026-11-07",
         "lang": "zh"
     },
@@ -1036,6 +1020,14 @@
         "blog_url": "https://www.timochan.cn/",
         "title": "舍得",
         "link": "https://www.timochan.cn/notes/50",
+        "pub_date": "2026-10-24",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "老郭种树",
+        "blog_url": "https://guozh.net/",
+        "title": "【周记、复盘、计划】2026-10-24 频繁大量记录",
+        "link": "https://guozh.net/frequent-and-extensive-recording/",
         "pub_date": "2026-10-24",
         "lang": "zh"
     },
@@ -1525,14 +1517,6 @@
         "title": "华为荣耀电视盒子刷 Armbian",
         "link": "https://dosk.win/2026/02/08/hua-wei-rong-yao-dian-shi-he-zi-shua-armbian/",
         "pub_date": "2026-02-08",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "0x01 byte",
-        "blog_url": "https://1byte.io/",
-        "title": "我在 2025 年看完的书",
-        "link": "https://1byte.io/articles/2025-books/",
-        "pub_date": "2026-01-14",
         "lang": "zh"
     },
     {
