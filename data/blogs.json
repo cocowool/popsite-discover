@@ -2328,5 +2328,41 @@
         "status": "active",
         "added_date": "2026-12-10",
         "lang": "zh"
+    },
+    {
+        "name": "Kenvix's Blog",
+        "url": "https://kenvix.com/",
+        "description": "Kenvix's Blog: 一条业余写代码的咸鱼的博客~正在整活中！",
+        "rss": "https://kenvix.com/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-10",
+        "lang": "zh"
+    },
+    {
+        "name": "zodream梦想开源",
+        "url": "https://zodream.cn/",
+        "description": "简单的个人编程日记",
+        "rss": "https://zodream.cn/blog/rss",
+        "status": "active",
+        "added_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
+        "name": "地球人的空间",
+        "url": "https://cjh0613.com/",
+        "description": "地球人的空间首页，提供前往新网站的入口，前 峡州仙士之页。",
+        "rss": "",
+        "status": "no_rss",
+        "added_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
+        "name": "我的小米粥分你一半",
+        "url": "https://corvo.myseu.cn/",
+        "description": "corvofeng 的个人博客，记录云原生、编程实践、投资思考与生活见闻。",
+        "rss": "https://corvo.myseu.cn/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-11",
+        "lang": "zh"
     }
 ]
