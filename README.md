@@ -9,9 +9,9 @@ This repository is used to discover and collect blogs that continuous original a
 **网站地址**：https://popsite.cn
 
 ## 统计信息 / Statistics
-- 收录博客数量：**223** 个
-- 活跃博客：**196** 个
-- 最后更新：**2026-12-09 09:55:56**
+- 收录博客数量：**237** 个
+- 活跃博客：**209** 个
+- 最后更新：**2026-12-10 13:14:39**
 
 ## 收录的博客列表 / Blog 
 
@@ -31,6 +31,7 @@ This repository is used to discover and collect blogs that continuous original a
 | ChangYo's Blog | [🔗](https://changyo.me/) | 2026-11-04 | ✅ 活跃 |
 | ChrAlpha's Blog | [🔗](https://blog.ichr.me/) | 2026-06-10 | ✅ 活跃 |
 | CodeSky 代码天空 | [🔗](https://www.codesky.me/) | 2026-07-09 | ✅ 活跃 |
+| Dax's Blog | [🔗](https://daolanx.me/) | 2026-12-10 | ✅ 活跃 |
 | Debug客栈 | [🔗](https://blog.debuginn.com/) | 2026-06-08 | ✅ 活跃 |
 | Dorad | [🔗](https://blog.cuger.cn/) | 2026-06-05 | ✅ 活跃 |
 | Dosk 技术站 | [🔗](https://dosk.win/) | 2026-08-21 | ✅ 活跃 |
@@ -43,6 +44,7 @@ This repository is used to discover and collect blogs that continuous original a
 | HCLonely Blog | [🔗](https://blog.hclonely.com/) | 2026-09-15 | ✅ 活跃 |
 | Haku | [🔗](https://re.karlbaey.top/) | 2026-10-09 | ✅ 活跃 |
 | Henry Z's blog | [🔗](https://changchen.me/) | 2026-12-08 | ✅ 活跃 |
+| HikariLan 贺兰星辰的个人主页 | [🔗](https://hikarilan.life/) | 2026-12-10 | ✅ 活跃 |
 | Hope | [🔗](https://leohope.com) | 2026-06-05 | ⚠️ 无RSS |
 | I'm TualatriX | [🔗](https://imtx.me) | 2026-06-12 | ✅ 活跃 |
 | ISLAND | [🔗](https://youngxhui.top/) | 2026-06-16 | ✅ 活跃 |
@@ -80,12 +82,14 @@ This repository is used to discover and collect blogs that continuous original a
 | Phodal-狼和凤凰 | [🔗](https://www.phodal.com/blog/) | 2026-06-05 | ✅ 活跃 |
 | Piglei | [🔗](https://www.piglei.com/) | 2026-06-05 | ✅ 活跃 |
 | Power's Wiki | [🔗](https://wiki-power.com/) | 2026-08-31 | ✅ 活跃 |
+| Qaiu blog | [🔗](https://blog.qaiu.top/) | 2026-12-10 | ✅ 活跃 |
 | Random Thoughts | [🔗](https://blog.joway.io/) | 2026-09-07 | ✅ 活跃 |
 | Randy's Blog | [🔗](https://lutaonan.com/) | 2026-06-08 | ✅ 活跃 |
 | Ray's Blog | [🔗](https://blog.mk1.io) | 2026-09-28 | ✅ 活跃 |
 | SIMON BLOG | [🔗](https://zhuzihan.com/) | 2026-11-18 | ⚠️ 无RSS |
 | Sagasu | [🔗](https://www.sagasu.art/) | 2026-10-10 | ✅ 活跃 |
 | Samadhi | [🔗](https://samadhi.blog/) | 2026-11-06 | ✅ 活跃 |
+| Sean Wei | [🔗](https://blog.sean.taipei/) | 2026-12-10 | ✅ 活跃 |
 | Seven's blog | [🔗](https://blog.diqigan.cn/) | 2026-08-07 | ✅ 活跃 |
 | Shuibaco | [🔗](https://shuiba.co/) | 2026-11-17 | ✅ 活跃 |
 | SimonAKing | [🔗](https://simonaking.com/) | 2026-09-20 | ✅ 活跃 |
@@ -103,6 +107,7 @@ This repository is used to discover and collect blogs that continuous original a
 | WKLKEN THINKING | [🔗](https://wklken.me/) | 2026-11-06 | ✅ 活跃 |
 | WUJINGQUAN | [🔗](https://www.wujingquan.com/) | 2026-06-15 | ✅ 活跃 |
 | WUSANLE.FUN | [🔗](https://wusanle.fun/) | 2026-12-07 | ✅ 活跃 |
+| Watermelonabc的Blog | [🔗](https://blog.watermelonabc.top/) | 2026-12-10 | ✅ 活跃 |
 | Wayne的博客 | [🔗](https://blog.michealwayne.cn/) | 2026-10-30 | ✅ 活跃 |
 | WuSiYu Blog - IT相关各种折腾 | [🔗](https://wusiyu.me/) | 2026-09-29 | ✅ 活跃 |
 | Xieisabug | [🔗](https://www.xiejingyang.com/) | 2026-08-21 | ⚠️ 无RSS |
@@ -111,7 +116,8 @@ This repository is used to discover and collect blogs that continuous original a
 | Yiran's Blog | [🔗](https://blog.zhouyiran.link/) | 2026-11-16 | ✅ 活跃 |
 | ZedeX | [🔗](https://zedex.cn/) | 2026-09-29 | ✅ 活跃 |
 | Zoe — AI Infra | [🔗](https://zoe.im) | 2026-12-07 | ✅ 活跃 |
-| bang's blog | [🔗](https://blog.cnbang.net/) | 2026-06-12 | ✅ 活跃 |
+| bang's blog | [🔗](https://blog.cnbang.net/) | 2026-06-12 | ⚠️ 无RSS |
+| blog@real186526 | [🔗](https://blog.186526.xyz/) | 2026-12-10 | ✅ 活跃 |
 | est の 输入 输出和出入 | [🔗](https://blog.est.im/) | 2026-10-08 | ✅ 活跃 |
 | forecho's Blog | [🔗](https://blog.forecho.com/) | 2026-06-09 | ✅ 活跃 |
 | hsfzxjy (Jingyi Xie) | [🔗](https://i.hsfzxjy.site/) | 2026-10-12 | ✅ 活跃 |
@@ -122,8 +128,10 @@ This repository is used to discover and collect blogs that continuous original a
 | kok的笔记本 | [🔗](https://wocai.de/) | 2026-06-15 | ✅ 活跃 |
 | lucifer | [🔗](https://lucifer.ren/blog/) | 2026-06-05 | ✅ 活跃 |
 | luozhiyun`s Blog | [🔗](https://www.luozhiyun.com) | 2026-11-02 | ✅ 活跃 |
+| mephisto.cc | [🔗](https://mephisto.cc/) | 2026-12-10 | ✅ 活跃 |
 | news view | [🔗](https://zsqk.github.io/news/) | 2026-09-28 | ✅ 活跃 |
 | oldj | [🔗](https://oldj.net/) | 2026-08-06 | ✅ 活跃 |
+| sjdhome | [🔗](https://sjdhome.com/) | 2026-12-10 | ✅ 活跃 |
 | winliang | [🔗](https://windliang.wang/) | 2026-06-05 | ✅ 活跃 |
 | wuxinhua | [🔗](https://wuxinhua.com/) | 2026-08-24 | ✅ 活跃 |
 | x7aNote | [🔗](https://xeonzilla.top/) | 2026-10-13 | ✅ 活跃 |
@@ -147,6 +155,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 北门清燕 | [🔗](https://bmqy.net/) | 2026-08-21 | ✅ 活跃 |
 | 卡片创作实验室 | [🔗](https://www.cnfeat.com/) | 2026-06-08 | ⚠️ 无RSS |
 | 印记 | [🔗](https://yinji.org/) | 2026-12-07 | ✅ 活跃 |
+| 叉息的空中咖啡馆 | [🔗](https://www.xchere.fun/) | 2026-12-10 | ✅ 活跃 |
 | 双绞麻痹 | [🔗](https://numb.tech/) | 2026-09-29 | ✅ 活跃 |
 | 唐巧的博客 | [🔗](https://blog.devtang.com/) | 2026-06-10 | ✅ 活跃 |
 | 四公子的剑 | [🔗](https://www.965.one/) | 2026-07-30 | ✅ 活跃 |
@@ -168,6 +177,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 师兄的林间小屋 | [🔗](https://refined-x.com/) | 2026-08-25 | ✅ 活跃 |
 | 帽之岛 | [🔗](https://www.hats-land.com/) | 2026-12-07 | ⚠️ 无RSS |
 | 开源实验室 | [🔗](https://kymjs.com/) | 2026-06-05 | ✅ 活跃 |
+| 彭宏豪的个人博客 | [🔗](https://penghh.fun/) | 2026-12-10 | ✅ 活跃 |
 | 思有云 | [🔗](https://www.ioiox.com/) | 2026-07-07 | ✅ 活跃 |
 | 愆伏 - 互联网杂谈 | [🔗](https://tortorse.com/) | 2026-10-09 | ✅ 活跃 |
 | 扯氮集 | [🔗](http://weiwuhui.com/) | 2026-11-09 | ✅ 活跃 |
@@ -183,6 +193,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 暗无天日 | [🔗](https://www.lujun9972.win/) | 2026-08-25 | ✅ 活跃 |
 | 月夜Moonlight | [🔗](https://moonlites.org/) | 2026-11-05 | ✅ 活跃 |
 | 木木木木木 | [🔗](https://immmmm.com/) | 2026-06-08 | ⚠️ 无RSS |
+| 李不言的博客 | [🔗](https://libuyan.top/) | 2026-12-10 | ✅ 活跃 |
 | 李宇Blog | [🔗](https://www.l1yu.com/) | 2026-09-24 | ⚠️ 无RSS |
 | 杜老师说 | [🔗](https://dusays.com/) | 2026-11-10 | ✅ 活跃 |
 | 林中阴影 | [🔗](https://blog.heysh.xyz/) | 2026-06-16 | ✅ 活跃 |
@@ -195,6 +206,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 潮流周刊 | [🔗](https://weekly.tw93.fun/) | 2026-11-11 | ✅ 活跃 |
 | 犀利豆的博客 | [🔗](https://xilidou.com/) | 2026-11-11 | ✅ 活跃 |
 | 猫涅的秘密结社 | [🔗](https://www.maonie.top/) | 2026-11-05 | ✅ 活跃 |
+| 猫窝博客 | [🔗](https://blog.wordtk.com/) | 2026-12-10 | ✅ 活跃 |
 | 王圆圆 | [🔗](https://www.iconpik.com/) | 2026-10-13 | ✅ 活跃 |
 | 王志满律师 | [🔗](https://2019527.xyz/) | 2026-12-08 | ✅ 活跃 |
 | 王欣说AI | [🔗](https://wangxin.io/) | 2026-08-26 | ✅ 活跃 |
@@ -213,6 +225,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 编程沉思录 | [🔗](https://www.cyhone.com/) | 2026-08-28 | ⚠️ 无RSS |
 | 罗磊的独立博客 | [🔗](https://luolei.org/) | 2026-06-05 | ✅ 活跃 |
 | 胡涂说 | [🔗](https://hutusi.com/) | 2026-07-30 | ✅ 活跃 |
+| 臣卜木曹的博客 | [🔗](https://wuwei.fun/) | 2026-12-10 | ✅ 活跃 |
 | 臨池不輟 | [🔗](https://keelii.com/) | 2026-07-03 | ✅ 活跃 |
 | 范叶亮 | [🔗](https://leovan.me/) | 2026-07-07 | ✅ 活跃 |
 | 菲兹克斯喵 | [🔗](https://physnya.top/) | 2026-10-09 | ✅ 活跃 |
@@ -233,6 +246,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 陈沙克日志 | [🔗](https://chenshake.com/) | 2026-06-08 | ⚠️ 无RSS |
 | 陈看川 | [🔗](https://kanchuan.com/) | 2026-07-15 | ✅ 活跃 |
 | 雪的数字花园 ❄️ | [🔗](https://blog.rnm.gv.uy/) | 2026-10-30 | ✅ 活跃 |
+| 静静的小窝 | [🔗](https://wznmickey.com/) | 2026-12-09 | ✅ 活跃 |
 | 音视频开发进阶 | [🔗](https://glumes.com/) | 2026-11-09 | ✅ 活跃 |
 | 高金的博客 | [🔗](https://igaojin.me/) | 2026-06-22 | ✅ 活跃 |
 | 高金的博客 | [🔗](https://igaojin.me/) | 2026-07-03 | ✅ 活跃 |
