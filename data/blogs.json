@@ -2364,5 +2364,14 @@
         "status": "active",
         "added_date": "2026-12-11",
         "lang": "zh"
+    },
+    {
+        "name": "老郭种树",
+        "url": "https://guozh.net/",
+        "description": "",
+        "rss": "https://guozh.net/feed/",
+        "status": "active",
+        "added_date": "2026-12-11",
+        "lang": "zh"
     }
 ]
