@@ -2436,5 +2436,14 @@
         "status": "active",
         "added_date": "2026-12-14",
         "lang": "zh"
+    },
+    {
+        "name": "Rokcso's Blog",
+        "url": "https://rokcso.com/",
+        "description": "Rokcso's Blog. Record life, write, build.",
+        "rss": "https://rokcso.com/index.xml",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
     }
 ]
