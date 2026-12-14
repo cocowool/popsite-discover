@@ -32,6 +32,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "土木坛子",
+        "blog_url": "https://tumutanzi.com/",
+        "title": "香港转数快银联二维码扫码支付功能试用",
+        "link": "https://tumutanzi.com/archives/17669/",
+        "pub_date": "2026-12-13",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Jun Xie",
         "blog_url": "https://www.seis-jun.xyz/",
         "title": "致辞",
@@ -116,14 +124,6 @@
         "blog_url": "https://leovan.me/",
         "title": "指标异动归因分析",
         "link": "https://leovan.me/cn/2026/12/metric-anomaly-root-cause-analysis-part-3-shapley-value/",
-        "pub_date": "2026-12-12",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "土木坛子",
-        "blog_url": "https://tumutanzi.com/",
-        "title": "《超越百岁-长寿的科学与艺术》阅读笔记",
-        "link": "https://tumutanzi.com/archives/17668/",
         "pub_date": "2026-12-12",
         "lang": "zh"
     },
@@ -252,6 +252,14 @@
         "blog_url": "https://howiehz.top/",
         "title": "【钢琴独奏谱】メルト(Melt) CPK! Remix（超时空辉夜姬片尾曲）",
         "link": "https://howiehz.top/archives/melt-cpk-remix-piano-sheet-music",
+        "pub_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "满载而归 · 土块",
+        "blog_url": "https://xn--9myv52d.xn--udsye.art/",
+        "title": "💯Java依赖与打包指南",
+        "link": "https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/Geek%E7%A9%BA%E9%97%B4/%F0%9F%92%AFJava%E4%BE%9D%E8%B5%96%E4%B8%8E%E6%89%93%E5%8C%85%E6%8C%87%E5%8D%97.md",
         "pub_date": "2026-12-11",
         "lang": "zh"
     },
