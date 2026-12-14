@@ -248,6 +248,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "皓子的小站",
+        "blog_url": "https://howiehz.top/",
+        "title": "【钢琴独奏谱】メルト(Melt) CPK! Remix（超时空辉夜姬片尾曲）",
+        "link": "https://howiehz.top/archives/melt-cpk-remix-piano-sheet-music",
+        "pub_date": "2026-12-11",
+        "lang": "zh"
+    },
+    {
         "blog_name": "满载而归 · 土块",
         "blog_url": "https://xn--9myv52d.xn--udsye.art/",
         "title": "💯Java依赖与打包指南",
@@ -340,6 +348,14 @@
         "blog_url": "https://blog.giserlab.cn/",
         "title": "把一张高程图，变成可旋转查看的 3D 地形",
         "link": "http://127.0.0.1:5201/post/把一张高程图变成可以转着看的-3d-地形",
+        "pub_date": "2026-12-08",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "俟河清",
+        "blog_url": "https://naive514.top/",
+        "title": "LLM 的一些个人思考",
+        "link": "https://www.naive514.top/posts/99b1a3c9670c/",
         "pub_date": "2026-12-08",
         "lang": "zh"
     },
@@ -460,14 +476,6 @@
         "blog_url": "https://codechina.org/",
         "title": "比芯片更隐蔽的降维打击：未来 20 年定义中美博弈的核心战局，是“算力出口”",
         "link": "https://codechina.org/2026/12/ai-compute-exports",
-        "pub_date": "2026-12-03",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "俟河清",
-        "blog_url": "https://naive514.top/",
-        "title": "【牛GN】使命召唤：现代战争老三部曲（4、6、8）",
-        "link": "https://www.naive514.top/posts/d1d64a11b71a/",
         "pub_date": "2026-12-03",
         "lang": "zh"
     },
@@ -740,14 +748,6 @@
         "blog_url": "https://blog.michealwayne.cn/",
         "title": "【调研】LoopForge 综合研究报告",
         "link": "https://blog.michealwayne.cn/2026/11/09/ai/%E3%80%90%E8%B0%83%E7%A0%94%E3%80%91LoopForge_%E7%BB%BC%E5%90%88%E6%80%BB%E6%8A%A5%E5%91%8A/",
-        "pub_date": "2026-11-09",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Mox的笔记库",
-        "blog_url": "https://mocusez.site/zh-CN/",
-        "title": "MacOS配置《明日方舟：终末地》",
-        "link": "https://mocusez.site/zh-CN/posts/fa89",
         "pub_date": "2026-11-09",
         "lang": "zh"
     },
