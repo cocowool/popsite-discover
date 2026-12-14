@@ -248,14 +248,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "皓子的小站",
-        "blog_url": "https://howiehz.top/",
-        "title": "【钢琴独奏谱】メルト(Melt) CPK! Remix（超时空辉夜姬片尾曲）",
-        "link": "https://howiehz.top/archives/melt-cpk-remix-piano-sheet-music",
-        "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
         "blog_name": "满载而归 · 土块",
         "blog_url": "https://xn--9myv52d.xn--udsye.art/",
         "title": "💯Java依赖与打包指南",
@@ -1140,6 +1132,14 @@
         "blog_url": "https://bducds.com/",
         "title": "趁着今天修复PHP漏洞时间发几张昨天拍的图片",
         "link": "https://bducds.com/2070/",
+        "pub_date": "2026-10-22",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Rokcso's Blog",
+        "blog_url": "https://rokcso.com/",
+        "title": "我把用了很久的终端配置整理成了 Dotgraft",
+        "link": "https://rokcso.com/p/dotgraft-macos-terminal-setup/",
         "pub_date": "2026-10-22",
         "lang": "zh"
     },
