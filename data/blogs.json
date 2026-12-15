@@ -2500,5 +2500,50 @@
         "status": "active",
         "added_date": "2026-12-15",
         "lang": "zh"
+    },
+    {
+        "name": "Abyss的小屋",
+        "url": "https://www.rsnocsi.cn/",
+        "description": "Stay Hungry Stay Foolish",
+        "rss": "https://www.rsnocsi.cn/feed",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "草梅友仁的博客",
+        "url": "https://blog.cmyr.ltd/",
+        "description": "草梅友仁为自己写的博客。微信公众号：草梅友仁的后花园",
+        "rss": "https://blog.cmyr.ltd/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "远飞闲记",
+        "url": "https://heyuanfei.com/",
+        "description": "阅读、思考、技术",
+        "rss": "https://heyuanfei.com/index.xml",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "chenfeng",
+        "url": "https://kkuk.dev/",
+        "description": "chenfeng 的个人博客：阅读、历史、写作，以及做自己的软件。",
+        "rss": "https://kkuk.dev/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "大大的小蜗牛",
+        "url": "https://www.eallion.com/",
+        "description": "Gemini, Millennials, Tiger, Normie, Kōjigen, N24SWD, AIWS, Upekkha. Geeker, Gamer, Blogger.",
+        "rss": "https://www.eallion.com/index.xml",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
     }
 ]
