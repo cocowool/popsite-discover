@@ -10,9 +10,9 @@
     {
         "blog_name": "Seven's blog",
         "blog_url": "https://blog.diqigan.cn/",
-        "title": "从 125 篇旧博文到个人写作风格 Skill：write-as-67 迭代实录",
-        "link": "https://blog.diqigan.cn/posts/coding/ai/write-as-67.html",
-        "pub_date": "2026-12-14",
+        "title": "用 AI 给家里网络做全套体检，网页解析提速 16 倍",
+        "link": "https://blog.diqigan.cn/posts/geek/ai-home-network-diagnosis-dns-16x.html",
+        "pub_date": "2026-12-15",
         "lang": "zh"
     },
     {
@@ -20,6 +20,14 @@
         "blog_url": "https://www.seis-jun.xyz/",
         "title": "交接",
         "link": "https://www.seis-jun.xyz/blog/2026-12-15-handover.html",
+        "pub_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "愆伏 - 互联网杂谈",
+        "blog_url": "https://tortorse.com/",
+        "title": "我们说 AI 错了，到底是什么意思？",
+        "link": "https://www.tortorse.com/archives/what-do-we-mean-when-ai-is-wrong/",
         "pub_date": "2026-12-14",
         "lang": "zh"
     },
@@ -112,14 +120,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "闲人LIFE",
-        "blog_url": "https://www.xianrenlife.com/",
-        "title": "奥克西塔尼漫游记",
-        "link": "https://www.xianrenlife.com/2026/12/blog-post.html",
-        "pub_date": "2026-12-13",
-        "lang": "zh"
-    },
-    {
         "blog_name": "唐巧的博客",
         "blog_url": "https://blog.devtang.com/",
         "title": "生命的选择 - 读《遥远的救世主》",
@@ -176,6 +176,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "牢废物的博客",
+        "blog_url": "https://www.io.hk.cn/",
+        "title": "铭记历史，缅怀遇难同胞 ——南京大屠杀死难者国家公祭日",
+        "link": "https://www.io.hk.cn/post/nanjingmassacre89yr",
+        "pub_date": "2026-12-12",
+        "lang": "zh"
+    },
+    {
         "blog_name": "forecho's Blog",
         "blog_url": "https://blog.forecho.com/",
         "title": "价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则",
@@ -204,14 +212,6 @@
         "blog_url": "https://dreams.plus/",
         "title": "PolyLoss 家族：损失的多种形式",
         "link": "https://dreams.plus/blog/2026/0021-poly-loss-jia-zu-sun-shi-de-duo-zhong-xing-shi",
-        "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "愆伏 - 互联网杂谈",
-        "blog_url": "https://tortorse.com/",
-        "title": "为什么 AI 看得懂照片，却认不准一张户型图？",
-        "link": "https://www.tortorse.com/archives/how-ai-sees-a-floor-plan/",
         "pub_date": "2026-12-11",
         "lang": "zh"
     },
@@ -552,6 +552,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "gorpeln的个人博客",
+        "blog_url": "https://gorpeln.top/",
+        "title": "观潮",
+        "link": "https://gorpeln.top/article/17959382137",
+        "pub_date": "2026-11-29",
+        "lang": "zh"
+    },
+    {
         "blog_name": "winliang",
         "blog_url": "https://windliang.wang/",
         "title": "工作的第六年，AI、裁员、入职",
@@ -772,14 +780,6 @@
         "blog_url": "https://blog.liushen.fun/",
         "title": "以少年之名，赴人间之约",
         "link": "https://blog.liushen.fun/posts/05e5180f/",
-        "pub_date": "2026-11-08",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "犀利豆的博客",
-        "blog_url": "https://xilidou.com/",
-        "title": "共享上下文之后，AI 会怎样改变软件架构？",
-        "link": "https://xilidou.com/2026/11/08/ai-shared-context-architecture/",
         "pub_date": "2026-11-08",
         "lang": "zh"
     },
@@ -1064,6 +1064,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "老郭种树",
+        "blog_url": "https://guozh.net/",
+        "title": "【周记、复盘、计划】2026-10-24 频繁大量记录",
+        "link": "https://guozh.net/frequent-and-extensive-recording/",
+        "pub_date": "2026-10-24",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Luyao Zhang",
         "blog_url": "https://zhangluyao.com/",
         "title": "无标题",
@@ -1133,6 +1141,22 @@
         "title": "机器学习周志华笔记",
         "link": "https://blog.chungzh.cn/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%BF%97%E5%8D%8E%E7%AC%94%E8%AE%B0/",
         "pub_date": "2026-10-22",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "DIYgod",
+        "blog_url": "https://diygod.cc/",
+        "title": "全屋隐私网关：用两台 NAS 藏起全家的 IP",
+        "link": "https://diygod.cc/home-gateway",
+        "pub_date": "2026-10-20",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Neil的自留地",
+        "blog_url": "https://neilmin.com/zh/",
+        "title": "怎么榨干 GitHub Actions",
+        "link": "https://neilmin.com/zh/posts/squeeze-github-actions-dry/",
+        "pub_date": "2026-10-19",
         "lang": "zh"
     },
     {
@@ -1600,6 +1624,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "bang's blog",
+        "blog_url": "https://blog.cnbang.net/",
+        "title": "Agent 模型的思维链是什么",
+        "link": "https://blog.cnbang.net/uncategorized/4279/",
+        "pub_date": "2026-01-12",
+        "lang": "zh"
+    },
+    {
         "blog_name": "四公子的剑",
         "blog_url": "https://www.965.one/",
         "title": "WebKit 内核架构深度分析",
@@ -1717,6 +1749,14 @@
         "title": "机器学习入门 - 模型评估指标",
         "link": "https://wiki-power.com/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8-%E6%A8%A1%E5%9E%8B%E8%AF%84%E4%BC%B0%E6%8C%87%E6%A0%87/?utm_source=documentation&utm_medium=RSS&utm_campaign=feed-syndication",
         "pub_date": "2024-04-07",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "SUMSEC",
+        "blog_url": "https://sumsec.me/",
+        "title": "自定义 ClassLoader 隔离运行不同版本jar包的方式",
+        "link": "https://summersec.github.io/2021/09/10/%E8%87%AA%E5%AE%9A%E4%B9%89%20ClassLoader%20%E9%9A%94%E7%A6%BB%E8%BF%90%E8%A1%8C%E4%B8%8D%E5%90%8C%E7%89%88%E6%9C%ACjar%E5%8C%85%E7%9A%84%E6%96%B9%E5%BC%8F/",
+        "pub_date": "2021-09-10",
         "lang": "zh"
     },
     {
