@@ -2445,5 +2445,14 @@
         "status": "active",
         "added_date": "2026-12-14",
         "lang": "zh"
+    },
+    {
+        "name": "Zirnc's Blog",
+        "url": "https://blog.chungzh.cn/",
+        "description": "",
+        "rss": "https://blog.chungzh.cn/index.xml",
+        "status": "active",
+        "added_date": "2026-12-14",
+        "lang": "zh"
     }
 ]
