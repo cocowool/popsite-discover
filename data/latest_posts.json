@@ -8,6 +8,22 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Seven's blog",
+        "blog_url": "https://blog.diqigan.cn/",
+        "title": "从 125 篇旧博文到个人写作风格 Skill：write-as-67 迭代实录",
+        "link": "https://blog.diqigan.cn/posts/coding/ai/write-as-67.html",
+        "pub_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "交接",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-15-handover.html",
+        "pub_date": "2026-12-14",
+        "lang": "zh"
+    },
+    {
         "blog_name": "晚晴幽草轩",
         "blog_url": "https://www.jeffjade.com",
         "title": "结构化拖延：把拖延变成产出的清单策略",
@@ -36,14 +52,6 @@
         "blog_url": "https://tumutanzi.com/",
         "title": "香港转数快银联二维码扫码支付功能试用",
         "link": "https://tumutanzi.com/archives/17669/",
-        "pub_date": "2026-12-13",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "致辞",
-        "link": "https://www.seis-jun.xyz/blog/2026-12-14-eulogy.html",
         "pub_date": "2026-12-13",
         "lang": "zh"
     },
@@ -360,14 +368,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Seven's blog",
-        "blog_url": "https://blog.diqigan.cn/",
-        "title": "Matt Pocock 的 Agent Skills 源码通读：40 个 skill 各自解决什么问题",
-        "link": "https://blog.diqigan.cn/posts/coding/ai/mattpocock-skills-source-reading.html",
-        "pub_date": "2026-12-07",
-        "lang": "zh"
-    },
-    {
         "blog_name": "秋安",
         "blog_url": "https://z.arlmy.me/",
         "title": "Toots 447 2026 Nov.22 - Nov.28",
@@ -396,14 +396,6 @@
         "blog_url": "https://geekplux.com/",
         "title": "Not Today, So Today",
         "link": "https://geekplux.com/posts/not-today-so-today/",
-        "pub_date": "2026-12-06",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "宗宗酱",
-        "blog_url": "https://ygz.ink/",
-        "title": "收到了blogsclub博客俱乐部的兑换礼品啦！",
-        "link": "https://ygz.ink/archives/5981.html",
         "pub_date": "2026-12-06",
         "lang": "zh"
     },
@@ -752,6 +744,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Mox的笔记库",
+        "blog_url": "https://mocusez.site/zh-CN/",
+        "title": "MacOS配置《明日方舟：终末地》",
+        "link": "https://mocusez.site/zh-CN/posts/fa89",
+        "pub_date": "2026-11-09",
+        "lang": "zh"
+    },
+    {
         "blog_name": "陈看川",
         "blog_url": "https://kanchuan.com/",
         "title": "iOS 隐蔽注入两路线：TrollFools 和 RootHide",
@@ -928,14 +928,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "彭宏豪的个人博客",
-        "blog_url": "https://penghh.fun/",
-        "title": "AI 生成的文档一键转为可分享网页！这个 AI 工具太夯了【效率工具指南】",
-        "link": "https://penghh.fun/2026/10/30/2026-10-30-livepage/",
-        "pub_date": "2026-10-30",
-        "lang": "zh"
-    },
-    {
         "blog_name": "叉息的空中咖啡馆",
         "blog_url": "https://www.xchere.fun/",
         "title": "C语言学习",
@@ -1072,17 +1064,9 @@
         "lang": "zh"
     },
     {
-        "blog_name": "老郭种树",
-        "blog_url": "https://guozh.net/",
-        "title": "【周记、复盘、计划】2026-10-24 频繁大量记录",
-        "link": "https://guozh.net/frequent-and-extensive-recording/",
-        "pub_date": "2026-10-24",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Luyao Zhang",
         "blog_url": "https://zhangluyao.com/",
-        "title": "",
+        "title": "无标题",
         "link": "https://zhangluyao.com/blog/figs/",
         "pub_date": "2026-10-24",
         "lang": "zh"
@@ -1140,6 +1124,14 @@
         "blog_url": "https://rokcso.com/",
         "title": "我把用了很久的终端配置整理成了 Dotgraft",
         "link": "https://rokcso.com/p/dotgraft-macos-terminal-setup/",
+        "pub_date": "2026-10-22",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Zirnc's Blog",
+        "blog_url": "https://blog.chungzh.cn/",
+        "title": "机器学习周志华笔记",
+        "link": "https://blog.chungzh.cn/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%91%A8%E5%BF%97%E5%8D%8E%E7%AC%94%E8%AE%B0/",
         "pub_date": "2026-10-22",
         "lang": "zh"
     },
@@ -1605,14 +1597,6 @@
         "title": "华为荣耀电视盒子刷 Armbian",
         "link": "https://dosk.win/2026/02/08/hua-wei-rong-yao-dian-shi-he-zi-shua-armbian/",
         "pub_date": "2026-02-08",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "bang's blog",
-        "blog_url": "https://blog.cnbang.net/",
-        "title": "Agent 模型的思维链是什么",
-        "link": "https://blog.cnbang.net/uncategorized/4279/",
-        "pub_date": "2026-01-12",
         "lang": "zh"
     },
     {
