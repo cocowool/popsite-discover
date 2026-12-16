@@ -8,10 +8,34 @@
         "lang": "zh"
     },
     {
+        "blog_name": "保罗的小宇宙",
+        "blog_url": "https://paugram.com/",
+        "title": "解决 Nuxt 代理绕圈导致的丢失访客 IP 的问题",
+        "link": "https://paugram.com/tech/fix-nuxt-proxy-real-ip-issues.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Seven's blog",
         "blog_url": "https://blog.diqigan.cn/",
         "title": "用 AI 给家里网络做全套体检，网页解析提速 16 倍",
         "link": "https://blog.diqigan.cn/posts/geek/ai-home-network-diagnosis-dns-16x.html",
+        "pub_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "戒断互助会",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-16-mutual-aidgroup.html",
+        "pub_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "est の 输入 输出和出入",
+        "blog_url": "https://blog.est.im/",
+        "title": "Goodbye, Douban",
+        "link": "https://blog.est.im/2026/stdout-44",
         "pub_date": "2026-12-15",
         "lang": "zh"
     },
@@ -28,14 +52,6 @@
         "blog_url": "https://blog.ichr.me/",
         "title": "只看屏幕：把 Coding Agent 的 TUI 还原成聊天界面",
         "link": "https://blog.ichr.me/post/agent-tui-vt-gui/",
-        "pub_date": "2026-12-14",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "交接",
-        "link": "https://www.seis-jun.xyz/blog/2026-12-15-handover.html",
         "pub_date": "2026-12-14",
         "lang": "zh"
     },
@@ -96,14 +112,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "est の 输入 输出和出入",
-        "blog_url": "https://blog.est.im/",
-        "title": "gpt-6.3 和 GTA6",
-        "link": "https://blog.est.im/2026/stdin-25",
-        "pub_date": "2026-12-13",
-        "lang": "zh"
-    },
-    {
         "blog_name": "菲兹克斯喵",
         "blog_url": "https://physnya.top/",
         "title": "星系物理",
@@ -132,6 +140,14 @@
         "blog_url": "https://shuiba.co/",
         "title": "EQ测试",
         "link": "https://shuiba.co/emotional-quotient-test",
+        "pub_date": "2026-12-13",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "闲人LIFE",
+        "blog_url": "https://www.xianrenlife.com/",
+        "title": "奥克西塔尼漫游记",
+        "link": "https://www.xianrenlife.com/2026/12/blog-post.html",
         "pub_date": "2026-12-13",
         "lang": "zh"
     },
@@ -180,6 +196,14 @@
         "blog_url": "https://www.sagasu.art/",
         "title": "听完齐俊元四个半小时的播客，我对个人 Agent 的几点感受",
         "link": "https://www.sagasu.art/posts/qi-junyuan-podcast-personal-agent",
+        "pub_date": "2026-12-12",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Wayne的博客",
+        "blog_url": "https://blog.michealwayne.cn/",
+        "title": "【调研】AWS Amplify Gen 3：从应用源码到全栈交付",
+        "link": "https://blog.michealwayne.cn/2026/12/12/ai/%E3%80%90%E8%B0%83%E7%A0%94%E3%80%91AWS%20Amplify%20Gen%203%EF%BC%9A%E4%BB%8E%E5%BA%94%E7%94%A8%E6%BA%90%E7%A0%81%E5%88%B0%E5%85%A8%E6%A0%88%E4%BA%A4%E4%BB%98/",
         "pub_date": "2026-12-12",
         "lang": "zh"
     },
@@ -244,14 +268,6 @@
         "blog_url": "https://chegva.com/",
         "title": "Claude工程负责人：你把AI用的太小了",
         "link": "https://chegva.com/6847.html",
-        "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "王圆圆",
-        "blog_url": "https://www.iconpik.com/",
-        "title": "UI SDK体验",
-        "link": "https://blog.iconpik.com/ui-sdk/",
         "pub_date": "2026-12-11",
         "lang": "zh"
     },
@@ -332,6 +348,14 @@
         "blog_url": "https://kaix.in/",
         "title": "AI 不只是工具",
         "link": "https://kaix.in/2026/1209/",
+        "pub_date": "2026-12-09",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "王圆圆",
+        "blog_url": "https://www.iconpik.com/",
+        "title": "走难走的路",
+        "link": "https://blog.iconpik.com/harder-road/",
         "pub_date": "2026-12-09",
         "lang": "zh"
     },
@@ -468,14 +492,6 @@
         "blog_url": "https://scottyeung.top/",
         "title": "修复 Hugo 博客文章修改日期全被 CI 刷新的问题",
         "link": "https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/",
-        "pub_date": "2026-12-04",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "保罗的小宇宙",
-        "blog_url": "https://paugram.com/",
-        "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
-        "link": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
         "pub_date": "2026-12-04",
         "lang": "zh"
     },
@@ -772,14 +788,6 @@
         "blog_url": "https://blog.pushihao.com/",
         "title": "使用Gitea实现代码自动化部署",
         "link": "https://blog.pushihao.com/article/b3a0fe14.html",
-        "pub_date": "2026-11-09",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Wayne的博客",
-        "blog_url": "https://blog.michealwayne.cn/",
-        "title": "【调研】LoopForge 综合研究报告",
-        "link": "https://blog.michealwayne.cn/2026/11/09/ai/%E3%80%90%E8%B0%83%E7%A0%94%E3%80%91LoopForge_%E7%BB%BC%E5%90%88%E6%80%BB%E6%8A%A5%E5%91%8A/",
         "pub_date": "2026-11-09",
         "lang": "zh"
     },
@@ -1104,14 +1112,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "TimochanのBlog",
-        "blog_url": "https://www.timochan.cn/",
-        "title": "舍得",
-        "link": "https://www.timochan.cn/notes/50",
-        "pub_date": "2026-10-24",
-        "lang": "zh"
-    },
-    {
         "blog_name": "老郭种树",
         "blog_url": "https://guozh.net/",
         "title": "【周记、复盘、计划】2026-10-24 频繁大量记录",
@@ -1229,6 +1229,30 @@
         "title": "Ubuntu 配置多宽带",
         "link": "https://www.eallion.com/ubuntu-dual-wan/",
         "pub_date": "2026-10-15",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "一极乐",
+        "blog_url": "https://yijile.com/",
+        "title": "Vercel将配置文件名称改为 vercel.json：使用 now.json 命名的配置文件已无法构建和部署",
+        "link": "https://yijile.com/zh/warning-now-json-is-deprecated-by-vercel/",
+        "pub_date": "2026-10-13",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Elliot Hu",
+        "blog_url": "https://elliothu.me/",
+        "title": "Why Material Design Failed",
+        "link": "https://cms.elliothu.me/i/material-design-critique-en/",
+        "pub_date": "2026-10-13",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "烧饼博客",
+        "blog_url": "https://u.sb/",
+        "title": "doma.in 二级域名注册上线，烧饼也能换域名啦",
+        "link": "https://u.sb/doma-in/",
+        "pub_date": "2026-10-13",
         "lang": "zh"
     },
     {
@@ -1509,6 +1533,14 @@
         "title": "DeepSeek Harness源码分析：给非 AI 开发者的 Agent 架构长文",
         "link": "https://www.kymjs.com/code/2026/08/24/01/",
         "pub_date": "2026-08-24",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "见字如面",
+        "blog_url": "https://hiwannz.com",
+        "title": "当答案比问题更早出现",
+        "link": "https://hiwannz.com/archives/1285.html",
+        "pub_date": "2026-08-20",
         "lang": "zh"
     },
     {
