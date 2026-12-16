@@ -2581,5 +2581,23 @@
         "status": "active",
         "added_date": "2026-12-16",
         "lang": "zh"
+    },
+    {
+        "name": "Daniel的随想",
+        "url": "https://www.superdaniel.cn/",
+        "description": "AI时代的创业者，在杭州做一人公司。用 AI 做学习工具、库存决策与记账，也记录读书、经营与生活琐事。",
+        "rss": "https://www.superdaniel.cn/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "name": "Bailey 的技术博客",
+        "url": "https://www.imbailey.cn/",
+        "description": "分享 Agent 工程与 AI 应用实践笔记，覆盖 LLM 推理、RAG、上下文管理与真实项目踩坑。",
+        "rss": "https://www.imbailey.cn/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-16",
+        "lang": "zh"
     }
 ]
