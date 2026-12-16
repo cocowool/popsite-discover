@@ -16,6 +16,38 @@
         "lang": "zh"
     },
     {
+        "blog_name": "LiesAuer's Blog",
+        "blog_url": "https://www.liesauer.net/",
+        "title": "VS Code多账号登录切换",
+        "link": "https://www.liesauer.net/blog/post/1070.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "LiesAuer's Blog",
+        "blog_url": "https://liesauer.net/blog/",
+        "title": "VS Code多账号登录切换",
+        "link": "https://www.liesauer.net/blog/post/1070.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "安志合的学习博客",
+        "blog_url": "https://chegva.com/",
+        "title": "Linux命令行安装DM8客户端",
+        "link": "https://chegva.com/6834.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "柴郡猫",
+        "blog_url": "https://www.cheshirex.com/",
+        "title": "我做了一个网络监测站点",
+        "link": "https://www.cheshirex.com/11862.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Seven's blog",
         "blog_url": "https://blog.diqigan.cn/",
         "title": "用 AI 给家里网络做全套体检，网页解析提速 16 倍",
@@ -44,6 +76,22 @@
         "blog_url": "https://time-friend.com/zh/",
         "title": "我的 CI 从 15 分钟撞墙到 4 分半：Agent 团队把 15 条流水线收成 2 条",
         "link": "https://time-friend.com/zh/archive/ci-from-15-minutes-to-4-and-a-half/",
+        "pub_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "杜老师说",
+        "blog_url": "https://dusays.com/",
+        "title": "胸前挂个小相机，它把我的日子画成了漫画",
+        "link": "https://dusays.com/posts/903/",
+        "pub_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Daniel的随想",
+        "blog_url": "https://www.superdaniel.cn/",
+        "title": "在杭州，花不到30块注册了一家OPC",
+        "link": "https://www.superdaniel.cn/blog/2026-12-15-register-an-opc-in-hangzhou",
         "pub_date": "2026-12-15",
         "lang": "zh"
     },
@@ -176,22 +224,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "LiesAuer's Blog",
-        "blog_url": "https://www.liesauer.net/",
-        "title": "某AI陪聊网站无限制注册账号漏洞（二）",
-        "link": "https://www.liesauer.net/blog/post/1065.html",
-        "pub_date": "2026-12-12",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "LiesAuer's Blog",
-        "blog_url": "https://liesauer.net/blog/",
-        "title": "某AI陪聊网站无限制注册账号漏洞（二）",
-        "link": "https://www.liesauer.net/blog/post/1065.html",
-        "pub_date": "2026-12-12",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Sagasu",
         "blog_url": "https://www.sagasu.art/",
         "title": "听完齐俊元四个半小时的播客，我对个人 Agent 的几点感受",
@@ -264,34 +296,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "安志合的学习博客",
-        "blog_url": "https://chegva.com/",
-        "title": "Claude工程负责人：你把AI用的太小了",
-        "link": "https://chegva.com/6847.html",
-        "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "柴郡猫",
-        "blog_url": "https://www.cheshirex.com/",
-        "title": "腾讯云2026年双12秒杀活动 2核2G5M58元年 2核4G5M88元年 4核8G12M298元年",
-        "link": "https://www.cheshirex.com/11831.html",
-        "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
         "blog_name": "土豆不好吃",
         "blog_url": "https://dmesg.app/",
         "title": "开个 IPv6，差点又把小米 AX3600 搞成砖",
         "link": "https://dmesg.app/qcom-ecm.html",
-        "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "皓子的小站",
-        "blog_url": "https://howiehz.top/",
-        "title": "【钢琴独奏谱】メルト(Melt) CPK! Remix（超时空辉夜姬片尾曲）",
-        "link": "https://howiehz.top/archives/melt-cpk-remix-piano-sheet-music",
         "pub_date": "2026-12-11",
         "lang": "zh"
     },
@@ -368,14 +376,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "杜老师说",
-        "blog_url": "https://dusays.com/",
-        "title": "Muse 封号、小豆没码：我换了个每月一亿 Token 的 AI 搭子",
-        "link": "https://dusays.com/posts/902/",
-        "pub_date": "2026-12-09",
-        "lang": "zh"
-    },
-    {
         "blog_name": "不吐不快",
         "blog_url": "https://mianao.info/",
         "title": "也许,这是我最后一次看罗大佑演出了吧",
@@ -436,14 +436,6 @@
         "blog_url": "https://geekplux.com/",
         "title": "Not Today, So Today",
         "link": "https://geekplux.com/posts/not-today-so-today/",
-        "pub_date": "2026-12-06",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "宗宗酱",
-        "blog_url": "https://ygz.ink/",
-        "title": "收到了blogsclub博客俱乐部的兑换礼品啦！",
-        "link": "https://ygz.ink/archives/5981.html",
         "pub_date": "2026-12-06",
         "lang": "zh"
     },
@@ -1112,10 +1104,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "老郭种树",
-        "blog_url": "https://guozh.net/",
-        "title": "【周记、复盘、计划】2026-10-24 频繁大量记录",
-        "link": "https://guozh.net/frequent-and-extensive-recording/",
+        "blog_name": "TimochanのBlog",
+        "blog_url": "https://www.timochan.cn/",
+        "title": "舍得",
+        "link": "https://www.timochan.cn/notes/50",
         "pub_date": "2026-10-24",
         "lang": "zh"
     },
@@ -1208,14 +1200,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Abyss的小屋",
-        "blog_url": "https://www.rsnocsi.cn/",
-        "title": "让你的Spotify大变样——Spicetify简易指南",
-        "link": "https://www.rsnocsi.cn/2389.html",
-        "pub_date": "2026-10-18",
-        "lang": "zh"
-    },
-    {
         "blog_name": "chenfeng",
         "blog_url": "https://kkuk.dev/",
         "title": "【Command Reopen】我做了一个修复cmd tab体验的Mac App",
@@ -1228,6 +1212,14 @@
         "blog_url": "https://www.eallion.com/",
         "title": "Ubuntu 配置多宽带",
         "link": "https://www.eallion.com/ubuntu-dual-wan/",
+        "pub_date": "2026-10-15",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "青石坞",
+        "blog_url": "https://www.qs5.org/",
+        "title": "刚结完婚，分享一个为了婚礼临时 vibe 出来的照片相册",
+        "link": "https://www.qs5.org/Post/788.html",
         "pub_date": "2026-10-15",
         "lang": "zh"
     },
@@ -1260,6 +1252,14 @@
         "blog_url": "https://lepture.com/",
         "title": "Building Prosefly",
         "link": "https://lepture.com/blog/building-prosefly",
+        "pub_date": "2026-10-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Bailey 的技术博客",
+        "blog_url": "https://www.imbailey.cn/",
+        "title": "国庆开电车回老家：路过徐州和临沂",
+        "link": "https://www.imbailey.cn/post/national-day-2026-ev-road-trip-xuzhou-linyi",
         "pub_date": "2026-10-11",
         "lang": "zh"
     },
@@ -1709,14 +1709,6 @@
         "title": "华为荣耀电视盒子刷 Armbian",
         "link": "https://dosk.win/2026/02/08/hua-wei-rong-yao-dian-shi-he-zi-shua-armbian/",
         "pub_date": "2026-02-08",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "bang's blog",
-        "blog_url": "https://blog.cnbang.net/",
-        "title": "Agent 模型的思维链是什么",
-        "link": "https://blog.cnbang.net/uncategorized/4279/",
-        "pub_date": "2026-01-12",
         "lang": "zh"
     },
     {
