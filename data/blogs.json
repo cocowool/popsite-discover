@@ -2545,5 +2545,41 @@
         "status": "active",
         "added_date": "2026-12-15",
         "lang": "zh"
+    },
+    {
+        "name": "青石坞",
+        "url": "https://www.qs5.org/",
+        "description": "简单小屋,青青优雅...",
+        "rss": "https://www.qs5.org/feed/",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "一极乐",
+        "url": "https://yijile.com/",
+        "description": "探讨电脑软件、手机APP、IT科技、生活等话题，一起分享，极好时代，乐与同行。—— 無境的HUGO静态博客",
+        "rss": "https://yijile.com/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "Elliot Hu",
+        "url": "https://elliothu.me/",
+        "description": "Software engineer focused on AI and cloud infrastructure.",
+        "rss": "https://elliothu.me/feed.xml",
+        "status": "active",
+        "added_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
+        "name": "烧饼博客",
+        "url": "https://u.sb/",
+        "description": "烧饼博客是一个专注于服务器运维、专业域名投资分析的网站。",
+        "rss": "https://u.sb/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-16",
+        "lang": "zh"
     }
 ]
