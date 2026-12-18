@@ -8,6 +8,70 @@
         "lang": "zh"
     },
     {
+        "blog_name": "阮一峰的网络日志",
+        "blog_url": "https://www.ruanyifeng.com/blog/",
+        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+        "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "pub_date": "2026-12-18",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "ABB00717's Blog",
+        "blog_url": "https://blog.abb00717.com/",
+        "title": "做過的夢",
+        "link": "https://blog.abb00717.com/%E7%B4%80%E9%8C%84/%E5%81%9A%E9%81%8E%E7%9A%84%E5%A4%A2",
+        "pub_date": "2026-12-18",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "forecho's Blog",
+        "blog_url": "https://blog.forecho.com/",
+        "title": "用价格行为百科全书读懂开盘到午盘：Brad Wolff 的二元决策与早盘剧本",
+        "link": "https://blog.forecho.com/brad-wolff-open-to-midday-encyclopedia-guide.html",
+        "pub_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "秋安",
+        "blog_url": "https://z.arlmy.me/",
+        "title": "Toots 448 2026 Nov.29 - Dec.5",
+        "link": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261205/",
+        "pub_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "诗社",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-18-poetry-club.html",
+        "pub_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "菲兹克斯喵",
+        "blog_url": "https://physnya.top/",
+        "title": "活动星系",
+        "link": "https://physnya.top/astro-physics/lesson-12-active-galaxies/",
+        "pub_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "土豆不好吃",
+        "blog_url": "https://dmesg.app/",
+        "title": "为了不用 RDP 写代码，我用 Go 写了一个 SSH Server",
+        "link": "https://dmesg.app/vscode-sshd.html",
+        "pub_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "DIYgod",
+        "blog_url": "https://diygod.cc/",
+        "title": "Pinky：让 AI 用上你的手机，关键一步你说了算",
+        "link": "https://diygod.cc/pinky",
+        "pub_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
         "blog_name": "保罗的小宇宙",
         "blog_url": "https://paugram.com/",
         "title": "解决 Nuxt 代理绕圈导致的丢失访客 IP 的问题",
@@ -20,6 +84,14 @@
         "blog_url": "https://www.liesauer.net/",
         "title": "VS Code多账号登录切换",
         "link": "https://www.liesauer.net/blog/post/1070.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Random Thoughts",
+        "blog_url": "https://blog.joway.io/",
+        "title": "Muse 解密：围绕安全设计的 Personal Agent 架构",
+        "link": "https://blog.joway.io/posts/how-muse-works/",
         "pub_date": "2026-12-16",
         "lang": "zh"
     },
@@ -48,6 +120,46 @@
         "lang": "zh"
     },
     {
+        "blog_name": "晚晴幽草轩",
+        "blog_url": "https://www.jeffjade.com",
+        "title": "负面偏见：一句批评，为什么能压过十句赞美？",
+        "link": "https://www.jeffjade.com/2026/12/16/266-negativity-bias/",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "杜老师说",
+        "blog_url": "https://dusays.com/",
+        "title": "自建 NSFW 图片审核接口：速度、格式与准度的取舍",
+        "link": "https://dusays.com/posts/905/",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "拾月的博客",
+        "blog_url": "https://www.skyue.com/",
+        "title": "让AI写代码，有时候还得拦着它",
+        "link": "https://www.skyue.com/26121623.html",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "FuTseYi",
+        "blog_url": "https://www.futseyi.com/",
+        "title": "免费域名注册与重定向实践：Yunamo × Cloudflare",
+        "link": "https://www.futseyi.com/blog/yunamo-cloudflare-domain-redirect/",
+        "pub_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "lucifer",
+        "blog_url": "https://lucifer.ren/blog/",
+        "title": "PoS：不挖矿了，谁来出块？",
+        "link": "https://lucifer.ren/blog/2026/12/16/web3-pos/",
+        "pub_date": "2026-12-15",
+        "lang": "zh"
+    },
+    {
         "blog_name": "Seven's blog",
         "blog_url": "https://blog.diqigan.cn/",
         "title": "用 AI 给家里网络做全套体检，网页解析提速 16 倍",
@@ -56,10 +168,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "戒断互助会",
-        "link": "https://www.seis-jun.xyz/blog/2026-12-16-mutual-aidgroup.html",
+        "blog_name": "土木坛子",
+        "blog_url": "https://tumutanzi.com/",
+        "title": "美国国债投资实操经验",
+        "link": "https://tumutanzi.com/archives/17670/",
         "pub_date": "2026-12-15",
         "lang": "zh"
     },
@@ -76,14 +188,6 @@
         "blog_url": "https://time-friend.com/zh/",
         "title": "我的 CI 从 15 分钟撞墙到 4 分半：Agent 团队把 15 条流水线收成 2 条",
         "link": "https://time-friend.com/zh/archive/ci-from-15-minutes-to-4-and-a-half/",
-        "pub_date": "2026-12-15",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "杜老师说",
-        "blog_url": "https://dusays.com/",
-        "title": "胸前挂个小相机，它把我的日子画成了漫画",
-        "link": "https://dusays.com/posts/903/",
         "pub_date": "2026-12-15",
         "lang": "zh"
     },
@@ -112,14 +216,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "晚晴幽草轩",
-        "blog_url": "https://www.jeffjade.com",
-        "title": "结构化拖延：把拖延变成产出的清单策略",
-        "link": "https://www.jeffjade.com/2026/12/14/265-structured-procrastination/",
-        "pub_date": "2026-12-14",
-        "lang": "zh"
-    },
-    {
         "blog_name": "潮流周刊",
         "blog_url": "https://weekly.tw93.fun/",
         "title": "第294期 - 小自行车",
@@ -136,34 +232,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "土木坛子",
-        "blog_url": "https://tumutanzi.com/",
-        "title": "香港转数快银联二维码扫码支付功能试用",
-        "link": "https://tumutanzi.com/archives/17669/",
-        "pub_date": "2026-12-13",
-        "lang": "zh"
-    },
-    {
         "blog_name": "BMPI",
         "blog_url": "https://www.bmpi.dev/",
         "title": "用 AI Agent 构建可游玩的三维建筑群",
         "link": "https://www.bmpi.dev/dev/playable-architectural-worlds/",
-        "pub_date": "2026-12-13",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Random Thoughts",
-        "blog_url": "https://blog.joway.io/",
-        "title": "新加坡是怎么运转的 | 公积金制度",
-        "link": "https://blog.joway.io/posts/singapore-cpf/",
-        "pub_date": "2026-12-13",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "菲兹克斯喵",
-        "blog_url": "https://physnya.top/",
-        "title": "星系物理",
-        "link": "https://physnya.top/astro-physics/lesson-10-galactic-physics/",
         "pub_date": "2026-12-13",
         "lang": "zh"
     },
@@ -180,6 +252,14 @@
         "blog_url": "https://blog.zhouyiran.link/",
         "title": "Weekly Issue-《信号》",
         "link": "https://zdyxry.github.io/2026/12/13/Weekly-Issue-Signal/",
+        "pub_date": "2026-12-13",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Indie Dev Weekly",
+        "blog_url": "https://www.shudao.wang/",
+        "title": "独立开发周记 200：下一个十年",
+        "link": "https://shudao.wang/blog/weekly/weekly-200",
         "pub_date": "2026-12-13",
         "lang": "zh"
     },
@@ -240,14 +320,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "FuTseYi",
-        "blog_url": "https://www.futseyi.com/",
-        "title": "Orca 接入 DeepSeek Harness：通过 ACP 复用账号认证",
-        "link": "https://www.futseyi.com/blog/orca-deepseek-harness-acp/",
-        "pub_date": "2026-12-12",
-        "lang": "zh"
-    },
-    {
         "blog_name": "印记",
         "blog_url": "https://yinji.org/",
         "title": "翻开回忆角落",
@@ -261,14 +333,6 @@
         "title": "铭记历史，缅怀遇难同胞 ——南京大屠杀死难者国家公祭日",
         "link": "https://www.io.hk.cn/post/nanjingmassacre89yr",
         "pub_date": "2026-12-12",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "forecho's Blog",
-        "blog_url": "https://blog.forecho.com/",
-        "title": "价格行为学 - Rose 的 Buy Zone 与 Sell Zone：精确画法与实盘交易规则",
-        "link": "https://blog.forecho.com/price-action-rose-buy-sell-zones.html",
-        "pub_date": "2026-12-11",
         "lang": "zh"
     },
     {
@@ -296,10 +360,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "土豆不好吃",
-        "blog_url": "https://dmesg.app/",
-        "title": "开个 IPv6，差点又把小米 AX3600 搞成砖",
-        "link": "https://dmesg.app/qcom-ecm.html",
+        "blog_name": "皓子的小站",
+        "blog_url": "https://howiehz.top/",
+        "title": "【钢琴独奏谱】メルト(Melt) CPK! Remix（超时空辉夜姬片尾曲）",
+        "link": "https://howiehz.top/archives/melt-cpk-remix-piano-sheet-music",
         "pub_date": "2026-12-11",
         "lang": "zh"
     },
@@ -309,14 +373,6 @@
         "title": "💯Java依赖与打包指南",
         "link": "https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/Geek%E7%A9%BA%E9%97%B4/%F0%9F%92%AFJava%E4%BE%9D%E8%B5%96%E4%B8%8E%E6%89%93%E5%8C%85%E6%8C%87%E5%8D%97.md",
         "pub_date": "2026-12-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "阮一峰的网络日志",
-        "blog_url": "https://www.ruanyifeng.com/blog/",
-        "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-        "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-        "pub_date": "2026-12-10",
         "lang": "zh"
     },
     {
@@ -331,7 +387,7 @@
         "blog_name": "Ray's Blog",
         "blog_url": "https://blog.mk1.io",
         "title": "用增量 SSDT 替代 RyzenAdj 解锁 ThinkPad AMD 功耗墙",
-        "link": "https://blog.mk1.io/posts/Linux/thinkpad-amd-ssdt-power-limit.html",
+        "link": "https://mk1.io/writing/thinkpad-amd-ssdt-power-limit/",
         "pub_date": "2026-12-10",
         "lang": "zh"
     },
@@ -408,14 +464,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "秋安",
-        "blog_url": "https://z.arlmy.me/",
-        "title": "Toots 447 2026 Nov.22 - Nov.28",
-        "link": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261128/",
-        "pub_date": "2026-12-07",
-        "lang": "zh"
-    },
-    {
         "blog_name": "x7aNote",
         "blog_url": "https://xeonzilla.top/",
         "title": "再见，麻枝准",
@@ -440,18 +488,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "拾月的博客",
-        "blog_url": "https://www.skyue.com/",
-        "title": "秋天",
-        "link": "https://www.skyue.com/26120623.html",
-        "pub_date": "2026-12-06",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Indie Dev Weekly",
-        "blog_url": "https://www.shudao.wang/",
-        "title": "独立开发周记 199：石头落地",
-        "link": "https://shudao.wang/blog/weekly/weekly-199",
+        "blog_name": "宗宗酱",
+        "blog_url": "https://ygz.ink/",
+        "title": "收到了blogsclub博客俱乐部的兑换礼品啦！",
+        "link": "https://ygz.ink/archives/5981.html",
         "pub_date": "2026-12-06",
         "lang": "zh"
     },
@@ -556,14 +596,6 @@
         "blog_url": "https://supergrey.bearblog.dev/",
         "title": "寫作的動機",
         "link": "https://blog.supergrey.uk/motivation-of-writing/",
-        "pub_date": "2026-11-30",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Jake Tao",
-        "blog_url": "https://jaketao.com/",
-        "title": "拆解注意力机制：Q、K、V 到底在做什么",
-        "link": "https://jaketao.com/transformer-attention-qkv",
         "pub_date": "2026-11-30",
         "lang": "zh"
     },
@@ -741,14 +773,6 @@
         "title": "生活的策略",
         "link": "https://www.ixiqin.com/2026/11/14/life-strategies/",
         "pub_date": "2026-11-14",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "lucifer",
-        "blog_url": "https://lucifer.ren/blog/",
-        "title": "blob：你的 L2 转账为什么只要几分钱",
-        "link": "https://lucifer.ren/blog/2026/11/14/web3-blob/",
-        "pub_date": "2026-11-13",
         "lang": "zh"
     },
     {
@@ -1184,14 +1208,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "DIYgod",
-        "blog_url": "https://diygod.cc/",
-        "title": "全屋隐私网关：用两台 NAS 藏起全家的 IP",
-        "link": "https://diygod.cc/home-gateway",
-        "pub_date": "2026-10-20",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Neil的自留地",
         "blog_url": "https://neilmin.com/zh/",
         "title": "怎么榨干 GitHub Actions",
@@ -1248,7 +1264,7 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Just lepture",
+        "blog_name": "Hsiaoming Yang",
         "blog_url": "https://lepture.com/",
         "title": "Building Prosefly",
         "link": "https://lepture.com/blog/building-prosefly",
@@ -1261,6 +1277,38 @@
         "title": "国庆开电车回老家：路过徐州和临沂",
         "link": "https://www.imbailey.cn/post/national-day-2026-ev-road-trip-xuzhou-linyi",
         "pub_date": "2026-10-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Tony's toy blog",
+        "blog_url": "https://www.tony-bro.com/",
+        "title": "既生Pi何生Pi Durable",
+        "link": "https://www.tony-bro.com/posts/511427317/",
+        "pub_date": "2026-10-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "Measure Zero",
+        "blog_url": "https://shiina18.github.io/",
+        "title": "读论文: 偷走大模型的思考链",
+        "link": "https://shiina18.github.io/llm/2026/10/11/stealing-reasoning-traces/",
+        "pub_date": "2026-10-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "林深时觉寒",
+        "blog_url": "https://ikangjia.cn",
+        "title": "Tahoe 26 ↘️ Sonoma 14，我给吃灰许久的 MBA m2 丐版降了个级",
+        "link": "https://ikangjia.cn/posts/macos-jiang-ji",
+        "pub_date": "2026-10-11",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "xfcycc",
+        "blog_url": "https://www.caiguoyu.cn/",
+        "title": "聊聊这半年用的小龙虾",
+        "link": "https://www.caiguoyu.cn/articles/131",
+        "pub_date": "2026-10-10",
         "lang": "zh"
     },
     {
@@ -1389,14 +1437,6 @@
         "title": "半年过去了，AI Agent和Agent安全何去何从？",
         "link": "https://lorexxar.cn/2026/09/18/aiagent/",
         "pub_date": "2026-09-18",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "ABB00717's Blog",
-        "blog_url": "https://blog.abb00717.com/",
-        "title": "HTB - SpeedNet",
-        "link": "https://blog.abb00717.com/%E7%B4%80%E9%8C%84/Hack-The-Box/Challenges/SpeedNet",
-        "pub_date": "2026-09-16",
         "lang": "zh"
     },
     {
