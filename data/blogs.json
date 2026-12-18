@@ -549,14 +549,13 @@
         "updated_date": "2026-12-09"
     },
     {
-        "name": "Just lepture",
+        "name": "Hsiaoming Yang",
         "url": "https://lepture.com/",
-        "description": "Love its people, but never trust its government.",
+        "description": "Hsiaoming Yang (lepture), an independent developer and open source maintainer.",
         "rss": "https://lepture.com/feed.xml",
         "status": "active",
         "added_date": "2026-07-13",
-        "lang": "zh",
-        "updated_date": "2026-12-09"
+        "lang": "zh"
     },
     {
         "name": "idealclover",
@@ -2598,6 +2597,42 @@
         "rss": "https://www.imbailey.cn/rss.xml",
         "status": "active",
         "added_date": "2026-12-16",
+        "lang": "zh"
+    },
+    {
+        "name": "Tony's toy blog",
+        "url": "https://www.tony-bro.com/",
+        "description": "托尼哥的玩具博客",
+        "rss": "https://www.tony-bro.com/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "name": "Measure Zero",
+        "url": "https://shiina18.github.io/",
+        "description": "A blog on my personal life",
+        "rss": "https://shiina18.github.io/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "name": "林深时觉寒",
+        "url": "https://ikangjia.cn",
+        "description": "个人主页 — 记录生活与技术，分享思考与创造。",
+        "rss": "https://ikangjia.cn/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-17",
+        "lang": "zh"
+    },
+    {
+        "name": "xfcycc",
+        "url": "https://www.caiguoyu.cn/",
+        "description": "",
+        "rss": "https://www.caiguoyu.cn/api/rss",
+        "status": "active",
+        "added_date": "2026-12-17",
         "lang": "zh"
     }
 ]
