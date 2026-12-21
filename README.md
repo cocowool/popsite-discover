@@ -10,8 +10,8 @@ This repository is used to discover and collect blogs that continuous original a
 
 ## 统计信息 / Statistics
 - 收录博客数量：**271** 个
-- 活跃博客：**241** 个
-- 最后更新：**2026-12-20 03:49:44**
+- 活跃博客：**243** 个
+- 最后更新：**2026-12-21 04:12:25**
 
 ## 收录的博客列表 / Blog 
 
@@ -130,7 +130,7 @@ This repository is used to discover and collect blogs that continuous original a
 | ZedeX | [🔗](https://zedex.cn/) | 2026-09-29 | ✅ 活跃 |
 | Zirnc's Blog | [🔗](https://blog.chungzh.cn/) | 2026-12-14 | ✅ 活跃 |
 | Zoe — AI Infra | [🔗](https://zoe.im) | 2026-12-07 | ✅ 活跃 |
-| bang's blog | [🔗](https://blog.cnbang.net/) | 2026-06-12 | ⚠️ 无RSS |
+| bang's blog | [🔗](https://blog.cnbang.net/) | 2026-06-12 | ✅ 活跃 |
 | blog@real186526 | [🔗](https://blog.186526.xyz/) | 2026-12-10 | ✅ 活跃 |
 | chenfeng | [🔗](https://kkuk.dev/) | 2026-12-15 | ✅ 活跃 |
 | est の 输入 输出和出入 | [🔗](https://blog.est.im/) | 2026-10-08 | ✅ 活跃 |
@@ -253,7 +253,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 繁星点点 | [🔗](https://blog.52013120.xyz/) | 2026-12-14 | ✅ 活跃 |
 | 编程沉思录 | [🔗](https://www.cyhone.com/) | 2026-08-28 | ⚠️ 无RSS |
 | 罗磊的独立博客 | [🔗](https://luolei.org/) | 2026-06-05 | ✅ 活跃 |
-| 老郭种树 | [🔗](https://guozh.net/) | 2026-12-11 | ⚠️ 无RSS |
+| 老郭种树 | [🔗](https://guozh.net/) | 2026-12-11 | ✅ 活跃 |
 | 胡涂说 | [🔗](https://hutusi.com/) | 2026-07-30 | ✅ 活跃 |
 | 臣卜木曹的博客 | [🔗](https://wuwei.fun/) | 2026-12-10 | ✅ 活跃 |
 | 臨池不輟 | [🔗](https://keelii.com/) | 2026-07-03 | ✅ 活跃 |

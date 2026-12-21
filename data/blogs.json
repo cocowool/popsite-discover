@@ -334,10 +334,10 @@
         "url": "https://blog.cnbang.net/",
         "description": "",
         "rss": "https://blog.cnbang.net/feed/",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-06-12",
         "lang": "zh",
-        "updated_date": "2026-12-16"
+        "updated_date": "2026-12-21"
     },
     {
         "name": "I'm TualatriX",
@@ -2369,10 +2369,10 @@
         "url": "https://guozh.net/",
         "description": "",
         "rss": "https://guozh.net/feed/",
-        "status": "no_rss",
+        "status": "active",
         "added_date": "2026-12-11",
         "lang": "zh",
-        "updated_date": "2026-12-16"
+        "updated_date": "2026-12-21"
     },
     {
         "name": "Luyao Zhang",
