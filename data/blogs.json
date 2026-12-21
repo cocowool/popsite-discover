@@ -2688,5 +2688,14 @@
         "status": "active",
         "added_date": "2026-12-21",
         "lang": "zh"
+    },
+    {
+        "name": "QP's Blog",
+        "url": "https://www.szqp.site/",
+        "description": "",
+        "rss": "https://www.szqp.site/feed",
+        "status": "active",
+        "added_date": "2026-12-21",
+        "lang": "zh"
     }
 ]
