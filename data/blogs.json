@@ -2697,5 +2697,41 @@
         "status": "active",
         "added_date": "2026-12-21",
         "lang": "zh"
+    },
+    {
+        "name": "泫言",
+        "url": "https://blog.cugxuan.cn/",
+        "description": "公众号【泫言】：记录有意思的东西，聊点技术，偶尔安利数码产品，讲讲思考。",
+        "rss": "https://blog.cugxuan.cn/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
+        "name": "Kent's blog",
+        "url": "https://www.oxue.de/",
+        "description": "无聊的一天搭配神经的我～",
+        "rss": "https://www.oxue.de/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
+        "name": "杂话铺子",
+        "url": "https://yuuikic.com/",
+        "description": "一间由桜庭夜经营的贩售闲言碎语的小店🎐",
+        "rss": "https://yuuikic.com/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
+        "name": "ddadaal.me",
+        "url": "https://ddadaal.me/",
+        "description": "ddadaal's personal website",
+        "rss": "https://ddadaal.me/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-21",
+        "lang": "zh"
     }
 ]
