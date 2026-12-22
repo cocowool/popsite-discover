@@ -16,6 +16,22 @@
         "lang": "zh"
     },
     {
+        "blog_name": "Jun Xie",
+        "blog_url": "https://www.seis-jun.xyz/",
+        "title": "起床",
+        "link": "https://www.seis-jun.xyz/blog/2026-12-22-getting-up.html",
+        "pub_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "est の 输入 输出和出入",
+        "blog_url": "https://blog.est.im/",
+        "title": "Year review 2026 回顾",
+        "link": "https://blog.est.im/2026/stdout-45",
+        "pub_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
         "blog_name": "任霏博",
         "blog_url": "https://blog.renfei.net/",
         "title": "PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单",
@@ -32,6 +48,14 @@
         "lang": "zh"
     },
     {
+        "blog_name": "sjdhome",
+        "blog_url": "https://sjdhome.com/",
+        "title": "每执行一次 mtp-detect，Kindle 就断开 USB 连接",
+        "link": "https://sjdhome.com/posts/kindle-libmtp-reset-on-close/",
+        "pub_date": "2026-12-21",
+        "lang": "zh"
+    },
+    {
         "blog_name": "KAIX.IN",
         "blog_url": "https://kaix.in/",
         "title": "睡好觉；拉好屎",
@@ -40,10 +64,10 @@
         "lang": "zh"
     },
     {
-        "blog_name": "Jun Xie",
-        "blog_url": "https://www.seis-jun.xyz/",
-        "title": "道歉",
-        "link": "https://www.seis-jun.xyz/blog/2026-12-21-apology.html",
+        "blog_name": "土木坛子",
+        "blog_url": "https://tumutanzi.com/",
+        "title": "人生就是一场体验",
+        "link": "https://tumutanzi.com/archives/17671/",
         "pub_date": "2026-12-20",
         "lang": "zh"
     },
@@ -140,14 +164,6 @@
         "blog_url": "https://scottyeung.top/",
         "title": "AI 禁用与大公司",
         "link": "https://scottyeung.top/2026/ai-ban-and-big-companies/",
-        "pub_date": "2026-12-19",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "est の 输入 输出和出入",
-        "blog_url": "https://blog.est.im/",
-        "title": "职场上的霸凌式提问",
-        "link": "https://blog.est.im/2026/stderr-39",
         "pub_date": "2026-12-19",
         "lang": "zh"
     },
@@ -320,14 +336,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "土木坛子",
-        "blog_url": "https://tumutanzi.com/",
-        "title": "美国国债投资实操经验",
-        "link": "https://tumutanzi.com/archives/17670/",
-        "pub_date": "2026-12-15",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Time Friend",
         "blog_url": "https://time-friend.com/zh/",
         "title": "我的 CI 从 15 分钟撞墙到 4 分半：Agent 团队把 15 条流水线收成 2 条",
@@ -372,6 +380,14 @@
         "blog_url": "https://shuiba.co/",
         "title": "EQ测试",
         "link": "https://shuiba.co/emotional-quotient-test",
+        "pub_date": "2026-12-13",
+        "lang": "zh"
+    },
+    {
+        "blog_name": "闲人LIFE",
+        "blog_url": "https://www.xianrenlife.com/",
+        "title": "奥克西塔尼漫游记",
+        "link": "https://www.xianrenlife.com/2026/12/blog-post.html",
         "pub_date": "2026-12-13",
         "lang": "zh"
     },
@@ -1040,14 +1056,6 @@
         "lang": "zh"
     },
     {
-        "blog_name": "sjdhome",
-        "blog_url": "https://sjdhome.com/",
-        "title": "UTM 直通 USB 系统盘时，冷启动一闪就关机",
-        "link": "https://sjdhome.com/posts/utm-usb-boot-disk-cold-start/",
-        "pub_date": "2026-10-29",
-        "lang": "zh"
-    },
-    {
         "blog_name": "Qaiu blog",
         "blog_url": "https://blog.qaiu.top/",
         "title": "云盘直链解析专业版宝塔部署（新手向）：Java项目部署",
@@ -1565,14 +1573,6 @@
         "title": "人生一定要有意義嗎？",
         "link": "https://samadhi.blog/writing/does-life-need-meaning/",
         "pub_date": "2026-09-11",
-        "lang": "zh"
-    },
-    {
-        "blog_name": "Moe Blog",
-        "blog_url": "https://1loli.link/",
-        "title": "对于大模型的评价应该少点偏见和情绪输出",
-        "link": "https://1loli.link/archives/158/",
-        "pub_date": "2026-09-10",
         "lang": "zh"
     },
     {
