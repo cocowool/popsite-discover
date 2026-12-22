@@ -2769,5 +2769,14 @@
         "status": "active",
         "added_date": "2026-12-22",
         "lang": "zh"
+    },
+    {
+        "name": "RYANUO",
+        "url": "https://ryanuo.cc/",
+        "description": "RYANUO's Introduce",
+        "rss": "",
+        "status": "no_rss",
+        "added_date": "2026-12-22",
+        "lang": "zh"
     }
 ]
