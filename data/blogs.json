@@ -2733,5 +2733,41 @@
         "status": "active",
         "added_date": "2026-12-21",
         "lang": "zh"
+    },
+    {
+        "name": "ControlNet Blog",
+        "url": "https://controlnet.space/",
+        "description": "ControlNet的个人博客，分享一些有用的东西，唯一主页controlnet.space - ControlNet - ControlNet Blog",
+        "rss": "https://controlnet.space/atom.xml",
+        "status": "active",
+        "added_date": "2026-12-22",
+        "lang": "zh"
+    },
+    {
+        "name": "SukのBlog",
+        "url": "https://imsuk.cn/",
+        "description": "SukのBlog 是 Suk 的个人博客，专注分享建站教程、网站源码、服务器实战、 免费 API 接口与各类网络资源，偶尔记录生活日常与影视游戏。",
+        "rss": "https://imsuk.cn/feed/",
+        "status": "active",
+        "added_date": "2026-12-22",
+        "lang": "zh"
+    },
+    {
+        "name": "邢平cn's blog",
+        "url": "https://xingpingcn.top/",
+        "description": "写一些东西，分享踩过的坑",
+        "rss": "https://xingpingcn.top/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-22",
+        "lang": "zh"
+    },
+    {
+        "name": "Archer's Website",
+        "url": "https://www.xiaoa.name/",
+        "description": "Building ego at citrolabs. Author/Lead Maintainer of @astack-tech / @hlang-tech. Focus on Agentic System & Flow-based Programming Inspired System.",
+        "rss": "https://www.xiaoa.name/feed.xml",
+        "status": "active",
+        "added_date": "2026-12-22",
+        "lang": "zh"
     }
 ]
