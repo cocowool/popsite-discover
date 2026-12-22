@@ -50,6 +50,13 @@ This repository is used to discover and collect blogs that continuous original a
 |---------|------|------|------|
 {chr(10).join(table_rows)}
 
+
+## 收录标准
+1. 个人独立博客或者依托Github等平台的独立博客
+2. 最近一年内有持续更新
+3. 不应存在大量的商业推广和引流
+4. 不存在违反国内法律法规的内容
+
 ## 如何提交你的博客
 
 如果你也在坚持写独立博客，欢迎通过以下方式提交：
