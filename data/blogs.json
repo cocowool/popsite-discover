@@ -2778,5 +2778,14 @@
         "status": "no_rss",
         "added_date": "2026-12-22",
         "lang": "zh"
+    },
+    {
+        "name": "陈昱行博客",
+        "url": "https://yuhang.ch/",
+        "description": "陈昱行的个人博客，在没人看到的地方写写画画。少些技术，多些生活。这里自己的学习生活，偶尔分享一下自己对这个世界的看法。",
+        "rss": "https://yuhang.ch/rss.xml",
+        "status": "active",
+        "added_date": "2026-12-22",
+        "lang": "zh"
     }
 ]
