@@ -9,9 +9,9 @@ This repository is used to discover and collect blogs that continuous original a
 **网站地址**：https://popsite.cn
 
 ## 统计信息 / Statistics
-- 收录博客数量：**287** 个
-- 活跃博客：**258** 个
-- 最后更新：**2026-12-23 04:56:47**
+- 收录博客数量：**288** 个
+- 活跃博客：**259** 个
+- 最后更新：**2026-12-24 05:01:25**
 
 ## 收录的博客列表 / Blog 
 
@@ -292,6 +292,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 阳志平 | [🔗](https://yangzhiping.com/) | 2026-08-27 | ⚠️ 无RSS |
 | 阿尔的代码屋 | [🔗](https://blog.algieba12.cn/) | 2026-11-16 | ✅ 活跃 |
 | 阿東的AI手记 | [🔗](https://antonailog.com/) | 2026-12-07 | ✅ 活跃 |
+| 陈昱行博客 | [🔗](https://yuhang.ch/) | 2026-12-22 | ✅ 活跃 |
 | 陈沙克日志 | [🔗](https://chenshake.com/) | 2026-06-08 | ⚠️ 无RSS |
 | 陈看川 | [🔗](https://kanchuan.com/) | 2026-07-15 | ✅ 活跃 |
 | 雪的数字花园 ❄️ | [🔗](https://blog.rnm.gv.uy/) | 2026-10-30 | ✅ 活跃 |
