@@ -364,10 +364,10 @@
         "url": "https://www.wujingquan.com/",
         "description": "",
         "rss": "https://www.wujingquan.com/feed",
-        "status": "active",
+        "status": "archived",
         "added_date": "2026-06-15",
         "lang": "zh",
-        "updated_date": "2026-12-09"
+        "updated_date": "2026-12-28"
     },
     {
         "name": "ISLAND",
@@ -632,10 +632,10 @@
         "url": "https://www.lfhacks.com/",
         "description": "LFhacks.com is a personal blog.",
         "rss": "https://www.lfhacks.com/index.xml",
-        "status": "archived",
+        "status": "active",
         "added_date": "2026-08-06",
         "lang": "zh",
-        "updated_date": "2026-12-09"
+        "updated_date": "2026-12-28"
     },
     {
         "name": "oldj",
