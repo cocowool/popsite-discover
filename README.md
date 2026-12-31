@@ -9,9 +9,9 @@ This repository is used to discover and collect blogs that continuous original a
 **网站地址**：https://popsite.cn
 
 ## 统计信息 / Statistics
-- 收录博客数量：**287** 个
-- 活跃博客：**258** 个
-- 最后更新：**2026-12-23 04:56:47**
+- 收录博客数量：**288** 个
+- 活跃博客：**259** 个
+- 最后更新：**2026-12-30 05:08:17**
 
 ## 收录的博客列表 / Blog 
 
@@ -125,7 +125,7 @@ This repository is used to discover and collect blogs that continuous original a
 | Usubeni Fantasy | [🔗](https://ssshooter.com/) | 2026-06-17 | ✅ 活跃 |
 | Victor42 | [🔗](https://victor42.eth.limo/) | 2026-10-12 | ✅ 活跃 |
 | WKLKEN THINKING | [🔗](https://wklken.me/) | 2026-11-06 | ✅ 活跃 |
-| WUJINGQUAN | [🔗](https://www.wujingquan.com/) | 2026-06-15 | ✅ 活跃 |
+| WUJINGQUAN | [🔗](https://www.wujingquan.com/) | 2026-06-15 | ⚠️ 无RSS |
 | WUSANLE.FUN | [🔗](https://wusanle.fun/) | 2026-12-07 | ✅ 活跃 |
 | Watermelonabc的Blog | [🔗](https://blog.watermelonabc.top/) | 2026-12-10 | ✅ 活跃 |
 | Wayne的博客 | [🔗](https://blog.michealwayne.cn/) | 2026-10-30 | ✅ 活跃 |
@@ -224,7 +224,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 敖苛记 | [🔗](https://blog.kayro.cn/) | 2026-12-21 | ✅ 活跃 |
 | 方运的博客 | [🔗](https://hufangyun.com/) | 2026-06-09 | ⚠️ 无RSS |
 | 晚晴幽草轩 | [🔗](https://www.jeffjade.com) | 2026-10-28 | ✅ 活跃 |
-| 晚花行乐 | [🔗](https://www.lfhacks.com/) | 2026-08-06 | ⚠️ 无RSS |
+| 晚花行乐 | [🔗](https://www.lfhacks.com/) | 2026-08-06 | ✅ 活跃 |
 | 暗无天日 | [🔗](https://www.lujun9972.win/) | 2026-08-25 | ✅ 活跃 |
 | 月夜Moonlight | [🔗](https://moonlites.org/) | 2026-11-05 | ✅ 活跃 |
 | 木木木木木 | [🔗](https://immmmm.com/) | 2026-06-08 | ⚠️ 无RSS |
@@ -292,6 +292,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 阳志平 | [🔗](https://yangzhiping.com/) | 2026-08-27 | ⚠️ 无RSS |
 | 阿尔的代码屋 | [🔗](https://blog.algieba12.cn/) | 2026-11-16 | ✅ 活跃 |
 | 阿東的AI手记 | [🔗](https://antonailog.com/) | 2026-12-07 | ✅ 活跃 |
+| 陈昱行博客 | [🔗](https://yuhang.ch/) | 2026-12-22 | ✅ 活跃 |
 | 陈沙克日志 | [🔗](https://chenshake.com/) | 2026-06-08 | ⚠️ 无RSS |
 | 陈看川 | [🔗](https://kanchuan.com/) | 2026-07-15 | ✅ 活跃 |
 | 雪的数字花园 ❄️ | [🔗](https://blog.rnm.gv.uy/) | 2026-10-30 | ✅ 活跃 |
