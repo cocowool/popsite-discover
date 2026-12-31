@@ -9,9 +9,9 @@ This repository is used to discover and collect blogs that continuous original a
 **网站地址**：https://popsite.cn
 
 ## 统计信息 / Statistics
-- 收录博客数量：**288** 个
-- 活跃博客：**259** 个
-- 最后更新：**2026-12-30 05:08:17**
+- 收录博客数量：**292** 个
+- 活跃博客：**263** 个
+- 最后更新：**2026-12-31 05:12:22**
 
 ## 收录的博客列表 / Blog 
 
@@ -22,6 +22,8 @@ This repository is used to discover and collect blogs that continuous original a
 | @Lenciel | [🔗](https://lenciel.com/) | 2026-09-03 | ✅ 活跃 |
 | ABB00717's Blog | [🔗](https://blog.abb00717.com/) | 2026-10-08 | ✅ 活跃 |
 | Abyss的小屋 | [🔗](https://www.rsnocsi.cn/) | 2026-12-15 | ✅ 活跃 |
+| Allen Hua 的网络博客 | [🔗](https://hellodk.cn/) | 2026-12-30 | ✅ 活跃 |
+| Alliot's blog | [🔗](https://blog.alliot.tech/) | 2026-12-30 | ✅ 活跃 |
 | Amiya的书桌 | [🔗](https://blog.sayori.org/) | 2026-11-19 | ✅ 活跃 |
 | Archer's Website | [🔗](https://www.xiaoa.name/) | 2026-12-22 | ✅ 活跃 |
 | BMPI | [🔗](https://www.bmpi.dev/) | 2026-08-31 | ✅ 活跃 |
@@ -147,6 +149,7 @@ This repository is used to discover and collect blogs that continuous original a
 | hsfzxjy (Jingyi Xie) | [🔗](https://i.hsfzxjy.site/) | 2026-10-12 | ✅ 活跃 |
 | iPotato | [🔗](https://ipotato.me/) | 2026-09-15 | ✅ 活跃 |
 | iTimothy | [🔗](https://xiaozhou.net/) | 2026-06-08 | ⚠️ 无RSS |
+| icodex | [🔗](https://icodex.me/) | 2026-12-30 | ✅ 活跃 |
 | idealclover | [🔗](https://idealclover.top/) | 2026-07-14 | ✅ 活跃 |
 | jdhao's digital space | [🔗](https://jdhao.github.io/) | 2026-12-21 | ✅ 活跃 |
 | kn007的个人博客 | [🔗](https://kn007.net/) | 2026-11-03 | ✅ 活跃 |
@@ -168,6 +171,7 @@ This repository is used to discover and collect blogs that continuous original a
 | 不吐不快 | [🔗](https://mianao.info/) | 2026-09-24 | ✅ 活跃 |
 | 丘卡饮品店 | [🔗](https://blog.zerolacqua.top/) | 2026-12-14 | ✅ 活跃 |
 | 东东's Blog | [🔗](https://blog.yasking.org/) | 2026-11-12 | ✅ 活跃 |
+| 亂筆 | [🔗](https://blog.l3zc.com/) | 2026-12-30 | ✅ 活跃 |
 | 云海札记 | [🔗](https://www.auvetu.com/) | 2026-10-19 | ✅ 活跃 |
 | 云游君的小站 | [🔗](https://www.yunyoujun.cn/) | 2026-09-29 | ✅ 活跃 |
 | 亦幸小阁 | [🔗](https://hencte.top) | 2026-12-07 | ✅ 活跃 |
